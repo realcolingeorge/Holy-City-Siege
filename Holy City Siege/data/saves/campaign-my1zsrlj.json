@@ -1,0 +1,10136 @@
+{
+ "state": {
+  "v": 1,
+  "gameId": "gmy1zsrligfx",
+  "mapId": "sydney",
+  "rules": {
+   "startingTroops": {
+    "2": 40,
+    "3": 35,
+    "4": 30,
+    "5": 25,
+    "6": 22
+   },
+   "minReinforce": 3,
+   "worthDivisor": 3,
+   "townHallTroops": 2,
+   "costs": {
+    "bunker": 4,
+    "relay": 3,
+    "silo": 3,
+    "commander": 8
+   },
+   "starTroops": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    10,
+    13,
+    17,
+    21,
+    25,
+    30
+   ],
+   "starTroopsStep": 5,
+   "starTroopsMax": 10,
+   "abilityCooldown": 1,
+   "incomeFrom": "districts",
+   "turnOrderBonus": 3,
+   "events": true,
+   "eventChance": 0.35,
+   "captureStarsPerTurn": 2,
+   "starsLostPerDistrict": 1,
+   "dieMax": 6,
+   "townHallsToWin": 4,
+   "outlawBonus": 3,
+   "outlawPerCapture": 1,
+   "mayorTax": 3,
+   "commanderBonus": 1,
+   "bunkerBonus": 1,
+   "townHallDefense": 1,
+   "maxDieMod": 2,
+   "siloRange": 2,
+   "startStars": 3,
+   "commanderKillStars": 2,
+   "maxPowerups": 3,
+   "startingTownHall": false
+  },
+  "round": 9,
+  "cur": 0,
+  "phase": "over",
+  "reinforcements": 0,
+  "rng": -436266224,
+  "players": [
+   {
+    "id": 0,
+    "name": "Jorge",
+    "callsign": "COMMANDER JORGE",
+    "avatarId": "p9",
+    "color": "#3fe0ff",
+    "ai": null,
+    "human": true,
+    "alive": true,
+    "stars": 17,
+    "commander": {
+     "alive": true,
+     "d": "marrickville"
+    },
+    "powerups": [
+     "mortar",
+     "recruiter"
+    ],
+    "cooldowns": {
+     "mortar": 0
+    },
+    "stats": {
+     "captured": 35,
+     "lost": 54,
+     "kills": 68,
+     "battles": 70,
+     "won": 35,
+     "abilities": 4,
+     "missiles": 5,
+     "halls": 7,
+     "starsEarned": 31,
+     "starsLost": 9,
+     "cmdKills": 3,
+     "maxDistricts": 33,
+     "maxTroops": 57,
+     "turns": 8
+    }
+   },
+   {
+    "id": 1,
+    "name": "O'Brien",
+    "callsign": "DICTATOR O'BRIEN",
+    "avatarId": "p8",
+    "color": "#b0313f",
+    "ai": "normal",
+    "human": false,
+    "alive": false,
+    "stars": 0,
+    "commander": {
+     "alive": false,
+     "d": "rockdale"
+    },
+    "powerups": [
+     "wildcard",
+     "war_chest"
+    ],
+    "cooldowns": {
+     "wildcard": 1
+    },
+    "stats": {
+     "captured": 7,
+     "lost": 39,
+     "kills": 14,
+     "battles": 24,
+     "won": 7,
+     "abilities": 3,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 10,
+     "starsLost": 11,
+     "cmdKills": 0,
+     "maxDistricts": 7,
+     "maxTroops": 25,
+     "turns": 3
+    }
+   },
+   {
+    "id": 2,
+    "name": "Rachel",
+    "callsign": "TYRANT RACHEL",
+    "avatarId": "p10",
+    "color": "#f2f2f2",
+    "ai": "normal",
+    "human": false,
+    "alive": false,
+    "stars": 0,
+    "commander": {
+     "alive": false,
+     "d": "coogee"
+    },
+    "powerups": [
+     "loaded_dice",
+     "second_strike"
+    ],
+    "cooldowns": {
+     "loaded_dice": 0
+    },
+    "stats": {
+     "captured": 19,
+     "lost": 39,
+     "kills": 59,
+     "battles": 23,
+     "won": 19,
+     "abilities": 2,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 13,
+     "starsLost": 16,
+     "cmdKills": 1,
+     "maxDistricts": 10,
+     "maxTroops": 28,
+     "turns": 6
+    }
+   },
+   {
+    "id": 3,
+    "name": "Katie",
+    "callsign": "KATIE-BABY",
+    "avatarId": "p6",
+    "color": "#c86bff",
+    "ai": "hard",
+    "human": false,
+    "alive": false,
+    "stars": 0,
+    "commander": {
+     "alive": false,
+     "d": "the_rocks"
+    },
+    "powerups": [
+     "sabotage",
+     "recruiter"
+    ],
+    "cooldowns": {
+     "sabotage": 1
+    },
+    "stats": {
+     "captured": 14,
+     "lost": 41,
+     "kills": 34,
+     "battles": 28,
+     "won": 14,
+     "abilities": 4,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 11,
+     "starsLost": 14,
+     "cmdKills": 1,
+     "maxDistricts": 10,
+     "maxTroops": 27,
+     "turns": 4
+    }
+   },
+   {
+    "id": 4,
+    "name": "Molly",
+    "callsign": "MOLLY, MOLLY, MOLLY",
+    "avatarId": "p2",
+    "color": "#ff9a2e",
+    "ai": "normal",
+    "human": false,
+    "alive": true,
+    "stars": 3,
+    "commander": {
+     "alive": false,
+     "d": "glebe"
+    },
+    "powerups": [
+     "rally",
+     "deflector"
+    ],
+    "cooldowns": {
+     "rally": 0
+    },
+    "stats": {
+     "captured": 17,
+     "lost": 53,
+     "kills": 50,
+     "battles": 44,
+     "won": 17,
+     "abilities": 7,
+     "missiles": 0,
+     "halls": 1,
+     "starsEarned": 16,
+     "starsLost": 13,
+     "cmdKills": 0,
+     "maxDistricts": 9,
+     "maxTroops": 28,
+     "turns": 8
+    }
+   },
+   {
+    "id": 5,
+    "name": "Robbie",
+    "callsign": "ROBBIE G",
+    "avatarId": "p7",
+    "color": "#ff7ad1",
+    "ai": "hard",
+    "human": false,
+    "alive": false,
+    "stars": 0,
+    "commander": {
+     "alive": false,
+     "d": "darling_harbour"
+    },
+    "powerups": [
+     "defection",
+     "bounty_hunter"
+    ],
+    "cooldowns": {
+     "defection": 0
+    },
+    "stats": {
+     "captured": 5,
+     "lost": 34,
+     "kills": 35,
+     "battles": 15,
+     "won": 5,
+     "abilities": 2,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 6,
+     "starsLost": 9,
+     "cmdKills": 0,
+     "maxDistricts": 7,
+     "maxTroops": 19,
+     "turns": 5
+    }
+   }
+  ],
+  "d": {
+   "darling_harbour": {
+    "owner": 0,
+    "troops": 3,
+    "st": "townhall"
+   },
+   "balmain": {
+    "owner": 0,
+    "troops": 1,
+    "st": "townhall"
+   },
+   "olympic_park": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "ryde": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "leichhardt": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "cronulla": {
+    "owner": 4,
+    "troops": 1,
+    "st": "relay"
+   },
+   "kurnell": {
+    "owner": 4,
+    "troops": 1,
+    "st": null
+   },
+   "marrickville": {
+    "owner": 0,
+    "troops": 3,
+    "st": null
+   },
+   "watsons_bay": {
+    "owner": 0,
+    "troops": 1,
+    "st": "silo"
+   },
+   "camperdown": {
+    "owner": 0,
+    "troops": 3,
+    "st": "relay"
+   },
+   "double_bay": {
+    "owner": 0,
+    "troops": 1,
+    "st": "townhall"
+   },
+   "the_rocks": {
+    "owner": 0,
+    "troops": 3,
+    "st": null
+   },
+   "randwick": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "north_sydney": {
+    "owner": 0,
+    "troops": 6,
+    "st": "townhall"
+   },
+   "drummoyne": {
+    "owner": 0,
+    "troops": 2,
+    "st": null
+   },
+   "bondi": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "newtown": {
+    "owner": 4,
+    "troops": 2,
+    "st": null
+   },
+   "chatswood": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "town_hall": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "paddington": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "coogee": {
+    "owner": 0,
+    "troops": 4,
+    "st": null
+   },
+   "kirribilli": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "strathfield": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "surry_hills": {
+    "owner": 0,
+    "troops": 2,
+    "st": null
+   },
+   "rockdale": {
+    "owner": 4,
+    "troops": 2,
+    "st": "townhall"
+   },
+   "domain": {
+    "owner": 0,
+    "troops": 1,
+    "st": "relay"
+   },
+   "haymarket": {
+    "owner": 0,
+    "troops": 2,
+    "st": null
+   },
+   "kings_cross": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "parramatta": {
+    "owner": 0,
+    "troops": 1,
+    "st": "townhall"
+   },
+   "la_perouse": {
+    "owner": 4,
+    "troops": 1,
+    "st": null
+   },
+   "maroubra": {
+    "owner": 0,
+    "troops": 2,
+    "st": null
+   },
+   "mosman": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "manly": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "mascot": {
+    "owner": 4,
+    "troops": 1,
+    "st": null
+   },
+   "lane_cove": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "glebe": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "circular_quay": {
+    "owner": 0,
+    "troops": 1,
+    "st": "bunker"
+   },
+   "botany": {
+    "owner": 4,
+    "troops": 1,
+    "st": null
+   }
+  },
+  "pending": null,
+  "mayor": 0,
+  "outlaw": null,
+  "effects": [],
+  "turn": {
+   "capStars": 0,
+   "captured": 0,
+   "fortifyLeft": 1,
+   "commanderMoved": false,
+   "silos": [],
+   "loadedDice": false,
+   "paradrop": false,
+   "secondStrike": false,
+   "abilityUsed": []
+  },
+  "winner": 0,
+  "log": [
+   {
+    "r": 1,
+    "p": 4,
+    "m": "Round 1: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 1,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY builds a Comms Relay in Darling Harbour"
+   },
+   {
+    "r": 1,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Kurnell"
+   },
+   {
+    "r": 1,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Marrickville · ROBBIE G loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Port Botany · ROBBIE G loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 5,
+    "m": "Round 1: ROBBIE G takes command"
+   },
+   {
+    "r": 1,
+    "p": 5,
+    "m": "2 troops defect from Leichhardt to ROBBIE G"
+   },
+   {
+    "r": 1,
+    "p": 5,
+    "m": "ROBBIE G captures Darling Harbour · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "Round 2: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Ryde · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "COMMANDER JORGE's barrage hits Bondi: 3 destroyed"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "Rocket strike on Double Bay: 1 destroyed"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Bondi · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Double Bay · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "Round 2: DICTATOR O'BRIEN takes command"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN builds a Comms Relay in Camperdown"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "23 FLAVORS → commander district dug in"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Double Bay · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "COMMANDER JORGE's commander retreats from Double Bay to Bondi"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Rockdale · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "Round 2: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "TYRANT RACHEL: LOADED DICE — the next 2 assaults get +1 on every die"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Camperdown · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Balmain · ROBBIE G loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Chatswood · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "Round 2: KATIE-BABY takes command"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "Saboteurs destroy the Comms Relay in Mascot"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Camperdown · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Maroubra"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Randwick"
+   },
+   {
+    "r": 2,
+    "p": 4,
+    "m": "Round 2: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 2,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Kurnell"
+   },
+   {
+    "r": 2,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures La Perouse · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Maroubra · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 5,
+    "m": "Round 2: ROBBIE G takes command"
+   },
+   {
+    "r": 2,
+    "p": 5,
+    "m": "2 troops defect from Balmain to ROBBIE G"
+   },
+   {
+    "r": 2,
+    "p": 5,
+    "m": "ROBBIE G captures Balmain · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 5,
+    "m": "TYRANT RACHEL's commander retreats from Balmain to Leichhardt"
+   },
+   {
+    "r": 2,
+    "p": 5,
+    "m": "ROBBIE G captures Lane Cove · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "Round 3: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE cashes in 4★ for 7 troops"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "Rocket strike on Mosman: 2 destroyed"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE's barrage hits The Domain: 1 destroyed"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Double Bay · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Paddington · ROBBIE G loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Randwick · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "KATIE-BABY's commander retreats from Randwick to Surry Hills"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Maroubra · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Double Bay"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "Round 3: DICTATOR O'BRIEN takes command"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "23 FLAVORS → +1 troop and +1 star"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Surry Hills · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "KATIE-BABY's commander retreats from Surry Hills to Camperdown"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures North Sydney · ROBBIE G loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Town Hall · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "Round 3: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL: LOADED DICE — the next 2 assaults get +1 on every die"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Balmain · ROBBIE G loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "ROBBIE G's commander retreats from Balmain to Darling Harbour"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Darling Harbour · ROBBIE G loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "ROBBIE G's commander was cut off and captured in Darling Harbour!"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Mascot · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL captures North Sydney · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Port Botany"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "Round 3: KATIE-BABY takes command"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "Saboteurs destroy the Town Hall in Double Bay"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Darling Harbour · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Kirribilli · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Town Hall · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Balmain · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Newtown · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "Round 3: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Kurnell"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Maroubra · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "COMMANDER JORGE's commander retreats from Maroubra to Randwick"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Mascot · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures The Domain"
+   },
+   {
+    "r": 3,
+    "p": 5,
+    "m": "Round 3: ROBBIE G takes command"
+   },
+   {
+    "r": 3,
+    "p": 5,
+    "m": "ROBBIE G captures Circular Quay · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 5,
+    "m": "ROBBIE G captures Chatswood · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "Bushfire Smoke: Smoke chokes the city. Fewer recruits."
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "Round 4: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "Rocket strike on Chatswood: 1 destroyed"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Surry Hills"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Kings Cross"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Darling Harbour · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Camperdown · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 1,
+    "m": "Round 4: DICTATOR O'BRIEN takes command"
+   },
+   {
+    "r": 4,
+    "p": 1,
+    "m": "23 FLAVORS → Loaded Dice"
+   },
+   {
+    "r": 4,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Mascot · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Marrickville"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "Round 4: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Marrickville · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "DICTATOR O'BRIEN's commander retreats from Marrickville to Rockdale"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Mascot · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Glebe · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 2,
+    "m": "KATIE-BABY's commander retreats from Glebe to Balmain"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "Round 4: KATIE-BABY takes command"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "Saboteurs destroy the Comms Relay in Darling Harbour"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "KATIE-BABY captures Rockdale · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "DICTATOR O'BRIEN's commander was cut off and captured in Rockdale!"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "DICTATOR O'BRIEN has been eliminated by KATIE-BABY"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "KATIE-BABY captures Marrickville · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "KATIE-BABY captures Leichhardt · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 3,
+    "m": "KATIE-BABY captures Mosman · ROBBIE G loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "Round 4: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Kurnell"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Cronulla · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Rockdale · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Mascot"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "TYRANT RACHEL's commander retreats from Mascot to Port Botany"
+   },
+   {
+    "r": 4,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Marrickville · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 5,
+    "m": "Round 4: ROBBIE G takes command"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "Round 5: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE cashes in 4★ for 7 troops"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "Rocket strike on Circular Quay: 1 destroyed"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE's barrage hits Town Hall: 1 destroyed"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Town Hall · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE captures The Domain · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Maroubra · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Double Bay"
+   },
+   {
+    "r": 5,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Mosman"
+   },
+   {
+    "r": 5,
+    "p": 2,
+    "m": "Round 5: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 5,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Randwick · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Coogee · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Balmain"
+   },
+   {
+    "r": 5,
+    "p": 3,
+    "m": "Round 5: KATIE-BABY takes command"
+   },
+   {
+    "r": 5,
+    "p": 3,
+    "m": "Saboteurs destroy the Town Hall in Double Bay"
+   },
+   {
+    "r": 5,
+    "p": 3,
+    "m": "KATIE-BABY captures Circular Quay · ROBBIE G loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 3,
+    "m": "KATIE-BABY captures The Domain"
+   },
+   {
+    "r": 5,
+    "p": 3,
+    "m": "COMMANDER JORGE's commander retreats from The Domain to Double Bay"
+   },
+   {
+    "r": 5,
+    "p": 4,
+    "m": "Round 5: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 5,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Marrickville"
+   },
+   {
+    "r": 5,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Leichhardt · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 5,
+    "p": 5,
+    "m": "Round 5: ROBBIE G takes command"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "Round 6: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "Rocket strike on Coogee: 1 destroyed"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Randwick · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE's barrage hits North Sydney: 1 destroyed"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures The Domain · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Circular Quay"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Kirribilli"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures North Sydney · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Lane Cove"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Chatswood"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "ROBBIE G has been eliminated by COMMANDER JORGE"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE captures The Rocks"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "KATIE-BABY's commander was cut off and captured in The Rocks!"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in North Sydney"
+   },
+   {
+    "r": 6,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Darling Harbour"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "Round 6: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Newtown"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "KATIE-BABY has been eliminated by TYRANT RACHEL"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Leichhardt · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "MOLLY, MOLLY, MOLLY's commander retreats from Leichhardt to Marrickville"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Ryde · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 2,
+    "m": "TYRANT RACHEL captures Lane Cove · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 6,
+    "p": 4,
+    "m": "Round 6: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 6,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Marrickville"
+   },
+   {
+    "r": 6,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Newtown · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 7,
+    "p": 0,
+    "m": "COMMANDER JORGE is the new Mayor"
+   },
+   {
+    "r": 7,
+    "p": 0,
+    "m": "Southerly Buster: A wall of wind slams one zone."
+   },
+   {
+    "r": 7,
+    "p": 0,
+    "m": "Round 7: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 7,
+    "p": 0,
+    "m": "Mayor COMMANDER JORGE declares TYRANT RACHEL an OUTLAW"
+   },
+   {
+    "r": 7,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Comms Relay in The Domain"
+   },
+   {
+    "r": 7,
+    "p": 2,
+    "m": "Round 7: TYRANT RACHEL takes command"
+   },
+   {
+    "r": 7,
+    "p": 2,
+    "m": "TYRANT RACHEL captures The Rocks · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 7,
+    "p": 4,
+    "m": "Round 7: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 7,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY rallies 2 fresh troops in Newtown"
+   },
+   {
+    "r": 7,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Port Botany · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 7,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY builds a Town Hall in Rockdale"
+   },
+   {
+    "r": 7,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Glebe · TYRANT RACHEL loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "MOLLY, MOLLY, MOLLY collects the bounty on TYRANT RACHEL"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "Round 8: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "Mayor COMMANDER JORGE declares TYRANT RACHEL an OUTLAW"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Lane Cove"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Ryde"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Parramatta"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Strathfield"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Leichhardt"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Coogee"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "TYRANT RACHEL's commander was cut off and captured in Coogee!"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Double Bay"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Parramatta"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Marrickville · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Mascot · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Newtown · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Glebe · MOLLY, MOLLY, MOLLY loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "MOLLY, MOLLY, MOLLY's commander was cut off and captured in Glebe!"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Balmain"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE captures The Rocks"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE collects the bounty on TYRANT RACHEL"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "TYRANT RACHEL has been eliminated by COMMANDER JORGE"
+   },
+   {
+    "r": 8,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Balmain"
+   },
+   {
+    "r": 8,
+    "p": 4,
+    "m": "Round 8: MOLLY, MOLLY, MOLLY takes command"
+   },
+   {
+    "r": 8,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY builds a Comms Relay in Cronulla"
+   },
+   {
+    "r": 8,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Mascot · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 8,
+    "p": 4,
+    "m": "MOLLY, MOLLY, MOLLY captures Newtown · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 9,
+    "p": 0,
+    "m": "Supply Drop: A crate of volunteers lands behind the lines."
+   },
+   {
+    "r": 9,
+    "p": 0,
+    "m": "COMMANDER JORGE held 4 Town Halls for a full round"
+   }
+  ],
+  "turnCount": 34,
+  "dealOrder": [
+   "darling_harbour",
+   "balmain",
+   "olympic_park",
+   "ryde",
+   "leichhardt",
+   "cronulla",
+   "kurnell",
+   "marrickville",
+   "watsons_bay",
+   "camperdown",
+   "double_bay",
+   "the_rocks",
+   "randwick",
+   "north_sydney",
+   "drummoyne",
+   "bondi",
+   "newtown",
+   "chatswood",
+   "town_hall",
+   "paddington",
+   "coogee",
+   "kirribilli",
+   "strathfield",
+   "surry_hills",
+   "rockdale",
+   "domain",
+   "haymarket",
+   "kings_cross",
+   "parramatta",
+   "la_perouse",
+   "maroubra",
+   "mosman",
+   "manly",
+   "mascot",
+   "lane_cove",
+   "glebe",
+   "circular_quay",
+   "botany"
+  ]
+ },
+ "mapId": "sydney",
+ "mapName": "Sydney",
+ "map": {
+  "id": "sydney",
+  "name": "Sydney",
+  "subtitle": "The Harbour City",
+  "style": "harbour",
+  "region": "Australia",
+  "blurb": "Opera House, Harbour Bridge and the beaches: the harbour cuts the city in two.",
+  "width": 1000,
+  "height": 1054,
+  "background": null,
+  "zones": [
+   {
+    "id": "cbd",
+    "name": "The CBD",
+    "bonus": 5,
+    "color": "#e8c15a"
+   },
+   {
+    "id": "east",
+    "name": "Eastern Suburbs",
+    "bonus": 4,
+    "color": "#4ac6c4"
+   },
+   {
+    "id": "inner_west",
+    "name": "Inner West",
+    "bonus": 3,
+    "color": "#d86a4a"
+   },
+   {
+    "id": "north_shore",
+    "name": "North Shore",
+    "bonus": 4,
+    "color": "#5a8fe8"
+   },
+   {
+    "id": "south",
+    "name": "Botany Bay",
+    "bonus": 3,
+    "color": "#c9a36a"
+   },
+   {
+    "id": "west",
+    "name": "Parramatta & the West",
+    "bonus": 3,
+    "color": "#7fc46a"
+   }
+  ],
+  "districts": [
+   {
+    "id": "circular_quay",
+    "name": "Circular Quay",
+    "zone": "cbd",
+    "worth": 2,
+    "urban": 1,
+    "landmark": "Sydney Opera House",
+    "poly": [
+     [
+      [
+       594,
+       419.8
+      ],
+      [
+       618.9,
+       381.1
+      ],
+      [
+       615.4,
+       359.4
+      ],
+      [
+       634,
+       370.1
+      ],
+      [
+       660.4,
+       362.6
+      ],
+      [
+       667.5,
+       381.8
+      ],
+      [
+       678.9,
+       384.1
+      ],
+      [
+       691.2,
+       348.3
+      ],
+      [
+       712,
+       374.1
+      ],
+      [
+       717.7,
+       418.4
+      ],
+      [
+       695.3,
+       440.3
+      ],
+      [
+       669.1,
+       441.7
+      ],
+      [
+       660.6,
+       453.3
+      ],
+      [
+       626.1,
+       454.7
+      ],
+      [
+       614.5,
+       464.8
+      ],
+      [
+       599.2,
+       457.3
+      ],
+      [
+       599.8,
+       449.2
+      ],
+      [
+       619.1,
+       444
+      ]
+     ]
+    ],
+    "center": [
+     660.7,
+     401.3
+    ],
+    "area": 8559
+   },
+   {
+    "id": "the_rocks",
+    "name": "The Rocks",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": "Harbour Bridge Pylon",
+    "poly": [
+     [
+      [
+       584.4,
+       378.6
+      ],
+      [
+       593.6,
+       370.1
+      ],
+      [
+       596.3,
+       344.8
+      ],
+      [
+       598.3,
+       355.1
+      ],
+      [
+       615.2,
+       356.4
+      ],
+      [
+       618.9,
+       381.2
+      ],
+      [
+       594.3,
+       420
+      ],
+      [
+       619.6,
+       444.4
+      ],
+      [
+       600,
+       449.2
+      ],
+      [
+       598.2,
+       458.4
+      ],
+      [
+       586.1,
+       458.8
+      ]
+     ],
+     [
+      [
+       501.9,
+       356.1
+      ],
+      [
+       547.9,
+       342.8
+      ],
+      [
+       558.5,
+       361.4
+      ],
+      [
+       555.7,
+       375.6
+      ],
+      [
+       532.4,
+       392.2
+      ],
+      [
+       507.7,
+       396.7
+      ],
+      [
+       502.3,
+       390.5
+      ],
+      [
+       509.8,
+       370.1
+      ]
+     ]
+    ],
+    "center": [
+     595.7,
+     400.6
+    ],
+    "area": 4321.4
+   },
+   {
+    "id": "town_hall",
+    "name": "Town Hall",
+    "zone": "cbd",
+    "worth": 2,
+    "urban": 1,
+    "landmark": "Sydney Tower",
+    "poly": [
+     [
+      [
+       560.4,
+       539.5
+      ],
+      [
+       569,
+       521.1
+      ],
+      [
+       560.8,
+       493.5
+      ],
+      [
+       571.1,
+       497.8
+      ],
+      [
+       577,
+       513.8
+      ],
+      [
+       587.1,
+       506
+      ],
+      [
+       586.1,
+       458.8
+      ],
+      [
+       599.2,
+       457.3
+      ],
+      [
+       614.4,
+       464.7
+      ],
+      [
+       626.1,
+       454.6
+      ],
+      [
+       632.2,
+       457.3
+      ],
+      [
+       625.5,
+       478.2
+      ],
+      [
+       641.7,
+       488.3
+      ],
+      [
+       648.4,
+       505.9
+      ],
+      [
+       639.3,
+       512.6
+      ],
+      [
+       639.9,
+       527.7
+      ],
+      [
+       652.7,
+       528.8
+      ],
+      [
+       657.6,
+       543
+      ],
+      [
+       640.9,
+       550.7
+      ],
+      [
+       644.6,
+       561.9
+      ],
+      [
+       621.9,
+       569.2
+      ],
+      [
+       619,
+       546.5
+      ],
+      [
+       611.5,
+       541.1
+      ],
+      [
+       589,
+       546.3
+      ],
+      [
+       576.3,
+       537.6
+      ]
+     ]
+    ],
+    "center": [
+     613.3,
+     509.3
+    ],
+    "area": 5871.4
+   },
+   {
+    "id": "darling_harbour",
+    "name": "Darling Harbour",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       489.1,
+       460.9
+      ],
+      [
+       499.9,
+       431.6
+      ],
+      [
+       516,
+       432
+      ],
+      [
+       517.7,
+       419.1
+      ],
+      [
+       524,
+       427.1
+      ],
+      [
+       534.6,
+       427.2
+      ],
+      [
+       564.8,
+       491.2
+      ],
+      [
+       560.8,
+       495
+      ],
+      [
+       569.1,
+       521
+      ],
+      [
+       558.2,
+       541.5
+      ],
+      [
+       539.2,
+       541.1
+      ],
+      [
+       537,
+       548.2
+      ],
+      [
+       522.9,
+       542.5
+      ],
+      [
+       522.6,
+       535.4
+      ],
+      [
+       508.3,
+       534.8
+      ],
+      [
+       504.3,
+       517
+      ],
+      [
+       513.5,
+       510.4
+      ],
+      [
+       492.7,
+       487.8
+      ]
+     ]
+    ],
+    "center": [
+     523.8,
+     474.4
+    ],
+    "area": 6443.6
+   },
+   {
+    "id": "haymarket",
+    "name": "Haymarket",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 1,
+    "landmark": "Chinatown",
+    "poly": [
+     [
+      [
+       525.9,
+       573
+      ],
+      [
+       542.8,
+       560.9
+      ],
+      [
+       538.9,
+       541.1
+      ],
+      [
+       576.5,
+       537.5
+      ],
+      [
+       588.8,
+       546.2
+      ],
+      [
+       611.5,
+       541
+      ],
+      [
+       619,
+       546.4
+      ],
+      [
+       620.5,
+       567.4
+      ],
+      [
+       598.9,
+       568.7
+      ],
+      [
+       577.7,
+       601.1
+      ],
+      [
+       567,
+       595.3
+      ],
+      [
+       554.1,
+       602.1
+      ],
+      [
+       555,
+       626.5
+      ],
+      [
+       546.1,
+       631.5
+      ],
+      [
+       533.6,
+       617.9
+      ],
+      [
+       543.8,
+       602.7
+      ],
+      [
+       529.9,
+       596.4
+      ],
+      [
+       531.7,
+       581.7
+      ],
+      [
+       539,
+       583
+      ],
+      [
+       551.6,
+       572
+      ]
+     ]
+    ],
+    "center": [
+     558.2,
+     589.1
+    ],
+    "area": 4256.2
+   },
+   {
+    "id": "domain",
+    "name": "The Domain",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 0.4,
+    "landmark": "Royal Botanic Garden",
+    "poly": [
+     [
+      [
+       625.2,
+       478
+      ],
+      [
+       632.2,
+       457.3
+      ],
+      [
+       660.5,
+       453.3
+      ],
+      [
+       669.1,
+       441.7
+      ],
+      [
+       703.8,
+       437
+      ],
+      [
+       718.8,
+       407.3
+      ],
+      [
+       730.1,
+       414
+      ],
+      [
+       734.4,
+       405.4
+      ],
+      [
+       745.7,
+       405.4
+      ],
+      [
+       737.3,
+       454.9
+      ],
+      [
+       755.8,
+       412.9
+      ],
+      [
+       761.4,
+       381
+      ],
+      [
+       773.2,
+       391.3
+      ],
+      [
+       768.8,
+       449.7
+      ],
+      [
+       756.8,
+       460
+      ],
+      [
+       760.2,
+       466.5
+      ],
+      [
+       743.1,
+       475.1
+      ],
+      [
+       742.3,
+       497
+      ],
+      [
+       734.4,
+       487.2
+      ],
+      [
+       723.3,
+       490.4
+      ],
+      [
+       724,
+       513.4
+      ],
+      [
+       710.2,
+       510.2
+      ],
+      [
+       696.9,
+       490.1
+      ],
+      [
+       682.5,
+       494.1
+      ],
+      [
+       687.9,
+       517.5
+      ],
+      [
+       673.3,
+       527.4
+      ],
+      [
+       662.3,
+       525.9
+      ],
+      [
+       657.7,
+       543
+      ],
+      [
+       652.5,
+       529.1
+      ],
+      [
+       639.9,
+       527.8
+      ],
+      [
+       639.2,
+       512.5
+      ],
+      [
+       648.2,
+       505.9
+      ],
+      [
+       641.7,
+       488.5
+      ]
+     ]
+    ],
+    "center": [
+     694.3,
+     463.3
+    ],
+    "area": 9753
+   },
+   {
+    "id": "surry_hills",
+    "name": "Surry Hills",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       533.9,
+       656.3
+      ],
+      [
+       542.2,
+       632.6
+      ],
+      [
+       554.9,
+       626.4
+      ],
+      [
+       554,
+       602.1
+      ],
+      [
+       567.1,
+       595.2
+      ],
+      [
+       577.8,
+       600.9
+      ],
+      [
+       598.8,
+       568.7
+      ],
+      [
+       644.2,
+       562
+      ],
+      [
+       640.7,
+       550.8
+      ],
+      [
+       659.2,
+       543.1
+      ],
+      [
+       654.2,
+       563
+      ],
+      [
+       665.4,
+       572.9
+      ],
+      [
+       662.5,
+       588.3
+      ],
+      [
+       679.6,
+       602.1
+      ],
+      [
+       663.3,
+       609
+      ],
+      [
+       664.6,
+       617.5
+      ],
+      [
+       677.3,
+       623.3
+      ],
+      [
+       662.8,
+       662.5
+      ],
+      [
+       639.7,
+       651.9
+      ],
+      [
+       627.4,
+       661.3
+      ],
+      [
+       623.5,
+       674.1
+      ],
+      [
+       631.8,
+       690.8
+      ],
+      [
+       612,
+       684.1
+      ],
+      [
+       585.5,
+       692.5
+      ],
+      [
+       556.3,
+       676.9
+      ],
+      [
+       550.7,
+       662.1
+      ],
+      [
+       541.3,
+       666.9
+      ]
+     ]
+    ],
+    "center": [
+     612.8,
+     620.4
+    ],
+    "area": 12210.8
+   },
+   {
+    "id": "kings_cross",
+    "name": "Kings Cross",
+    "zone": "cbd",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": "The Coca-Cola Sign",
+    "poly": [
+     [
+      [
+       654.1,
+       563.3
+      ],
+      [
+       662.2,
+       525.5
+      ],
+      [
+       673.3,
+       527.4
+      ],
+      [
+       687.8,
+       517.4
+      ],
+      [
+       678.9,
+       496
+      ],
+      [
+       696.8,
+       490
+      ],
+      [
+       710.2,
+       510.2
+      ],
+      [
+       719.7,
+       514.3
+      ],
+      [
+       724,
+       513.1
+      ],
+      [
+       723.4,
+       490.1
+      ],
+      [
+       734.4,
+       487
+      ],
+      [
+       742.3,
+       496.7
+      ],
+      [
+       743,
+       475
+      ],
+      [
+       762.9,
+       488.6
+      ],
+      [
+       752.8,
+       503.5
+      ],
+      [
+       761.4,
+       519.8
+      ],
+      [
+       749.9,
+       541.4
+      ],
+      [
+       750.6,
+       562.2
+      ],
+      [
+       739.9,
+       570
+      ],
+      [
+       718.9,
+       560.5
+      ],
+      [
+       680.8,
+       558.1
+      ],
+      [
+       662.1,
+       566.1
+      ]
+     ]
+    ],
+    "center": [
+     720,
+     522.7
+    ],
+    "area": 5785.8
+   },
+   {
+    "id": "paddington",
+    "name": "Paddington",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.85,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       662.1,
+       566.1
+      ],
+      [
+       680.8,
+       558.1
+      ],
+      [
+       718.9,
+       560.5
+      ],
+      [
+       739.8,
+       569.9
+      ],
+      [
+       758.4,
+       562.8
+      ],
+      [
+       777.7,
+       581.8
+      ],
+      [
+       775,
+       598.7
+      ],
+      [
+       791.4,
+       599.8
+      ],
+      [
+       798.7,
+       624.2
+      ],
+      [
+       791.8,
+       632.8
+      ],
+      [
+       778.9,
+       623.3
+      ],
+      [
+       764.8,
+       633
+      ],
+      [
+       746.7,
+       626.7
+      ],
+      [
+       746.9,
+       646.3
+      ],
+      [
+       736.4,
+       648.2
+      ],
+      [
+       744.9,
+       623.7
+      ],
+      [
+       730.2,
+       628.4
+      ],
+      [
+       722,
+       624.3
+      ],
+      [
+       718.7,
+       652.8
+      ],
+      [
+       690.1,
+       639.9
+      ],
+      [
+       669.4,
+       651
+      ],
+      [
+       666.4,
+       642
+      ],
+      [
+       677,
+       623.6
+      ],
+      [
+       664.7,
+       617.6
+      ],
+      [
+       663.2,
+       609
+      ],
+      [
+       679.2,
+       601.9
+      ],
+      [
+       662.4,
+       588.4
+      ]
+     ]
+    ],
+    "center": [
+     732.1,
+     605.5
+    ],
+    "area": 8608.5
+   },
+   {
+    "id": "bondi",
+    "name": "Bondi",
+    "zone": "east",
+    "worth": 2,
+    "urban": 0.7,
+    "landmark": "Bondi Beach",
+    "poly": [
+     [
+      [
+       798.7,
+       624.2
+      ],
+      [
+       795.1,
+       607.2
+      ],
+      [
+       813.9,
+       609.3
+      ],
+      [
+       801.4,
+       596.6
+      ],
+      [
+       825.6,
+       591.8
+      ],
+      [
+       814.7,
+       572.5
+      ],
+      [
+       855.1,
+       546.5
+      ],
+      [
+       843.2,
+       529.8
+      ],
+      [
+       848.4,
+       523.2
+      ],
+      [
+       865.8,
+       520.6
+      ],
+      [
+       859.2,
+       502.4
+      ],
+      [
+       870.1,
+       500.5
+      ],
+      [
+       867.6,
+       486.8
+      ],
+      [
+       857.5,
+       481.7
+      ],
+      [
+       869.8,
+       455.7
+      ],
+      [
+       894.5,
+       472.3
+      ],
+      [
+       909,
+       453.2
+      ],
+      [
+       922.3,
+       446.9
+      ],
+      [
+       915.6,
+       503.6
+      ],
+      [
+       918.7,
+       542.2
+      ],
+      [
+       908.4,
+       566.3
+      ],
+      [
+       906.4,
+       553.3
+      ],
+      [
+       894.4,
+       556.1
+      ],
+      [
+       887.5,
+       566.5
+      ],
+      [
+       886.7,
+       592.8
+      ],
+      [
+       866.3,
+       610.8
+      ],
+      [
+       860.3,
+       653.5
+      ],
+      [
+       853.2,
+       659.6
+      ],
+      [
+       850.9,
+       647.4
+      ],
+      [
+       837,
+       649.2
+      ],
+      [
+       825.8,
+       631.5
+      ]
+     ]
+    ],
+    "center": [
+     882.7,
+     549.9
+    ],
+    "area": 11195
+   },
+   {
+    "id": "double_bay",
+    "name": "Double Bay",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       743.4,
+       474.9
+      ],
+      [
+       759.9,
+       466.6
+      ],
+      [
+       756.6,
+       460.1
+      ],
+      [
+       768.4,
+       450.4
+      ],
+      [
+       765,
+       461.8
+      ],
+      [
+       775.6,
+       477.3
+      ],
+      [
+       770.8,
+       494.5
+      ],
+      [
+       777.7,
+       495.6
+      ],
+      [
+       788.7,
+       459.1
+      ],
+      [
+       801.6,
+       444.9
+      ],
+      [
+       812.9,
+       457.3
+      ],
+      [
+       812.3,
+       484.5
+      ],
+      [
+       819.8,
+       483.3
+      ],
+      [
+       831.1,
+       467.3
+      ],
+      [
+       832.8,
+       452.1
+      ],
+      [
+       849,
+       455.2
+      ],
+      [
+       851.8,
+       469.9
+      ],
+      [
+       863.4,
+       468.9
+      ],
+      [
+       857.7,
+       481.5
+      ],
+      [
+       867.6,
+       486.6
+      ],
+      [
+       870.2,
+       500.7
+      ],
+      [
+       859.4,
+       502.7
+      ],
+      [
+       865.9,
+       520.7
+      ],
+      [
+       848.2,
+       523.4
+      ],
+      [
+       843.3,
+       530
+      ],
+      [
+       855.4,
+       546.4
+      ],
+      [
+       815,
+       572.4
+      ],
+      [
+       825.8,
+       591.7
+      ],
+      [
+       801.7,
+       596.7
+      ],
+      [
+       813.8,
+       609.6
+      ],
+      [
+       774.8,
+       598.8
+      ],
+      [
+       777.7,
+       581.8
+      ],
+      [
+       769.5,
+       569.3
+      ],
+      [
+       750.6,
+       562.2
+      ],
+      [
+       749.9,
+       541.3
+      ],
+      [
+       761.3,
+       519.8
+      ],
+      [
+       752.8,
+       503.5
+      ],
+      [
+       763.5,
+       490.6
+      ]
+     ]
+    ],
+    "center": [
+     801.7,
+     526.7
+    ],
+    "area": 11819
+   },
+   {
+    "id": "randwick",
+    "name": "Randwick",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.7,
+    "landmark": "Royal Randwick",
+    "poly": [
+     [
+      [
+       612.4,
+       684.4
+      ],
+      [
+       631.8,
+       690.5
+      ],
+      [
+       623.4,
+       674
+      ],
+      [
+       627.3,
+       661.4
+      ],
+      [
+       639.6,
+       651.8
+      ],
+      [
+       662.8,
+       662.2
+      ],
+      [
+       669.4,
+       651
+      ],
+      [
+       690,
+       639.8
+      ],
+      [
+       718.5,
+       652.5
+      ],
+      [
+       721.7,
+       624
+      ],
+      [
+       730.2,
+       628.3
+      ],
+      [
+       744.8,
+       623.3
+      ],
+      [
+       753.2,
+       630.9
+      ],
+      [
+       771.8,
+       631.6
+      ],
+      [
+       779.8,
+       642.9
+      ],
+      [
+       763.9,
+       664.9
+      ],
+      [
+       769.2,
+       678.9
+      ],
+      [
+       743.4,
+       679.8
+      ],
+      [
+       759.7,
+       689.5
+      ],
+      [
+       725.8,
+       729.6
+      ],
+      [
+       726.4,
+       742.4
+      ],
+      [
+       708,
+       737.1
+      ],
+      [
+       699.7,
+       720.3
+      ],
+      [
+       688.9,
+       728.5
+      ],
+      [
+       677.2,
+       721.9
+      ],
+      [
+       665.9,
+       732.1
+      ],
+      [
+       664.9,
+       707.8
+      ],
+      [
+       652.4,
+       701.9
+      ],
+      [
+       639.4,
+       711
+      ],
+      [
+       623.6,
+       711.8
+      ],
+      [
+       613.9,
+       703.8
+      ]
+     ]
+    ],
+    "center": [
+     687.4,
+     682.1
+    ],
+    "area": 10682.7
+   },
+   {
+    "id": "coogee",
+    "name": "Coogee",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.65,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       725.6,
+       729.7
+      ],
+      [
+       759.5,
+       689.8
+      ],
+      [
+       742.2,
+       679.6
+      ],
+      [
+       768.9,
+       678.7
+      ],
+      [
+       763.9,
+       664.9
+      ],
+      [
+       780.2,
+       645.1
+      ],
+      [
+       771.8,
+       631.6
+      ],
+      [
+       777.1,
+       623.2
+      ],
+      [
+       791.7,
+       632.7
+      ],
+      [
+       798.7,
+       624.2
+      ],
+      [
+       816.9,
+       625.4
+      ],
+      [
+       837.1,
+       649.1
+      ],
+      [
+       850.9,
+       647.3
+      ],
+      [
+       853.1,
+       659.6
+      ],
+      [
+       840.6,
+       665.8
+      ],
+      [
+       834.2,
+       662.2
+      ],
+      [
+       817.5,
+       686.2
+      ],
+      [
+       818.2,
+       718.3
+      ],
+      [
+       809.2,
+       734.1
+      ],
+      [
+       821.1,
+       740.6
+      ],
+      [
+       793.2,
+       766.3
+      ],
+      [
+       792.4,
+       781.9
+      ],
+      [
+       770.3,
+       775.1
+      ],
+      [
+       762.5,
+       755.9
+      ],
+      [
+       741.3,
+       759.2
+      ]
+     ]
+    ],
+    "center": [
+     782.6,
+     704
+    ],
+    "area": 9801.1
+   },
+   {
+    "id": "watsons_bay",
+    "name": "Watsons Bay",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.4,
+    "landmark": "Hornby Lighthouse",
+    "poly": [
+     [
+      [
+       870,
+       364
+      ],
+      [
+       879.9,
+       347.8
+      ],
+      [
+       892.4,
+       369.4
+      ],
+      [
+       894.7,
+       354.3
+      ],
+      [
+       902.5,
+       361.3
+      ],
+      [
+       901.3,
+       350
+      ],
+      [
+       908.3,
+       343.8
+      ],
+      [
+       895.4,
+       319.9
+      ],
+      [
+       900.4,
+       313.9
+      ],
+      [
+       898.5,
+       284.9
+      ],
+      [
+       926.5,
+       354
+      ],
+      [
+       927.9,
+       405.4
+      ],
+      [
+       922.3,
+       446.9
+      ],
+      [
+       909,
+       453.2
+      ],
+      [
+       894.5,
+       472.5
+      ],
+      [
+       872.7,
+       455.3
+      ],
+      [
+       882.5,
+       458.8
+      ],
+      [
+       886.1,
+       431.8
+      ]
+     ],
+     [
+      [
+       800.3,
+       315.5
+      ],
+      [
+       804.1,
+       307.4
+      ],
+      [
+       815.6,
+       307.5
+      ],
+      [
+       815.6,
+       292.4
+      ],
+      [
+       825.6,
+       287.8
+      ],
+      [
+       824,
+       270.4
+      ],
+      [
+       841.8,
+       270.4
+      ],
+      [
+       846.5,
+       254.1
+      ],
+      [
+       840.4,
+       244
+      ],
+      [
+       846.5,
+       248.3
+      ],
+      [
+       856.1,
+       242
+      ],
+      [
+       867,
+       255.9
+      ],
+      [
+       845.6,
+       269.3
+      ],
+      [
+       855.7,
+       296.1
+      ],
+      [
+       849.3,
+       303.5
+      ],
+      [
+       831.1,
+       300.4
+      ],
+      [
+       840.8,
+       314.4
+      ],
+      [
+       838.8,
+       323.7
+      ],
+      [
+       820.8,
+       315.2
+      ],
+      [
+       817.9,
+       320.5
+      ],
+      [
+       822.8,
+       362.3
+      ],
+      [
+       812.9,
+       353.5
+      ]
+     ]
+    ],
+    "center": [
+     901.5,
+     387.4
+    ],
+    "area": 7994.6
+   },
+   {
+    "id": "maroubra",
+    "name": "Maroubra",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.55,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       613.2,
+       731.4
+      ],
+      [
+       621.1,
+       726.3
+      ],
+      [
+       613.9,
+       703.8
+      ],
+      [
+       623.9,
+       711.8
+      ],
+      [
+       639.3,
+       711
+      ],
+      [
+       652.3,
+       701.8
+      ],
+      [
+       665,
+       707.8
+      ],
+      [
+       666.2,
+       731.9
+      ],
+      [
+       677.2,
+       721.7
+      ],
+      [
+       688.8,
+       728.4
+      ],
+      [
+       699.8,
+       720
+      ],
+      [
+       708,
+       736.9
+      ],
+      [
+       726.2,
+       742.3
+      ],
+      [
+       734.5,
+       738.6
+      ],
+      [
+       734.9,
+       753.1
+      ],
+      [
+       741.2,
+       759
+      ],
+      [
+       762.4,
+       755.8
+      ],
+      [
+       770.5,
+       775.1
+      ],
+      [
+       811.3,
+       788.5
+      ],
+      [
+       802.5,
+       801
+      ],
+      [
+       805.6,
+       814.4
+      ],
+      [
+       796.2,
+       820.8
+      ],
+      [
+       770.5,
+       813.9
+      ],
+      [
+       770.4,
+       820.7
+      ],
+      [
+       782.1,
+       828
+      ],
+      [
+       780.2,
+       835.7
+      ],
+      [
+       746.6,
+       850.2
+      ],
+      [
+       736.2,
+       822.7
+      ],
+      [
+       721.7,
+       822.6
+      ],
+      [
+       715,
+       831.3
+      ],
+      [
+       700.3,
+       833.4
+      ],
+      [
+       689.3,
+       823.1
+      ],
+      [
+       669.8,
+       826.5
+      ],
+      [
+       659.2,
+       805.3
+      ],
+      [
+       642.5,
+       797
+      ],
+      [
+       633.4,
+       805.3
+      ],
+      [
+       617.1,
+       784.3
+      ],
+      [
+       625.7,
+       762.6
+      ],
+      [
+       621.5,
+       753.2
+      ],
+      [
+       627.1,
+       749.8
+      ]
+     ]
+    ],
+    "center": [
+     701.7,
+     779.7
+    ],
+    "area": 15193.9
+   },
+   {
+    "id": "glebe",
+    "name": "Glebe",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.85,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       404,
+       463.3
+      ],
+      [
+       410.8,
+       450.6
+      ],
+      [
+       428.4,
+       441.4
+      ],
+      [
+       444.5,
+       445.1
+      ],
+      [
+       459.2,
+       457.4
+      ],
+      [
+       469.2,
+       445.3
+      ],
+      [
+       485,
+       445.1
+      ],
+      [
+       479.8,
+       462.6
+      ],
+      [
+       460.7,
+       478.3
+      ],
+      [
+       441.5,
+       475.9
+      ],
+      [
+       440.8,
+       483.3
+      ],
+      [
+       468.5,
+       485.7
+      ],
+      [
+       499.1,
+       510.2
+      ],
+      [
+       508.3,
+       534.8
+      ],
+      [
+       450.5,
+       538.8
+      ],
+      [
+       436.9,
+       544.7
+      ],
+      [
+       436.4,
+       550.6
+      ],
+      [
+       421.5,
+       553.6
+      ],
+      [
+       415.5,
+       543.7
+      ],
+      [
+       425,
+       519.2
+      ],
+      [
+       411.6,
+       507.4
+      ],
+      [
+       414,
+       480.3
+      ]
+     ]
+    ],
+    "center": [
+     447.3,
+     496.5
+    ],
+    "area": 6653.6
+   },
+   {
+    "id": "newtown",
+    "name": "Newtown",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.9,
+    "landmark": "King Street",
+    "poly": [
+     [
+      [
+       403.1,
+       577.6
+      ],
+      [
+       418.1,
+       567.5
+      ],
+      [
+       421.5,
+       553.6
+      ],
+      [
+       454.5,
+       540.1
+      ],
+      [
+       442.8,
+       550.6
+      ],
+      [
+       458.3,
+       552.8
+      ],
+      [
+       460.4,
+       571
+      ],
+      [
+       471.1,
+       573.5
+      ],
+      [
+       486,
+       590.7
+      ],
+      [
+       502.6,
+       615.2
+      ],
+      [
+       506.7,
+       633.6
+      ],
+      [
+       535.3,
+       650.4
+      ],
+      [
+       533.9,
+       656.3
+      ],
+      [
+       529.7,
+       662
+      ],
+      [
+       503.3,
+       651.6
+      ],
+      [
+       493.3,
+       661.3
+      ],
+      [
+       493.6,
+       670.1
+      ],
+      [
+       484.3,
+       672
+      ],
+      [
+       455.7,
+       654.8
+      ],
+      [
+       436.5,
+       669.7
+      ],
+      [
+       428.8,
+       664.3
+      ],
+      [
+       440.5,
+       648.2
+      ],
+      [
+       423.4,
+       647.3
+      ],
+      [
+       421.7,
+       632.5
+      ],
+      [
+       430.3,
+       629.5
+      ],
+      [
+       415.2,
+       609.4
+      ],
+      [
+       420.7,
+       589.5
+      ]
+     ]
+    ],
+    "center": [
+     455.1,
+     600.1
+    ],
+    "area": 8223
+   },
+   {
+    "id": "camperdown",
+    "name": "Camperdown",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.8,
+    "landmark": "University of Sydney",
+    "poly": [
+     [
+      [
+       442.1,
+       550.7
+      ],
+      [
+       454.5,
+       540.1
+      ],
+      [
+       477.3,
+       533.9
+      ],
+      [
+       489.2,
+       539.3
+      ],
+      [
+       523,
+       535.4
+      ],
+      [
+       523,
+       542.5
+      ],
+      [
+       544,
+       555.3
+      ],
+      [
+       526,
+       572.9
+      ],
+      [
+       551.8,
+       572.1
+      ],
+      [
+       538.9,
+       583.1
+      ],
+      [
+       531.7,
+       582.1
+      ],
+      [
+       530,
+       596.5
+      ],
+      [
+       544.1,
+       602.7
+      ],
+      [
+       533.7,
+       617.6
+      ],
+      [
+       542.3,
+       632.5
+      ],
+      [
+       535.3,
+       650.4
+      ],
+      [
+       506.7,
+       633.7
+      ],
+      [
+       502.5,
+       615.2
+      ],
+      [
+       486,
+       590.8
+      ],
+      [
+       471.1,
+       573.5
+      ],
+      [
+       460.3,
+       571.1
+      ],
+      [
+       458,
+       552.8
+      ]
+     ]
+    ],
+    "center": [
+     509.1,
+     593.6
+    ],
+    "area": 5812.5
+   },
+   {
+    "id": "balmain",
+    "name": "Balmain",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       386.6,
+       422.5
+      ],
+      [
+       409.6,
+       397.6
+      ],
+      [
+       434.1,
+       353.1
+      ],
+      [
+       443.5,
+       351.2
+      ],
+      [
+       491.1,
+       302.5
+      ],
+      [
+       509.8,
+       301
+      ],
+      [
+       493.2,
+       317.2
+      ],
+      [
+       497.6,
+       323.2
+      ],
+      [
+       506,
+       321.1
+      ],
+      [
+       504.5,
+       329.3
+      ],
+      [
+       515.8,
+       341.8
+      ],
+      [
+       498.4,
+       345.5
+      ],
+      [
+       509.9,
+       370.2
+      ],
+      [
+       502.3,
+       390.3
+      ],
+      [
+       507.7,
+       396.7
+      ],
+      [
+       498.8,
+       405.4
+      ],
+      [
+       472.3,
+       408.3
+      ],
+      [
+       462.9,
+       425.1
+      ],
+      [
+       468.2,
+       428.3
+      ],
+      [
+       479.3,
+       414.3
+      ],
+      [
+       486.4,
+       414
+      ],
+      [
+       491.6,
+       424.2
+      ],
+      [
+       484.6,
+       445.7
+      ],
+      [
+       469.2,
+       445.3
+      ],
+      [
+       459.3,
+       457.6
+      ],
+      [
+       436.1,
+       440.9
+      ],
+      [
+       410.8,
+       450.6
+      ],
+      [
+       400,
+       446.1
+      ],
+      [
+       395.5,
+       422.5
+      ]
+     ],
+     [
+      [
+       366,
+       393.6
+      ],
+      [
+       376.6,
+       378.9
+      ],
+      [
+       381,
+       344.7
+      ],
+      [
+       393.7,
+       335.9
+      ],
+      [
+       389.2,
+       322.8
+      ],
+      [
+       396.9,
+       317.9
+      ],
+      [
+       398.1,
+       349.5
+      ],
+      [
+       410.3,
+       375.1
+      ],
+      [
+       382.5,
+       403.4
+      ]
+     ]
+    ],
+    "center": [
+     462.6,
+     380.3
+    ],
+    "area": 11630.2
+   },
+   {
+    "id": "leichhardt",
+    "name": "Leichhardt",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       222.1,
+       598
+      ],
+      [
+       234.7,
+       566.3
+      ],
+      [
+       253.4,
+       550
+      ],
+      [
+       248.3,
+       525.8
+      ],
+      [
+       270.6,
+       500.5
+      ],
+      [
+       274.1,
+       479.3
+      ],
+      [
+       281.1,
+       478.5
+      ],
+      [
+       274.6,
+       460.4
+      ],
+      [
+       288.6,
+       439.4
+      ],
+      [
+       287.7,
+       427.2
+      ],
+      [
+       319.2,
+       427
+      ],
+      [
+       323.1,
+       422.2
+      ],
+      [
+       342.1,
+       425.8
+      ],
+      [
+       352.8,
+       408.7
+      ],
+      [
+       368.9,
+       416.5
+      ],
+      [
+       354.4,
+       423
+      ],
+      [
+       359.8,
+       437.9
+      ],
+      [
+       365.7,
+       436.3
+      ],
+      [
+       362.4,
+       443.1
+      ],
+      [
+       342,
+       457.4
+      ],
+      [
+       360.8,
+       461.2
+      ],
+      [
+       366.1,
+       474.6
+      ],
+      [
+       371.4,
+       443.4
+      ],
+      [
+       386.6,
+       422.6
+      ],
+      [
+       395.1,
+       422.1
+      ],
+      [
+       400,
+       446
+      ],
+      [
+       410.8,
+       450.6
+      ],
+      [
+       404,
+       463.3
+      ],
+      [
+       414,
+       480.3
+      ],
+      [
+       411.6,
+       507.3
+      ],
+      [
+       425.1,
+       519.2
+      ],
+      [
+       415.6,
+       543.6
+      ],
+      [
+       421.5,
+       553.6
+      ],
+      [
+       416.8,
+       563.3
+      ],
+      [
+       402.4,
+       560.8
+      ],
+      [
+       392.5,
+       571.1
+      ],
+      [
+       383,
+       568.2
+      ],
+      [
+       376.7,
+       557.1
+      ],
+      [
+       350.3,
+       560.5
+      ],
+      [
+       338.9,
+       576.6
+      ],
+      [
+       318.8,
+       587.7
+      ],
+      [
+       294.3,
+       589.2
+      ],
+      [
+       275.6,
+       578.4
+      ],
+      [
+       254.9,
+       595.6
+      ],
+      [
+       254.2,
+       613.5
+      ],
+      [
+       232.4,
+       614.1
+      ]
+     ]
+    ],
+    "center": [
+     338.8,
+     513.3
+    ],
+    "area": 22667
+   },
+   {
+    "id": "marrickville",
+    "name": "Marrickville",
+    "zone": "inner_west",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       202.2,
+       643.7
+      ],
+      [
+       212.9,
+       635
+      ],
+      [
+       227.5,
+       634.2
+      ],
+      [
+       232.4,
+       614.1
+      ],
+      [
+       254.9,
+       613.1
+      ],
+      [
+       254.8,
+       595.6
+      ],
+      [
+       275.7,
+       578.3
+      ],
+      [
+       294.3,
+       589.2
+      ],
+      [
+       318.9,
+       587.6
+      ],
+      [
+       338.9,
+       576.6
+      ],
+      [
+       350.2,
+       560.6
+      ],
+      [
+       372.4,
+       556.4
+      ],
+      [
+       392.3,
+       571
+      ],
+      [
+       402.5,
+       560.7
+      ],
+      [
+       416.8,
+       563.3
+      ],
+      [
+       403.4,
+       577.8
+      ],
+      [
+       422.1,
+       594.3
+      ],
+      [
+       415.2,
+       609.3
+      ],
+      [
+       430.4,
+       629.6
+      ],
+      [
+       421.8,
+       632.6
+      ],
+      [
+       423.4,
+       647.1
+      ],
+      [
+       441,
+       647.9
+      ],
+      [
+       429,
+       664.1
+      ],
+      [
+       436.5,
+       669.7
+      ],
+      [
+       428.7,
+       673
+      ],
+      [
+       433.7,
+       683.3
+      ],
+      [
+       429,
+       687.9
+      ],
+      [
+       401.6,
+       685.2
+      ],
+      [
+       395.6,
+       696.4
+      ],
+      [
+       369.8,
+       700
+      ],
+      [
+       360.1,
+       689.7
+      ],
+      [
+       348.8,
+       697
+      ],
+      [
+       340.2,
+       692.4
+      ],
+      [
+       330.7,
+       701.8
+      ],
+      [
+       305.7,
+       697.9
+      ],
+      [
+       296.3,
+       703.8
+      ],
+      [
+       273.3,
+       702.1
+      ],
+      [
+       254.1,
+       692
+      ],
+      [
+       244.3,
+       711.2
+      ],
+      [
+       223.8,
+       703
+      ],
+      [
+       222.7,
+       685.9
+      ],
+      [
+       214.3,
+       680.8
+      ],
+      [
+       213,
+       657.9
+      ]
+     ]
+    ],
+    "center": [
+     324.8,
+     633.4
+    ],
+    "area": 23918.3
+   },
+   {
+    "id": "kirribilli",
+    "name": "Kirribilli",
+    "zone": "north_shore",
+    "worth": 2,
+    "urban": 0.8,
+    "landmark": "Luna Park",
+    "poly": [
+     [
+      [
+       603.2,
+       305.5
+      ],
+      [
+       624.8,
+       287.2
+      ],
+      [
+       623.9,
+       261.5
+      ],
+      [
+       645.5,
+       265.3
+      ],
+      [
+       655.1,
+       256.6
+      ],
+      [
+       650.7,
+       241.1
+      ],
+      [
+       670.1,
+       233.4
+      ],
+      [
+       703.5,
+       282.4
+      ],
+      [
+       694.1,
+       294.3
+      ],
+      [
+       713.8,
+       325.1
+      ],
+      [
+       706.2,
+       335.6
+      ],
+      [
+       696.9,
+       333.6
+      ],
+      [
+       677.8,
+       310.3
+      ],
+      [
+       663.5,
+       312.4
+      ],
+      [
+       647.7,
+       299.3
+      ],
+      [
+       643.1,
+       284.6
+      ],
+      [
+       635.8,
+       290
+      ],
+      [
+       637.3,
+       298.4
+      ],
+      [
+       621.1,
+       305.5
+      ],
+      [
+       618.8,
+       312.5
+      ]
+     ],
+     [
+      [
+       596.3,
+       344.7
+      ],
+      [
+       619.6,
+       331.9
+      ],
+      [
+       639.4,
+       333.3
+      ],
+      [
+       658.8,
+       341.6
+      ],
+      [
+       664.1,
+       351.1
+      ],
+      [
+       660.4,
+       362.7
+      ],
+      [
+       634,
+       370.1
+      ],
+      [
+       614.9,
+       356.5
+      ],
+      [
+       598.2,
+       355
+      ]
+     ]
+    ],
+    "center": [
+     663.7,
+     283.5
+    ],
+    "area": 6304.6
+   },
+   {
+    "id": "north_sydney",
+    "name": "North Sydney",
+    "zone": "north_shore",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       483.7,
+       282
+      ],
+      [
+       496.1,
+       275.2
+      ],
+      [
+       495.4,
+       264.8
+      ],
+      [
+       509.3,
+       251.9
+      ],
+      [
+       502.7,
+       240.8
+      ],
+      [
+       511.3,
+       217.3
+      ],
+      [
+       542.8,
+       201.3
+      ],
+      [
+       545.7,
+       193.5
+      ],
+      [
+       561.8,
+       193.3
+      ],
+      [
+       565,
+       188.7
+      ],
+      [
+       558.8,
+       182.1
+      ],
+      [
+       573.8,
+       173.9
+      ],
+      [
+       574.9,
+       163.1
+      ],
+      [
+       589.3,
+       163
+      ],
+      [
+       601.8,
+       144.1
+      ],
+      [
+       616.9,
+       156.1
+      ],
+      [
+       624.8,
+       122.2
+      ],
+      [
+       636.8,
+       135.1
+      ],
+      [
+       656.6,
+       134.8
+      ],
+      [
+       658.1,
+       166.2
+      ],
+      [
+       650,
+       175.9
+      ],
+      [
+       665.9,
+       177.6
+      ],
+      [
+       667.5,
+       184.5
+      ],
+      [
+       657.6,
+       191.6
+      ],
+      [
+       651.4,
+       209.8
+      ],
+      [
+       667.2,
+       222.3
+      ],
+      [
+       668.4,
+       233.4
+      ],
+      [
+       663,
+       240.4
+      ],
+      [
+       650.9,
+       241.3
+      ],
+      [
+       655.3,
+       256.8
+      ],
+      [
+       645.7,
+       265.4
+      ],
+      [
+       623.8,
+       261.7
+      ],
+      [
+       624.8,
+       287.3
+      ],
+      [
+       603.2,
+       301.9
+      ],
+      [
+       603.4,
+       288.8
+      ],
+      [
+       592.9,
+       285.1
+      ],
+      [
+       586.2,
+       268.5
+      ],
+      [
+       562.8,
+       283.3
+      ],
+      [
+       576.8,
+       289.9
+      ],
+      [
+       573.5,
+       296.5
+      ],
+      [
+       547.4,
+       299.5
+      ],
+      [
+       541.2,
+       294.4
+      ],
+      [
+       542.8,
+       285.9
+      ],
+      [
+       560.9,
+       264.8
+      ],
+      [
+       562.4,
+       254.2
+      ],
+      [
+       541.7,
+       258.5
+      ],
+      [
+       526.7,
+       271.5
+      ],
+      [
+       522.1,
+       263.2
+      ],
+      [
+       532.1,
+       246.2
+      ],
+      [
+       513.9,
+       264.8
+      ],
+      [
+       515.2,
+       285
+      ],
+      [
+       487.8,
+       287
+      ]
+     ]
+    ],
+    "center": [
+     587.4,
+     213.5
+    ],
+    "area": 16556.9
+   },
+   {
+    "id": "mosman",
+    "name": "Mosman",
+    "zone": "north_shore",
+    "worth": 1,
+    "urban": 0.6,
+    "landmark": "Taronga Zoo",
+    "poly": [
+     [
+      [
+       633.4,
+       128
+      ],
+      [
+       647.8,
+       112.7
+      ],
+      [
+       639.1,
+       101.6
+      ],
+      [
+       646,
+       89.1
+      ],
+      [
+       706.3,
+       92.6
+      ],
+      [
+       714.8,
+       101.1
+      ],
+      [
+       712.5,
+       110.7
+      ],
+      [
+       660.7,
+       106.5
+      ],
+      [
+       682.8,
+       115
+      ],
+      [
+       673.2,
+       122
+      ],
+      [
+       712.8,
+       118.5
+      ],
+      [
+       713,
+       140.3
+      ],
+      [
+       690.8,
+       135.2
+      ],
+      [
+       678.5,
+       144.7
+      ],
+      [
+       720.5,
+       148.7
+      ],
+      [
+       731.8,
+       176.9
+      ],
+      [
+       712.2,
+       180.3
+      ],
+      [
+       701.2,
+       173.6
+      ],
+      [
+       691.6,
+       181.5
+      ],
+      [
+       709,
+       186.3
+      ],
+      [
+       709.4,
+       195.8
+      ],
+      [
+       725.4,
+       182.4
+      ],
+      [
+       754.7,
+       190.6
+      ],
+      [
+       740.8,
+       165.7
+      ],
+      [
+       746.6,
+       160.5
+      ],
+      [
+       765.9,
+       169.3
+      ],
+      [
+       770.6,
+       157.7
+      ],
+      [
+       779,
+       163.4
+      ],
+      [
+       783.3,
+       179.6
+      ],
+      [
+       807.9,
+       204.4
+      ],
+      [
+       812.5,
+       241.3
+      ],
+      [
+       825.4,
+       249.2
+      ],
+      [
+       823.8,
+       237.9
+      ],
+      [
+       832.5,
+       238.7
+      ],
+      [
+       846.6,
+       254.1
+      ],
+      [
+       841.8,
+       270.6
+      ],
+      [
+       822.9,
+       272.1
+      ],
+      [
+       825.7,
+       288
+      ],
+      [
+       815.7,
+       292.5
+      ],
+      [
+       815.7,
+       307.7
+      ],
+      [
+       804,
+       307.7
+      ],
+      [
+       800.4,
+       315.5
+      ],
+      [
+       806.3,
+       329.9
+      ],
+      [
+       789.8,
+       319.8
+      ],
+      [
+       778,
+       292.6
+      ],
+      [
+       774.9,
+       303.2
+      ],
+      [
+       754.5,
+       288.4
+      ],
+      [
+       771.4,
+       328.2
+      ],
+      [
+       745.5,
+       306.2
+      ],
+      [
+       729.8,
+       276.8
+      ],
+      [
+       725.6,
+       281.4
+      ],
+      [
+       733.2,
+       305.3
+      ],
+      [
+       709.5,
+       283.5
+      ],
+      [
+       698.7,
+       289.4
+      ],
+      [
+       703.3,
+       282.2
+      ],
+      [
+       678.7,
+       251.5
+      ],
+      [
+       681.8,
+       244
+      ],
+      [
+       651.3,
+       209.8
+      ],
+      [
+       657.5,
+       191.6
+      ],
+      [
+       667.5,
+       184.3
+      ],
+      [
+       665.9,
+       177.6
+      ],
+      [
+       649.6,
+       176.2
+      ],
+      [
+       658.1,
+       166.1
+      ],
+      [
+       656.6,
+       134.8
+      ],
+      [
+       636.7,
+       135.1
+      ]
+     ]
+    ],
+    "center": [
+     730.2,
+     207.1
+    ],
+    "area": 22791.8
+   },
+   {
+    "id": "chatswood",
+    "name": "Chatswood",
+    "zone": "north_shore",
+    "worth": 1,
+    "urban": 0.8,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       391.6,
+       88.7
+      ],
+      [
+       398.3,
+       80.7
+      ],
+      [
+       409.3,
+       88.2
+      ],
+      [
+       426.6,
+       80.3
+      ],
+      [
+       431.8,
+       83.9
+      ],
+      [
+       450.3,
+       70.4
+      ],
+      [
+       474.5,
+       70.6
+      ],
+      [
+       472.7,
+       62.8
+      ],
+      [
+       565.8,
+       55.2
+      ],
+      [
+       558.4,
+       73
+      ],
+      [
+       576.5,
+       68.2
+      ],
+      [
+       585.2,
+       53.6
+      ],
+      [
+       595,
+       72.7
+      ],
+      [
+       613.4,
+       63.4
+      ],
+      [
+       660.4,
+       86.4
+      ],
+      [
+       645.9,
+       89.3
+      ],
+      [
+       639.1,
+       101.7
+      ],
+      [
+       648,
+       112.6
+      ],
+      [
+       633.5,
+       128
+      ],
+      [
+       624.5,
+       122.6
+      ],
+      [
+       616.6,
+       156.4
+      ],
+      [
+       601.6,
+       144.3
+      ],
+      [
+       589.2,
+       163.3
+      ],
+      [
+       575,
+       163.1
+      ],
+      [
+       574,
+       173.9
+      ],
+      [
+       559.1,
+       181.9
+      ],
+      [
+       565.1,
+       188.8
+      ],
+      [
+       561.7,
+       193.5
+      ],
+      [
+       545.9,
+       193.5
+      ],
+      [
+       542.8,
+       201.3
+      ],
+      [
+       511.3,
+       217.3
+      ],
+      [
+       477.6,
+       201.8
+      ],
+      [
+       472.3,
+       184
+      ],
+      [
+       459.4,
+       186.5
+      ],
+      [
+       465.6,
+       163.6
+      ],
+      [
+       455.7,
+       162.4
+      ],
+      [
+       440.1,
+       174.3
+      ],
+      [
+       417,
+       153.7
+      ],
+      [
+       438.2,
+       130.1
+      ],
+      [
+       419.2,
+       119.9
+      ],
+      [
+       415.6,
+       110.2
+      ],
+      [
+       393.4,
+       109
+      ],
+      [
+       398.9,
+       100.7
+      ]
+     ]
+    ],
+    "center": [
+     526.5,
+     137.2
+    ],
+    "area": 25176
+   },
+   {
+    "id": "manly",
+    "name": "Manly",
+    "zone": "north_shore",
+    "worth": 2,
+    "urban": 0.6,
+    "landmark": "Manly Corso",
+    "poly": [
+     [
+      [
+       721,
+       72.9
+      ],
+      [
+       739.9,
+       67.5
+      ],
+      [
+       740.8,
+       74.1
+      ],
+      [
+       755.2,
+       79.8
+      ],
+      [
+       758.5,
+       73.6
+      ],
+      [
+       771.9,
+       72.5
+      ],
+      [
+       776.6,
+       90.6
+      ],
+      [
+       783.8,
+       92.6
+      ],
+      [
+       811.1,
+       87.8
+      ],
+      [
+       819,
+       76.7
+      ],
+      [
+       824.4,
+       83.7
+      ],
+      [
+       847.9,
+       83.9
+      ],
+      [
+       858.9,
+       96.8
+      ],
+      [
+       868.1,
+       89.6
+      ],
+      [
+       885,
+       93.9
+      ],
+      [
+       896.2,
+       123.7
+      ],
+      [
+       885.1,
+       125.2
+      ],
+      [
+       888.7,
+       153.7
+      ],
+      [
+       903.2,
+       175.8
+      ],
+      [
+       919.5,
+       180.4
+      ],
+      [
+       946.4,
+       214.7
+      ],
+      [
+       942.3,
+       239.8
+      ],
+      [
+       930.4,
+       242.5
+      ],
+      [
+       912.5,
+       230.6
+      ],
+      [
+       908.6,
+       247.5
+      ],
+      [
+       897,
+       225.7
+      ],
+      [
+       904.6,
+       208.6
+      ],
+      [
+       895.2,
+       197
+      ],
+      [
+       884.2,
+       197.4
+      ],
+      [
+       885,
+       177.1
+      ],
+      [
+       844.8,
+       162.7
+      ],
+      [
+       866.4,
+       200.7
+      ],
+      [
+       852.4,
+       201
+      ],
+      [
+       838.6,
+       216.8
+      ],
+      [
+       833.7,
+       215.4
+      ],
+      [
+       824.1,
+       196.2
+      ],
+      [
+       806.6,
+       186.6
+      ],
+      [
+       783.3,
+       155.6
+      ],
+      [
+       763.4,
+       151.6
+      ],
+      [
+       761.1,
+       130
+      ],
+      [
+       738.3,
+       125.4
+      ],
+      [
+       749.7,
+       94.1
+      ],
+      [
+       728.3,
+       91.5
+      ]
+     ]
+    ],
+    "center": [
+     839.1,
+     159.1
+    ],
+    "area": 15950.1
+   },
+   {
+    "id": "lane_cove",
+    "name": "Lane Cove",
+    "zone": "north_shore",
+    "worth": 1,
+    "urban": 0.55,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       316.2,
+       129.6
+      ],
+      [
+       328.4,
+       114.2
+      ],
+      [
+       339.1,
+       115.1
+      ],
+      [
+       349.9,
+       105.8
+      ],
+      [
+       361.3,
+       109.9
+      ],
+      [
+       365.5,
+       92.7
+      ],
+      [
+       391.6,
+       88.7
+      ],
+      [
+       399,
+       100.8
+      ],
+      [
+       393.9,
+       109
+      ],
+      [
+       415.7,
+       110.2
+      ],
+      [
+       419.3,
+       119.8
+      ],
+      [
+       438.5,
+       130.3
+      ],
+      [
+       417.1,
+       153.7
+      ],
+      [
+       440,
+       174.3
+      ],
+      [
+       455.8,
+       162.4
+      ],
+      [
+       465.5,
+       163.5
+      ],
+      [
+       459.5,
+       186.4
+      ],
+      [
+       472.4,
+       183.7
+      ],
+      [
+       477.8,
+       202
+      ],
+      [
+       511.3,
+       217.3
+      ],
+      [
+       502.7,
+       240.8
+      ],
+      [
+       488.3,
+       244.1
+      ],
+      [
+       480.2,
+       236.1
+      ],
+      [
+       467.6,
+       235.5
+      ],
+      [
+       461.4,
+       242
+      ],
+      [
+       464.3,
+       254.2
+      ],
+      [
+       447.1,
+       267
+      ],
+      [
+       420.3,
+       255.3
+      ],
+      [
+       433.6,
+       240.5
+      ],
+      [
+       422.8,
+       240.2
+      ],
+      [
+       417.3,
+       251
+      ],
+      [
+       398.8,
+       252.7
+      ],
+      [
+       398.4,
+       234.2
+      ],
+      [
+       390.8,
+       254.9
+      ],
+      [
+       380.5,
+       257.7
+      ],
+      [
+       369.1,
+       245.4
+      ],
+      [
+       365.8,
+       256.9
+      ],
+      [
+       372.5,
+       263.7
+      ],
+      [
+       359.2,
+       274.9
+      ],
+      [
+       355.9,
+       245
+      ],
+      [
+       341.6,
+       241.4
+      ],
+      [
+       341.7,
+       212
+      ],
+      [
+       348.2,
+       201.9
+      ],
+      [
+       333.7,
+       203.3
+      ],
+      [
+       329.2,
+       198.2
+      ],
+      [
+       331.5,
+       164.3
+      ]
+     ]
+    ],
+    "center": [
+     396,
+     179
+    ],
+    "area": 19041.7
+   },
+   {
+    "id": "mascot",
+    "name": "Mascot",
+    "zone": "south",
+    "worth": 2,
+    "urban": 0.5,
+    "landmark": "Kingsford Smith Airport",
+    "poly": [
+     [
+      [
+       404.3,
+       686
+      ],
+      [
+       433.3,
+       685.4
+      ],
+      [
+       428.5,
+       673
+      ],
+      [
+       447.1,
+       666
+      ],
+      [
+       455.6,
+       654.6
+      ],
+      [
+       478.5,
+       670.4
+      ],
+      [
+       493.3,
+       670.2
+      ],
+      [
+       495.1,
+       658.4
+      ],
+      [
+       506.1,
+       651.3
+      ],
+      [
+       529.5,
+       661.9
+      ],
+      [
+       533.9,
+       656.3
+      ],
+      [
+       546.2,
+       668.4
+      ],
+      [
+       550.5,
+       661.4
+      ],
+      [
+       556.3,
+       676.8
+      ],
+      [
+       570.5,
+       687
+      ],
+      [
+       550.1,
+       702.8
+      ],
+      [
+       544.2,
+       734.2
+      ],
+      [
+       530,
+       738.3
+      ],
+      [
+       530.8,
+       754.9
+      ],
+      [
+       508.6,
+       760.1
+      ],
+      [
+       520.3,
+       780.4
+      ],
+      [
+       486.6,
+       778.6
+      ],
+      [
+       465.1,
+       764.9
+      ],
+      [
+       456.5,
+       735.8
+      ],
+      [
+       445.3,
+       731
+      ],
+      [
+       455.2,
+       740.2
+      ],
+      [
+       455.3,
+       760.3
+      ],
+      [
+       480.8,
+       782.9
+      ],
+      [
+       454.8,
+       810.9
+      ],
+      [
+       453.1,
+       835.7
+      ],
+      [
+       429.5,
+       806
+      ],
+      [
+       434.7,
+       771.4
+      ],
+      [
+       413.3,
+       765.8
+      ],
+      [
+       433.4,
+       740.3
+      ],
+      [
+       410.2,
+       727.7
+      ],
+      [
+       422.6,
+       703.8
+      ]
+     ]
+    ],
+    "center": [
+     495.3,
+     747.6
+    ],
+    "area": 15125.9
+   },
+   {
+    "id": "botany",
+    "name": "Port Botany",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.45,
+    "landmark": "Container Terminal",
+    "poly": [
+     [
+      [
+       508.4,
+       762.4
+      ],
+      [
+       530.7,
+       754.9
+      ],
+      [
+       530,
+       738.2
+      ],
+      [
+       544.2,
+       734.1
+      ],
+      [
+       550.6,
+       720
+      ],
+      [
+       545.6,
+       710.5
+      ],
+      [
+       554.7,
+       697.1
+      ],
+      [
+       570.5,
+       687
+      ],
+      [
+       588.3,
+       693
+      ],
+      [
+       612.2,
+       684.1
+      ],
+      [
+       621.1,
+       726.6
+      ],
+      [
+       613.6,
+       731.6
+      ],
+      [
+       627.3,
+       750
+      ],
+      [
+       621.6,
+       753.3
+      ],
+      [
+       625.8,
+       762.6
+      ],
+      [
+       617.2,
+       784.1
+      ],
+      [
+       633.3,
+       806.6
+      ],
+      [
+       618.5,
+       813.2
+      ],
+      [
+       606.5,
+       810.7
+      ],
+      [
+       575.1,
+       798.4
+      ],
+      [
+       553.8,
+       781.3
+      ],
+      [
+       520.3,
+       780.4
+      ]
+     ]
+    ],
+    "center": [
+     576.6,
+     744.1
+    ],
+    "area": 9139.9
+   },
+   {
+    "id": "rockdale",
+    "name": "Rockdale",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.7,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       244.3,
+       711.2
+      ],
+      [
+       253.9,
+       691.8
+      ],
+      [
+       273.2,
+       702
+      ],
+      [
+       296,
+       703.7
+      ],
+      [
+       305.7,
+       697.9
+      ],
+      [
+       330.7,
+       701.7
+      ],
+      [
+       340.3,
+       692.3
+      ],
+      [
+       348.8,
+       696.9
+      ],
+      [
+       360.2,
+       689.6
+      ],
+      [
+       369.8,
+       699.8
+      ],
+      [
+       395.4,
+       696.4
+      ],
+      [
+       404.3,
+       686
+      ],
+      [
+       422.8,
+       703.9
+      ],
+      [
+       410.4,
+       727.8
+      ],
+      [
+       433.6,
+       740.1
+      ],
+      [
+       413.4,
+       765.5
+      ],
+      [
+       434.8,
+       771.5
+      ],
+      [
+       429.5,
+       806
+      ],
+      [
+       453.1,
+       835.7
+      ],
+      [
+       447.2,
+       859.8
+      ],
+      [
+       454.3,
+       883.1
+      ],
+      [
+       414.4,
+       879.5
+      ],
+      [
+       404.7,
+       898
+      ],
+      [
+       397.7,
+       895.1
+      ],
+      [
+       376.1,
+       877
+      ],
+      [
+       397.3,
+       858.5
+      ],
+      [
+       397.7,
+       851.3
+      ],
+      [
+       390,
+       849
+      ],
+      [
+       376.7,
+       860.5
+      ],
+      [
+       369.5,
+       858
+      ],
+      [
+       364.6,
+       873.9
+      ],
+      [
+       356.7,
+       867.3
+      ],
+      [
+       355.9,
+       877.2
+      ],
+      [
+       332.4,
+       872.2
+      ],
+      [
+       331.7,
+       848.2
+      ],
+      [
+       325.2,
+       853.2
+      ],
+      [
+       317.7,
+       851.4
+      ],
+      [
+       316.8,
+       844.5
+      ],
+      [
+       304.4,
+       842.8
+      ],
+      [
+       298.9,
+       836.9
+      ],
+      [
+       312.5,
+       832.7
+      ],
+      [
+       287.6,
+       815
+      ],
+      [
+       287.7,
+       825.9
+      ],
+      [
+       284.8,
+       798.9
+      ],
+      [
+       288.2,
+       767.3
+      ],
+      [
+       270.1,
+       766.6
+      ],
+      [
+       266.5,
+       753.9
+      ],
+      [
+       246.1,
+       736.1
+      ]
+     ]
+    ],
+    "center": [
+     359.5,
+     785.2
+    ],
+    "area": 26875.3
+   },
+   {
+    "id": "la_perouse",
+    "name": "La Perouse",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.3,
+    "landmark": "Bare Island Fort",
+    "poly": [
+     [
+      [
+       618.5,
+       813.2
+      ],
+      [
+       642.4,
+       796.9
+      ],
+      [
+       659.6,
+       805.5
+      ],
+      [
+       669.9,
+       826.3
+      ],
+      [
+       689.4,
+       823.1
+      ],
+      [
+       700.4,
+       833.4
+      ],
+      [
+       714.9,
+       831.2
+      ],
+      [
+       721.6,
+       822.5
+      ],
+      [
+       736.4,
+       822.6
+      ],
+      [
+       745.3,
+       849.4
+      ],
+      [
+       760.5,
+       843.8
+      ],
+      [
+       761.6,
+       858.4
+      ],
+      [
+       737.4,
+       900.7
+      ],
+      [
+       716.3,
+       900.4
+      ],
+      [
+       701,
+       892.7
+      ],
+      [
+       706.8,
+       880.2
+      ],
+      [
+       683.8,
+       877.3
+      ],
+      [
+       691.8,
+       869.9
+      ],
+      [
+       683,
+       861.8
+      ],
+      [
+       686.3,
+       856.2
+      ],
+      [
+       669.5,
+       850.3
+      ],
+      [
+       674.1,
+       831.7
+      ]
+     ]
+    ],
+    "center": [
+     707.4,
+     846.6
+    ],
+    "area": 5414.4
+   },
+   {
+    "id": "cronulla",
+    "name": "Cronulla",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.45,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       354.7,
+       917.5
+      ],
+      [
+       366,
+       921.6
+      ],
+      [
+       367.7,
+       914.2
+      ],
+      [
+       385.2,
+       916.1
+      ],
+      [
+       383.1,
+       903.1
+      ],
+      [
+       389.5,
+       901.9
+      ],
+      [
+       397.7,
+       907.4
+      ],
+      [
+       398.7,
+       918.9
+      ],
+      [
+       416.8,
+       929.6
+      ],
+      [
+       418.8,
+       946.9
+      ],
+      [
+       456.5,
+       963.1
+      ],
+      [
+       475.3,
+       947.9
+      ],
+      [
+       432.6,
+       919.4
+      ],
+      [
+       455.4,
+       924.7
+      ],
+      [
+       460.4,
+       917.4
+      ],
+      [
+       469.4,
+       920.1
+      ],
+      [
+       483.3,
+       907.7
+      ],
+      [
+       466.8,
+       901.2
+      ],
+      [
+       486.8,
+       896.1
+      ],
+      [
+       512.8,
+       910.7
+      ],
+      [
+       509.3,
+       918.3
+      ],
+      [
+       515.4,
+       922.8
+      ],
+      [
+       534.4,
+       921.8
+      ],
+      [
+       522.9,
+       929.8
+      ],
+      [
+       495.7,
+       922.9
+      ],
+      [
+       476.8,
+       925.7
+      ],
+      [
+       474.4,
+       930.9
+      ],
+      [
+       502.5,
+       940.5
+      ],
+      [
+       535,
+       932.1
+      ],
+      [
+       523.7,
+       944.3
+      ],
+      [
+       538.5,
+       946.2
+      ],
+      [
+       540.5,
+       954
+      ],
+      [
+       536,
+       968.5
+      ],
+      [
+       508.8,
+       971.1
+      ],
+      [
+       484.5,
+       989.8
+      ],
+      [
+       491.6,
+       1000.5
+      ],
+      [
+       373.6,
+       985.6
+      ],
+      [
+       380.7,
+       968.5
+      ],
+      [
+       368.2,
+       962
+      ],
+      [
+       371,
+       940.8
+      ],
+      [
+       357.3,
+       938.5
+      ]
+     ]
+    ],
+    "center": [
+     505.6,
+     951
+    ],
+    "area": 9977.4
+   },
+   {
+    "id": "kurnell",
+    "name": "Kurnell",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.1,
+    "landmark": "Captain Cook's Landing",
+    "poly": [
+     [
+      [
+       536,
+       968.5
+      ],
+      [
+       538.5,
+       946.2
+      ],
+      [
+       596.2,
+       933.4
+      ],
+      [
+       555.7,
+       920.7
+      ],
+      [
+       557.7,
+       914.3
+      ],
+      [
+       615.8,
+       917
+      ],
+      [
+       637.1,
+       906.9
+      ],
+      [
+       658.1,
+       906.3
+      ],
+      [
+       671.3,
+       925.5
+      ],
+      [
+       662.4,
+       955.1
+      ],
+      [
+       636.1,
+       978.9
+      ],
+      [
+       593.7,
+       974.8
+      ],
+      [
+       585.3,
+       979
+      ],
+      [
+       565.5,
+       966.8
+      ]
+     ]
+    ],
+    "center": [
+     617.2,
+     939.8
+    ],
+    "area": 6569.5
+   },
+   {
+    "id": "parramatta",
+    "name": "Parramatta",
+    "zone": "west",
+    "worth": 2,
+    "urban": 0.75,
+    "landmark": "Parramatta Park",
+    "poly": [
+     [
+      [
+       53.6,
+       220.8
+      ],
+      [
+       63.2,
+       224
+      ],
+      [
+       72.7,
+       218.4
+      ],
+      [
+       70.3,
+       207.8
+      ],
+      [
+       115,
+       200.1
+      ],
+      [
+       136,
+       171.9
+      ],
+      [
+       150.3,
+       182.1
+      ],
+      [
+       168.7,
+       175.5
+      ],
+      [
+       178.4,
+       180.4
+      ],
+      [
+       171.9,
+       197.1
+      ],
+      [
+       189.7,
+       223.2
+      ],
+      [
+       181.4,
+       243.6
+      ],
+      [
+       170.6,
+       246.7
+      ],
+      [
+       183.3,
+       258.7
+      ],
+      [
+       162.4,
+       260
+      ],
+      [
+       156.3,
+       266.3
+      ],
+      [
+       160.9,
+       281
+      ],
+      [
+       149,
+       289.3
+      ],
+      [
+       147.6,
+       303.5
+      ],
+      [
+       139.6,
+       301.6
+      ],
+      [
+       125.9,
+       312.5
+      ],
+      [
+       133.2,
+       319.2
+      ],
+      [
+       109.8,
+       331.9
+      ],
+      [
+       116.4,
+       345.4
+      ],
+      [
+       113.8,
+       353.5
+      ],
+      [
+       72.2,
+       391.9
+      ],
+      [
+       78.6,
+       403.1
+      ],
+      [
+       62.4,
+       412.9
+      ]
+     ]
+    ],
+    "center": [
+     102.7,
+     295.4
+    ],
+    "area": 17119.1
+   },
+   {
+    "id": "olympic_park",
+    "name": "Olympic Park",
+    "zone": "west",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Stadium Australia",
+    "poly": [
+     [
+      [
+       71.6,
+       392.8
+      ],
+      [
+       113.7,
+       353.6
+      ],
+      [
+       116.4,
+       345.3
+      ],
+      [
+       109.5,
+       332
+      ],
+      [
+       132.8,
+       319.2
+      ],
+      [
+       125.6,
+       312.6
+      ],
+      [
+       139.8,
+       301.4
+      ],
+      [
+       147.6,
+       303.3
+      ],
+      [
+       149,
+       289.4
+      ],
+      [
+       160.9,
+       280.7
+      ],
+      [
+       156.1,
+       266.6
+      ],
+      [
+       162.4,
+       259.9
+      ],
+      [
+       182.9,
+       258.9
+      ],
+      [
+       170.1,
+       246.6
+      ],
+      [
+       181.4,
+       243.6
+      ],
+      [
+       188.2,
+       256.5
+      ],
+      [
+       221.9,
+       277
+      ],
+      [
+       245.3,
+       278.1
+      ],
+      [
+       245.9,
+       298.6
+      ],
+      [
+       258.1,
+       313.8
+      ],
+      [
+       252.1,
+       328.4
+      ],
+      [
+       258.8,
+       347.1
+      ],
+      [
+       249.4,
+       365.2
+      ],
+      [
+       255,
+       374.3
+      ],
+      [
+       204.4,
+       381.1
+      ],
+      [
+       197.1,
+       375
+      ],
+      [
+       173.9,
+       398.7
+      ],
+      [
+       167.2,
+       387.7
+      ],
+      [
+       154.8,
+       389.1
+      ],
+      [
+       168.2,
+       408.7
+      ],
+      [
+       145.3,
+       404.9
+      ],
+      [
+       130.1,
+       410.3
+      ],
+      [
+       126,
+       419.9
+      ],
+      [
+       116.9,
+       419.7
+      ],
+      [
+       116.9,
+       427.3
+      ],
+      [
+       107.1,
+       425.7
+      ],
+      [
+       98.5,
+       437.6
+      ],
+      [
+       85.9,
+       435
+      ]
+     ]
+    ],
+    "center": [
+     184.4,
+     338.7
+    ],
+    "area": 17788.3
+   },
+   {
+    "id": "strathfield",
+    "name": "Strathfield",
+    "zone": "west",
+    "worth": 1,
+    "urban": 0.65,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       83.2,
+       451.3
+      ],
+      [
+       92.2,
+       436.3
+      ],
+      [
+       98.6,
+       437.4
+      ],
+      [
+       107.2,
+       425.5
+      ],
+      [
+       116.7,
+       427.3
+      ],
+      [
+       116.7,
+       419.6
+      ],
+      [
+       125.9,
+       419.8
+      ],
+      [
+       129.9,
+       410.3
+      ],
+      [
+       145.2,
+       404.9
+      ],
+      [
+       167.1,
+       408.4
+      ],
+      [
+       154.6,
+       389.1
+      ],
+      [
+       167.2,
+       387.7
+      ],
+      [
+       174.1,
+       398.5
+      ],
+      [
+       197.3,
+       374.9
+      ],
+      [
+       204.6,
+       381.1
+      ],
+      [
+       263.8,
+       372.6
+      ],
+      [
+       264.1,
+       398.6
+      ],
+      [
+       285.2,
+       405.2
+      ],
+      [
+       288.6,
+       439.4
+      ],
+      [
+       274.6,
+       460.4
+      ],
+      [
+       281.3,
+       478.8
+      ],
+      [
+       274.1,
+       479.5
+      ],
+      [
+       270.9,
+       500.2
+      ],
+      [
+       248.4,
+       525.9
+      ],
+      [
+       253.5,
+       550.2
+      ],
+      [
+       241.4,
+       556.4
+      ],
+      [
+       233.4,
+       579.9
+      ],
+      [
+       222.9,
+       588.6
+      ],
+      [
+       224.1,
+       604.6
+      ],
+      [
+       232.4,
+       614.1
+      ],
+      [
+       227.5,
+       634.3
+      ],
+      [
+       193.2,
+       642.8
+      ],
+      [
+       182.3,
+       629.2
+      ],
+      [
+       184,
+       609.1
+      ],
+      [
+       166.6,
+       591.7
+      ],
+      [
+       170.2,
+       570.9
+      ],
+      [
+       154,
+       553.1
+      ],
+      [
+       141,
+       548.7
+      ],
+      [
+       132,
+       523
+      ],
+      [
+       143.9,
+       502.5
+      ],
+      [
+       110.6,
+       490.8
+      ],
+      [
+       118.4,
+       483.6
+      ],
+      [
+       99.9,
+       450.3
+      ]
+     ]
+    ],
+    "center": [
+     198.9,
+     512.7
+    ],
+    "area": 29751
+   },
+   {
+    "id": "ryde",
+    "name": "Ryde",
+    "zone": "west",
+    "worth": 1,
+    "urban": 0.6,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       171.8,
+       197
+      ],
+      [
+       188.2,
+       162.8
+      ],
+      [
+       228.5,
+       163.7
+      ],
+      [
+       247.5,
+       151.6
+      ],
+      [
+       257.3,
+       154.6
+      ],
+      [
+       257.4,
+       142.9
+      ],
+      [
+       268.9,
+       133
+      ],
+      [
+       291.5,
+       119.7
+      ],
+      [
+       309.5,
+       121.6
+      ],
+      [
+       331.6,
+       164.2
+      ],
+      [
+       329.3,
+       198.3
+      ],
+      [
+       333.8,
+       203.2
+      ],
+      [
+       348.3,
+       201.4
+      ],
+      [
+       341.7,
+       212.1
+      ],
+      [
+       341.7,
+       241.2
+      ],
+      [
+       355.8,
+       244.8
+      ],
+      [
+       360,
+       255.8
+      ],
+      [
+       355.8,
+       266.1
+      ],
+      [
+       347,
+       265.4
+      ],
+      [
+       326.9,
+       281.5
+      ],
+      [
+       316.3,
+       265.3
+      ],
+      [
+       287.7,
+       286.9
+      ],
+      [
+       280.9,
+       282.8
+      ],
+      [
+       245.8,
+       298.8
+      ],
+      [
+       245.2,
+       278
+      ],
+      [
+       222,
+       277.1
+      ],
+      [
+       188.1,
+       256.4
+      ],
+      [
+       180.3,
+       236
+      ],
+      [
+       189.5,
+       223.1
+      ]
+     ]
+    ],
+    "center": [
+     261.8,
+     207.7
+    ],
+    "area": 20701.2
+   },
+   {
+    "id": "drummoyne",
+    "name": "Drummoyne",
+    "zone": "west",
+    "worth": 1,
+    "urban": 0.7,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       249.3,
+       365.4
+      ],
+      [
+       258.6,
+       347
+      ],
+      [
+       252,
+       328.2
+      ],
+      [
+       258,
+       313.7
+      ],
+      [
+       250.4,
+       299.6
+      ],
+      [
+       281.1,
+       282.7
+      ],
+      [
+       287.9,
+       286.8
+      ],
+      [
+       316.6,
+       265.2
+      ],
+      [
+       325.5,
+       281.8
+      ],
+      [
+       347.1,
+       265.3
+      ],
+      [
+       355.8,
+       266.1
+      ],
+      [
+       359.1,
+       274.8
+      ],
+      [
+       372.5,
+       263.7
+      ],
+      [
+       394.2,
+       268.8
+      ],
+      [
+       395.6,
+       276.3
+      ],
+      [
+       383,
+       291.3
+      ],
+      [
+       367.2,
+       284.9
+      ],
+      [
+       360.5,
+       291.6
+      ],
+      [
+       375.9,
+       294.8
+      ],
+      [
+       368.1,
+       317.2
+      ],
+      [
+       388.9,
+       308.5
+      ],
+      [
+       384.9,
+       323.2
+      ],
+      [
+       393.9,
+       335.9
+      ],
+      [
+       379.7,
+       348.7
+      ],
+      [
+       376.7,
+       379
+      ],
+      [
+       366.4,
+       393.6
+      ],
+      [
+       382.5,
+       403.4
+      ],
+      [
+       368.9,
+       416.5
+      ],
+      [
+       352.7,
+       408.7
+      ],
+      [
+       342.2,
+       425.9
+      ],
+      [
+       323.3,
+       422.2
+      ],
+      [
+       319.3,
+       427
+      ],
+      [
+       287.7,
+       427.2
+      ],
+      [
+       285.2,
+       405.4
+      ],
+      [
+       264.1,
+       398.7
+      ],
+      [
+       263.6,
+       372.9
+      ]
+     ]
+    ],
+    "center": [
+     322.2,
+     341.5
+    ],
+    "area": 17285.4
+   }
+  ],
+  "links": [
+   [
+    "balmain",
+    "darling_harbour"
+   ],
+   [
+    "balmain",
+    "drummoyne"
+   ],
+   [
+    "balmain",
+    "glebe"
+   ],
+   [
+    "balmain",
+    "leichhardt"
+   ],
+   [
+    "balmain",
+    "the_rocks"
+   ],
+   [
+    "bondi",
+    "coogee"
+   ],
+   [
+    "bondi",
+    "double_bay"
+   ],
+   [
+    "bondi",
+    "paddington"
+   ],
+   [
+    "bondi",
+    "watsons_bay"
+   ],
+   [
+    "botany",
+    "la_perouse"
+   ],
+   [
+    "botany",
+    "maroubra"
+   ],
+   [
+    "botany",
+    "mascot"
+   ],
+   [
+    "botany",
+    "randwick"
+   ],
+   [
+    "botany",
+    "surry_hills"
+   ],
+   [
+    "camperdown",
+    "darling_harbour"
+   ],
+   [
+    "camperdown",
+    "glebe"
+   ],
+   [
+    "camperdown",
+    "haymarket"
+   ],
+   [
+    "camperdown",
+    "newtown"
+   ],
+   [
+    "camperdown",
+    "surry_hills"
+   ],
+   [
+    "chatswood",
+    "lane_cove"
+   ],
+   [
+    "chatswood",
+    "mosman"
+   ],
+   [
+    "chatswood",
+    "north_sydney"
+   ],
+   [
+    "circular_quay",
+    "domain"
+   ],
+   [
+    "circular_quay",
+    "kirribilli"
+   ],
+   [
+    "circular_quay",
+    "manly"
+   ],
+   [
+    "circular_quay",
+    "mosman"
+   ],
+   [
+    "circular_quay",
+    "the_rocks"
+   ],
+   [
+    "circular_quay",
+    "town_hall"
+   ],
+   [
+    "coogee",
+    "maroubra"
+   ],
+   [
+    "coogee",
+    "paddington"
+   ],
+   [
+    "coogee",
+    "randwick"
+   ],
+   [
+    "cronulla",
+    "kurnell"
+   ],
+   [
+    "cronulla",
+    "rockdale"
+   ],
+   [
+    "darling_harbour",
+    "glebe"
+   ],
+   [
+    "darling_harbour",
+    "haymarket"
+   ],
+   [
+    "darling_harbour",
+    "town_hall"
+   ],
+   [
+    "domain",
+    "double_bay"
+   ],
+   [
+    "domain",
+    "kings_cross"
+   ],
+   [
+    "domain",
+    "north_sydney"
+   ],
+   [
+    "domain",
+    "surry_hills"
+   ],
+   [
+    "domain",
+    "town_hall"
+   ],
+   [
+    "double_bay",
+    "kings_cross"
+   ],
+   [
+    "double_bay",
+    "paddington"
+   ],
+   [
+    "drummoyne",
+    "lane_cove"
+   ],
+   [
+    "drummoyne",
+    "leichhardt"
+   ],
+   [
+    "drummoyne",
+    "olympic_park"
+   ],
+   [
+    "drummoyne",
+    "ryde"
+   ],
+   [
+    "drummoyne",
+    "strathfield"
+   ],
+   [
+    "glebe",
+    "leichhardt"
+   ],
+   [
+    "glebe",
+    "newtown"
+   ],
+   [
+    "haymarket",
+    "surry_hills"
+   ],
+   [
+    "haymarket",
+    "town_hall"
+   ],
+   [
+    "kings_cross",
+    "paddington"
+   ],
+   [
+    "kings_cross",
+    "surry_hills"
+   ],
+   [
+    "kings_cross",
+    "town_hall"
+   ],
+   [
+    "kirribilli",
+    "mosman"
+   ],
+   [
+    "kirribilli",
+    "north_sydney"
+   ],
+   [
+    "kirribilli",
+    "the_rocks"
+   ],
+   [
+    "kurnell",
+    "la_perouse"
+   ],
+   [
+    "la_perouse",
+    "maroubra"
+   ],
+   [
+    "lane_cove",
+    "north_sydney"
+   ],
+   [
+    "lane_cove",
+    "ryde"
+   ],
+   [
+    "leichhardt",
+    "marrickville"
+   ],
+   [
+    "leichhardt",
+    "newtown"
+   ],
+   [
+    "leichhardt",
+    "strathfield"
+   ],
+   [
+    "manly",
+    "mosman"
+   ],
+   [
+    "maroubra",
+    "randwick"
+   ],
+   [
+    "marrickville",
+    "mascot"
+   ],
+   [
+    "marrickville",
+    "newtown"
+   ],
+   [
+    "marrickville",
+    "rockdale"
+   ],
+   [
+    "marrickville",
+    "strathfield"
+   ],
+   [
+    "mascot",
+    "newtown"
+   ],
+   [
+    "mascot",
+    "rockdale"
+   ],
+   [
+    "mascot",
+    "surry_hills"
+   ],
+   [
+    "mosman",
+    "north_sydney"
+   ],
+   [
+    "mosman",
+    "watsons_bay"
+   ],
+   [
+    "newtown",
+    "surry_hills"
+   ],
+   [
+    "olympic_park",
+    "parramatta"
+   ],
+   [
+    "olympic_park",
+    "ryde"
+   ],
+   [
+    "olympic_park",
+    "strathfield"
+   ],
+   [
+    "paddington",
+    "randwick"
+   ],
+   [
+    "paddington",
+    "surry_hills"
+   ],
+   [
+    "parramatta",
+    "ryde"
+   ],
+   [
+    "randwick",
+    "surry_hills"
+   ],
+   [
+    "surry_hills",
+    "town_hall"
+   ],
+   [
+    "the_rocks",
+    "town_hall"
+   ]
+  ],
+  "bridges": [
+   [
+    "domain",
+    "north_sydney",
+    "Harbour Tunnel"
+   ],
+   [
+    "darling_harbour",
+    "balmain",
+    "Anzac Bridge"
+   ],
+   [
+    "circular_quay",
+    "manly",
+    "Manly Ferry"
+   ],
+   [
+    "circular_quay",
+    "mosman",
+    "Taronga Ferry"
+   ],
+   [
+    "la_perouse",
+    "kurnell",
+    "Botany Bay Ferry"
+   ],
+   [
+    "rockdale",
+    "cronulla",
+    "Captain Cook Bridge"
+   ],
+   [
+    "mosman",
+    "manly",
+    "Spit Bridge"
+   ]
+  ],
+  "labels": [
+   {
+    "text": "SYDNEY HARBOUR",
+    "x": 751.7,
+    "y": 341.3,
+    "size": 0.8,
+    "angle": 0
+   },
+   {
+    "text": "TASMAN SEA",
+    "x": 933.5,
+    "y": 646.9,
+    "size": 1.6,
+    "angle": -80
+   },
+   {
+    "text": "BOTANY BAY",
+    "x": 548.1,
+    "y": 885.2,
+    "size": 0.9,
+    "angle": 0
+   }
+  ],
+  "roads": [
+   {
+    "k": "highway",
+    "p": [
+     [
+      453.8,
+      505
+     ],
+     [
+      509.3,
+      329.2
+     ]
+    ]
+   },
+   {
+    "k": "highway",
+    "p": [
+     [
+      526.4,
+      275
+     ],
+     [
+      543.7,
+      195.5
+     ],
+     [
+      514.2,
+      92.2
+     ],
+     [
+      483.7,
+      58.3
+     ]
+    ]
+   },
+   {
+    "k": "highway",
+    "p": [
+     [
+      453.8,
+      505
+     ],
+     [
+      178.6,
+      514.3
+     ],
+     [
+      137.9,
+      505.8
+     ]
+    ]
+   },
+   {
+    "k": "highway",
+    "p": [
+     [
+      283,
+      815.5
+     ],
+     [
+      453.8,
+      505
+     ]
+    ]
+   },
+   {
+    "k": "highway",
+    "p": [
+     [
+      453.8,
+      505
+     ],
+     [
+      354,
+      456.2
+     ]
+    ]
+   },
+   {
+    "k": "highway",
+    "p": [
+     [
+      351.6,
+      455
+     ],
+     [
+      326.4,
+      442.7
+     ],
+     [
+      245.7,
+      389.7
+     ],
+     [
+      99.6,
+      320.9
+     ],
+     [
+      54.4,
+      316.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      462.6,
+      380.3
+     ],
+     [
+      484.6,
+      445.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.8,
+      474.4
+     ],
+     [
+      493.5,
+      448.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      462.6,
+      380.3
+     ],
+     [
+      379.6,
+      366.8
+     ],
+     [
+      322.2,
+      341.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      462.6,
+      380.3
+     ],
+     [
+      447.7,
+      447.7
+     ],
+     [
+      447.3,
+      496.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      462.6,
+      380.3
+     ],
+     [
+      398.4,
+      435.8
+     ],
+     [
+      338.8,
+      513.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      462.6,
+      380.3
+     ],
+     [
+      505.8,
+      375.8
+     ],
+     [
+      595.7,
+      400.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      882.7,
+      549.9
+     ],
+     [
+      828.3,
+      638.5
+     ],
+     [
+      782.6,
+      704
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      882.7,
+      549.9
+     ],
+     [
+      849.2,
+      538.1
+     ],
+     [
+      801.7,
+      526.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      882.7,
+      549.9
+     ],
+     [
+      796.7,
+      616.2
+     ],
+     [
+      732.1,
+      605.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      882.7,
+      549.9
+     ],
+     [
+      898.3,
+      459.8
+     ],
+     [
+      901.5,
+      387.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      576.6,
+      744.1
+     ],
+     [
+      626.3,
+      808.8
+     ],
+     [
+      707.4,
+      846.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      576.6,
+      744.1
+     ],
+     [
+      621.3,
+      753
+     ],
+     [
+      701.7,
+      779.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      576.6,
+      744.1
+     ],
+     [
+      537.3,
+      733.7
+     ],
+     [
+      495.3,
+      747.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      576.6,
+      744.1
+     ],
+     [
+      614.6,
+      697.1
+     ],
+     [
+      687.4,
+      682.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      576.6,
+      744.1
+     ],
+     [
+      592.8,
+      688.4
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      509.1,
+      593.6
+     ],
+     [
+      522.7,
+      540.5
+     ],
+     [
+      523.8,
+      474.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      509.1,
+      593.6
+     ],
+     [
+      476.6,
+      537.3
+     ],
+     [
+      447.3,
+      496.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      509.1,
+      593.6
+     ],
+     [
+      537.9,
+      586.8
+     ],
+     [
+      558.2,
+      589.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      509.1,
+      593.6
+     ],
+     [
+      484.8,
+      593.7
+     ],
+     [
+      455.1,
+      600.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      509.1,
+      593.6
+     ],
+     [
+      539,
+      641.2
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      526.5,
+      137.2
+     ],
+     [
+      418.1,
+      153
+     ],
+     [
+      396,
+      179
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      526.5,
+      137.2
+     ],
+     [
+      643.8,
+      106.2
+     ],
+     [
+      730.2,
+      207.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      526.5,
+      137.2
+     ],
+     [
+      577.3,
+      171
+     ],
+     [
+      587.4,
+      213.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      683.4,
+      437.7
+     ],
+     [
+      694.3,
+      463.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      638.7,
+      365.2
+     ],
+     [
+      663.7,
+      283.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      691.2,
+      348.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      839.1,
+      159.1
+     ],
+     [
+      833.7,
+      215.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      691.2,
+      348.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      730.2,
+      207.1
+     ],
+     [
+      698.7,
+      289.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      606.5,
+      400.5
+     ],
+     [
+      595.7,
+      400.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      660.7,
+      401.3
+     ],
+     [
+      614.9,
+      459.3
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      782.6,
+      704
+     ],
+     [
+      758.6,
+      762
+     ],
+     [
+      701.7,
+      779.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      782.6,
+      704
+     ],
+     [
+      785.9,
+      627.6
+     ],
+     [
+      732.1,
+      605.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      782.6,
+      704
+     ],
+     [
+      755,
+      683.7
+     ],
+     [
+      687.4,
+      682.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      505.6,
+      951
+     ],
+     [
+      537.9,
+      957.2
+     ],
+     [
+      617.2,
+      939.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      505.6,
+      951
+     ],
+     [
+      392,
+      903.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      359.5,
+      785.2
+     ],
+     [
+      397.7,
+      895.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.8,
+      474.4
+     ],
+     [
+      506,
+      527
+     ],
+     [
+      447.3,
+      496.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.8,
+      474.4
+     ],
+     [
+      549,
+      541.2
+     ],
+     [
+      558.2,
+      589.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.8,
+      474.4
+     ],
+     [
+      564.4,
+      515.7
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      694.3,
+      463.3
+     ],
+     [
+      756.4,
+      464.1
+     ],
+     [
+      801.7,
+      526.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      694.3,
+      463.3
+     ],
+     [
+      702.5,
+      505
+     ],
+     [
+      720,
+      522.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      694.3,
+      463.3
+     ],
+     [
+      718.8,
+      407.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      587.4,
+      213.5
+     ],
+     [
+      624.8,
+      287.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      694.3,
+      463.3
+     ],
+     [
+      657.9,
+      543
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      694.3,
+      463.3
+     ],
+     [
+      640.8,
+      501.8
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      801.7,
+      526.7
+     ],
+     [
+      754.2,
+      514.9
+     ],
+     [
+      720,
+      522.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      801.7,
+      526.7
+     ],
+     [
+      775,
+      585.7
+     ],
+     [
+      732.1,
+      605.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      322.2,
+      341.5
+     ],
+     [
+      364,
+      268.9
+     ],
+     [
+      396,
+      179
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      322.2,
+      341.5
+     ],
+     [
+      330.5,
+      421.5
+     ],
+     [
+      338.8,
+      513.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      322.2,
+      341.5
+     ],
+     [
+      254.3,
+      336.2
+     ],
+     [
+      184.4,
+      338.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      322.2,
+      341.5
+     ],
+     [
+      306.7,
+      278.2
+     ],
+     [
+      261.8,
+      207.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      322.2,
+      341.5
+     ],
+     [
+      273.7,
+      399
+     ],
+     [
+      198.9,
+      512.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      447.3,
+      496.5
+     ],
+     [
+      414.7,
+      502.5
+     ],
+     [
+      338.8,
+      513.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      447.3,
+      496.5
+     ],
+     [
+      436,
+      547.8
+     ],
+     [
+      455.1,
+      600.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      558.2,
+      589.1
+     ],
+     [
+      578.4,
+      594
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      558.2,
+      589.1
+     ],
+     [
+      596.4,
+      545.7
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      720,
+      522.7
+     ],
+     [
+      705.3,
+      562.4
+     ],
+     [
+      732.1,
+      605.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      720,
+      522.7
+     ],
+     [
+      657.1,
+      555.2
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      720,
+      522.7
+     ],
+     [
+      657.5,
+      541.6
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      663.7,
+      283.5
+     ],
+     [
+      688.7,
+      262.8
+     ],
+     [
+      730.2,
+      207.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      663.7,
+      283.5
+     ],
+     [
+      638.6,
+      263.8
+     ],
+     [
+      587.4,
+      213.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      663.7,
+      283.5
+     ],
+     [
+      604.5,
+      353.6
+     ],
+     [
+      595.7,
+      400.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      617.2,
+      939.8
+     ],
+     [
+      658.1,
+      906.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      707.4,
+      846.6
+     ],
+     [
+      683.8,
+      877.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      707.4,
+      846.6
+     ],
+     [
+      697.5,
+      823.8
+     ],
+     [
+      701.7,
+      779.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      396,
+      179
+     ],
+     [
+      507,
+      229.1
+     ],
+     [
+      587.4,
+      213.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      396,
+      179
+     ],
+     [
+      338.6,
+      203.3
+     ],
+     [
+      261.8,
+      207.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      338.8,
+      513.3
+     ],
+     [
+      322.2,
+      580.4
+     ],
+     [
+      324.8,
+      633.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      338.8,
+      513.3
+     ],
+     [
+      419.9,
+      557.9
+     ],
+     [
+      455.1,
+      600.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      338.8,
+      513.3
+     ],
+     [
+      256.5,
+      521.7
+     ],
+     [
+      198.9,
+      512.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      839.1,
+      159.1
+     ],
+     [
+      771.5,
+      153.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      730.2,
+      207.1
+     ],
+     [
+      770.6,
+      157.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      701.7,
+      779.7
+     ],
+     [
+      671.3,
+      720.5
+     ],
+     [
+      687.4,
+      682.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.8,
+      633.4
+     ],
+     [
+      424,
+      681.7
+     ],
+     [
+      495.3,
+      747.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.8,
+      633.4
+     ],
+     [
+      423,
+      621.2
+     ],
+     [
+      455.1,
+      600.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.8,
+      633.4
+     ],
+     [
+      322.5,
+      698
+     ],
+     [
+      359.5,
+      785.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.8,
+      633.4
+     ],
+     [
+      221,
+      631.1
+     ],
+     [
+      198.9,
+      512.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      495.3,
+      747.6
+     ],
+     [
+      487.6,
+      661.4
+     ],
+     [
+      455.1,
+      600.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      495.3,
+      747.6
+     ],
+     [
+      426,
+      758.7
+     ],
+     [
+      359.5,
+      785.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      495.3,
+      747.6
+     ],
+     [
+      550.6,
+      669.5
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      730.2,
+      207.1
+     ],
+     [
+      656.1,
+      177.8
+     ],
+     [
+      587.4,
+      213.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      730.2,
+      207.1
+     ],
+     [
+      822.7,
+      287.8
+     ],
+     [
+      901.5,
+      387.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      455.1,
+      600.1
+     ],
+     [
+      534.6,
+      653.8
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      184.4,
+      338.7
+     ],
+     [
+      129.5,
+      318.3
+     ],
+     [
+      102.7,
+      295.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      184.4,
+      338.7
+     ],
+     [
+      218.2,
+      272.1
+     ],
+     [
+      261.8,
+      207.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      184.4,
+      338.7
+     ],
+     [
+      168,
+      398.8
+     ],
+     [
+      198.9,
+      512.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      732.1,
+      605.5
+     ],
+     [
+      724.7,
+      638.3
+     ],
+     [
+      687.4,
+      682.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      732.1,
+      605.5
+     ],
+     [
+      668.8,
+      609.3
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      102.7,
+      295.4
+     ],
+     [
+      181,
+      214.3
+     ],
+     [
+      261.8,
+      207.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      687.4,
+      682.1
+     ],
+     [
+      624.8,
+      669.5
+     ],
+     [
+      612.8,
+      620.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      612.8,
+      620.4
+     ],
+     [
+      638.7,
+      557.9
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      595.7,
+      400.6
+     ],
+     [
+      592.6,
+      458.2
+     ],
+     [
+      613.3,
+      509.3
+     ]
+    ]
+   }
+  ],
+  "decor": {
+   "land": [
+    [
+     [
+      878.5,
+      0.3
+     ],
+     [
+      894.4,
+      20.7
+     ],
+     [
+      922.1,
+      33.7
+     ],
+     [
+      890,
+      38.1
+     ],
+     [
+      880.7,
+      48.1
+     ],
+     [
+      903.6,
+      92.4
+     ],
+     [
+      820.4,
+      66.1
+     ],
+     [
+      785.3,
+      81.5
+     ],
+     [
+      777.2,
+      63.2
+     ],
+     [
+      750.6,
+      66.4
+     ],
+     [
+      741,
+      56.8
+     ],
+     [
+      712.8,
+      65.9
+     ],
+     [
+      714.5,
+      85.7
+     ],
+     [
+      700.7,
+      61.6
+     ],
+     [
+      702.7,
+      81.7
+     ],
+     [
+      668.7,
+      79.7
+     ],
+     [
+      616.1,
+      53.1
+     ],
+     [
+      599.7,
+      58.3
+     ],
+     [
+      586.6,
+      42.9
+     ],
+     [
+      575,
+      49.8
+     ],
+     [
+      565.9,
+      44.4
+     ],
+     [
+      470.8,
+      52.2
+     ],
+     [
+      431.6,
+      70.8
+     ],
+     [
+      410.3,
+      75.9
+     ],
+     [
+      396.4,
+      70.2
+     ],
+     [
+      361.9,
+      82.6
+     ],
+     [
+      353.8,
+      95.8
+     ],
+     [
+      315.7,
+      112.9
+     ],
+     [
+      287.9,
+      109.6
+     ],
+     [
+      225.5,
+      152.9
+     ],
+     [
+      185.4,
+      152.5
+     ],
+     [
+      174.6,
+      166.5
+     ],
+     [
+      152,
+      170.1
+     ],
+     [
+      132.3,
+      161.8
+     ],
+     [
+      108.9,
+      190.2
+     ],
+     [
+      66.5,
+      197.8
+     ],
+     [
+      60.2,
+      211.7
+     ],
+     [
+      45.6,
+      213.6
+     ],
+     [
+      52.3,
+      416.5
+     ],
+     [
+      69.8,
+      420.9
+     ],
+     [
+      73.5,
+      456
+     ],
+     [
+      93.8,
+      461.4
+     ],
+     [
+      105,
+      481.5
+     ],
+     [
+      102.1,
+      497.2
+     ],
+     [
+      128.1,
+      508.3
+     ],
+     [
+      121.3,
+      523.5
+     ],
+     [
+      130.9,
+      552.3
+     ],
+     [
+      158.7,
+      574.3
+     ],
+     [
+      156.2,
+      594
+     ],
+     [
+      172.9,
+      613.1
+     ],
+     [
+      172.8,
+      634.3
+     ],
+     [
+      202.5,
+      661.7
+     ],
+     [
+      213.8,
+      706.9
+     ],
+     [
+      234.1,
+      718.7
+     ],
+     [
+      237.6,
+      742.7
+     ],
+     [
+      263.1,
+      774.7
+     ],
+     [
+      276.3,
+      777.6
+     ],
+     [
+      277.2,
+      828.1
+     ],
+     [
+      289.6,
+      843.8
+     ],
+     [
+      261.1,
+      841.1
+     ],
+     [
+      253.1,
+      827.2
+     ],
+     [
+      259.2,
+      816.8
+     ],
+     [
+      247.8,
+      823.1
+     ],
+     [
+      235.8,
+      808.6
+     ],
+     [
+      222.9,
+      812.6
+     ],
+     [
+      217.2,
+      806.4
+     ],
+     [
+      227.8,
+      791.2
+     ],
+     [
+      235.4,
+      792.2
+     ],
+     [
+      229.1,
+      783.7
+     ],
+     [
+      218.4,
+      801.9
+     ],
+     [
+      208.3,
+      796.2
+     ],
+     [
+      222.2,
+      821.7
+     ],
+     [
+      188,
+      812.2
+     ],
+     [
+      177,
+      795.1
+     ],
+     [
+      186.3,
+      795
+     ],
+     [
+      184.2,
+      786.6
+     ],
+     [
+      172.3,
+      799.3
+     ],
+     [
+      184.9,
+      816.9
+     ],
+     [
+      221,
+      828.7
+     ],
+     [
+      232.4,
+      818.9
+     ],
+     [
+      249.4,
+      831.7
+     ],
+     [
+      248.7,
+      837.9
+     ],
+     [
+      225,
+      837.8
+     ],
+     [
+      225.4,
+      846.8
+     ],
+     [
+      209.8,
+      856.6
+     ],
+     [
+      224.2,
+      878.3
+     ],
+     [
+      219.6,
+      859.3
+     ],
+     [
+      226.3,
+      853.2
+     ],
+     [
+      236.3,
+      861.1
+     ],
+     [
+      230.9,
+      844.6
+     ],
+     [
+      248.2,
+      841.3
+     ],
+     [
+      263.4,
+      861
+     ],
+     [
+      265.1,
+      845.8
+     ],
+     [
+      273.8,
+      856.6
+     ],
+     [
+      298.1,
+      856.5
+     ],
+     [
+      305.2,
+      873.8
+     ],
+     [
+      291.1,
+      879
+     ],
+     [
+      304.5,
+      883.8
+     ],
+     [
+      303,
+      894.2
+     ],
+     [
+      316.8,
+      871.3
+     ],
+     [
+      312,
+      860.5
+     ],
+     [
+      321.3,
+      863.3
+     ],
+     [
+      326.4,
+      881.1
+     ],
+     [
+      367.4,
+      895.4
+     ],
+     [
+      371.7,
+      903.8
+     ],
+     [
+      350.3,
+      907.7
+     ],
+     [
+      344.1,
+      916.7
+     ],
+     [
+      347.5,
+      942.8
+     ],
+     [
+      359,
+      949.6
+     ],
+     [
+      357.9,
+      964.9
+     ],
+     [
+      367,
+      973.5
+     ],
+     [
+      361.4,
+      985
+     ],
+     [
+      343.3,
+      965.1
+     ],
+     [
+      338.3,
+      978.7
+     ],
+     [
+      324.5,
+      971.7
+     ],
+     [
+      308.4,
+      970.7
+     ],
+     [
+      335.1,
+      983.3
+     ],
+     [
+      327.6,
+      989.7
+     ],
+     [
+      308.5,
+      980.2
+     ],
+     [
+      281.6,
+      982
+     ],
+     [
+      336.6,
+      998.5
+     ],
+     [
+      346,
+      981.6
+     ],
+     [
+      375.9,
+      1008.6
+     ],
+     [
+      377.1,
+      1021.3
+     ],
+     [
+      358.9,
+      1034
+     ],
+     [
+      386.5,
+      1020.6
+     ],
+     [
+      430.5,
+      1025.4
+     ],
+     [
+      436.4,
+      1032
+     ],
+     [
+      425.6,
+      1046.2
+     ],
+     [
+      439.7,
+      1035.8
+     ],
+     [
+      479.4,
+      1041.2
+     ],
+     [
+      505.5,
+      1039.3
+     ],
+     [
+      514,
+      1030.5
+     ],
+     [
+      524.6,
+      1049.1
+     ],
+     [
+      0,
+      1054.1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      411.8,
+      262.5
+     ],
+     [
+      421.5,
+      277.4
+     ],
+     [
+      447.9,
+      277.7
+     ],
+     [
+      481.8,
+      252.6
+     ],
+     [
+      490.7,
+      254.5
+     ],
+     [
+      454.3,
+      299.4
+     ],
+     [
+      428.9,
+      305.7
+     ],
+     [
+      418.7,
+      300.6
+     ],
+     [
+      409.9,
+      318.6
+     ],
+     [
+      393.7,
+      295.2
+     ],
+     [
+      405.8,
+      279.5
+     ],
+     [
+      403.2,
+      263
+     ]
+    ],
+    [
+     [
+      491.4,
+      1013.1
+     ],
+     [
+      488.3,
+      1024.5
+     ],
+     [
+      469.5,
+      1025.4
+     ],
+     [
+      461.6,
+      1007.5
+     ]
+    ],
+    [
+     [
+      428.9,
+      1003.4
+     ],
+     [
+      419.7,
+      1003.8
+     ],
+     [
+      426.8,
+      1011.8
+     ],
+     [
+      420.9,
+      1014.5
+     ],
+     [
+      384.4,
+      1007.2
+     ],
+     [
+      387.6,
+      998.2
+     ]
+    ],
+    [
+     [
+      577.1,
+      309
+     ],
+     [
+      578.1,
+      325.2
+     ],
+     [
+      567.2,
+      334.4
+     ],
+     [
+      547.5,
+      332.1
+     ],
+     [
+      559.4,
+      315.6
+     ]
+    ],
+    [
+     [
+      454.7,
+      317.8
+     ],
+     [
+      442.3,
+      337.1
+     ],
+     [
+      434.7,
+      334.1
+     ],
+     [
+      439.4,
+      311.5
+     ],
+     [
+      452.2,
+      307.7
+     ]
+    ]
+   ]
+  },
+  "start": {
+   "circular_quay": "bunker",
+   "mascot": "relay",
+   "watsons_bay": "silo"
+  },
+  "order": 10
+ },
+ "catalog": {
+  "loaded_dice": {
+   "id": "loaded_dice",
+   "name": "Loaded Dice",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "🎲",
+   "desc": "Your next 2 assaults (blitzes included) get +1 on every attack die."
+  },
+  "mortar": {
+   "id": "mortar",
+   "name": "Mortar Barrage",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "attack"
+   ],
+   "icon": "💥",
+   "desc": "Shell an enemy district up to 2 hops from your commander. Roll 3 dice: each 3+ destroys a troop."
+  },
+  "sandbags": {
+   "id": "sandbags",
+   "name": "Dig In",
+   "type": "active",
+   "cooldown": 2,
+   "phases": [
+    "deploy",
+    "attack",
+    "fortify"
+   ],
+   "icon": "🛡️",
+   "desc": "Pick one of your districts: +1 on every defense die there until your next turn."
+  },
+  "paradrop": {
+   "id": "paradrop",
+   "name": "Airborne Assault",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🪂",
+   "desc": "3 paratroopers land with your commander, and this turn the commander's army can attack a district 2 hops away, leaping rivers and lines."
+  },
+  "sabotage": {
+   "id": "sabotage",
+   "name": "Sabotage",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🧨",
+   "desc": "Destroy an enemy structure (even a Town Hall) within 3 hops of your commander. No structure there? 2 of its troops desert instead."
+  },
+  "rally": {
+   "id": "rally",
+   "name": "Rally the Troops",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "📣",
+   "desc": "+2 troops appear in your commander's district."
+  },
+  "defection": {
+   "id": "defection",
+   "name": "Hearts & Minds",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🤝",
+   "desc": "2 troops from an adjacent enemy district (3+ troops) defect to your commander."
+  },
+  "airlift": {
+   "id": "airlift",
+   "name": "Airlift",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "attack",
+    "fortify"
+   ],
+   "icon": "🚁",
+   "desc": "Fly troops between any two of your districts, connected or not. 2 extra volunteers join the flight.",
+   "needsCommander": false
+  },
+  "wildcard": {
+   "id": "wildcard",
+   "name": "23 Flavors",
+   "type": "active",
+   "cooldown": 2,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "🥤",
+   "desc": "Spin the fountain: a random bonus (2 troops, a star, loaded dice, digging in, or a troop and a star)."
+  },
+  "war_chest": {
+   "id": "war_chest",
+   "name": "War Chest",
+   "type": "passive",
+   "icon": "💰",
+   "desc": "+1 star at the start of every turn."
+  },
+  "recruiter": {
+   "id": "recruiter",
+   "name": "Recruiter",
+   "type": "passive",
+   "icon": "🪖",
+   "desc": "+1 reinforcement every turn."
+  },
+  "deflector": {
+   "id": "deflector",
+   "name": "Riot Shields",
+   "type": "passive",
+   "icon": "🔰",
+   "desc": "Defending in the commander's district, each loss has a 1-in-6 chance to be blocked."
+  },
+  "second_strike": {
+   "id": "second_strike",
+   "name": "Double Tap",
+   "type": "passive",
+   "icon": "🔁",
+   "desc": "Every attack roll that hits nothing is re-rolled once."
+  },
+  "iron_curtain": {
+   "id": "iron_curtain",
+   "name": "High Ground",
+   "type": "passive",
+   "icon": "⛰️",
+   "desc": "+1 on every defense die in the commander's district, and +1 on the top defense die in your districts next to it."
+  },
+  "logistics": {
+   "id": "logistics",
+   "name": "Supply Lines",
+   "type": "passive",
+   "icon": "🚚",
+   "desc": "Unlimited fortify moves each turn, plus 1 extra reinforcement every turn."
+  },
+  "artillery_expert": {
+   "id": "artillery_expert",
+   "name": "Artillery Expert",
+   "type": "passive",
+   "icon": "🚀",
+   "desc": "Your Rocket Silos cost 2★ less, fire two shots per turn, reach 1 district farther, and never blow up on the pad (a 1 still hits once)."
+  },
+  "bounty_hunter": {
+   "id": "bounty_hunter",
+   "name": "Bounty Hunter",
+   "type": "passive",
+   "icon": "🎯",
+   "desc": "Double stars for Outlaw districts and +2 extra for downing a commander."
+  }
+ },
+ "saved": 1798144059669
+}

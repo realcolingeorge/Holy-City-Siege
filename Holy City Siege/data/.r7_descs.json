@@ -1,0 +1,15 @@
+{
+ "loaded_dice": "Your next 2 assaults (blitzes included) get +1 on every attack die.",
+ "paradrop": "3 paratroopers land with your commander, and this turn the commander's army can attack a district 2 hops away, leaping rivers and lines.",
+ "rally": "+2 troops appear in your commander's district.",
+ "sabotage": "Destroy an enemy structure (even a Town Hall) within 3 hops of your commander. No structure there? 2 of its troops desert instead.",
+ "airlift": "Fly troops between any two of your districts, connected or not. 2 extra volunteers join the flight.",
+ "second_strike": "Every attack roll that hits nothing is re-rolled once.",
+ "wildcard": "Spin the fountain: a random bonus (2 troops, a star, loaded dice, digging in, or a troop and a star).",
+ "mortar": "Shell an enemy district up to 2 hops from your commander. Roll 3 dice: each 3+ destroys a troop.",
+ "deflector": "Defending in the commander's district, each loss has a 1-in-6 chance to be blocked.",
+ "logistics": "Unlimited fortify moves each turn, plus 1 extra reinforcement every turn.",
+ "artillery_expert": "Your Rocket Silos cost 2\u2605 less, fire two shots per turn, reach 1 district farther, and never blow up on the pad (a 1 still hits once).",
+ "recruiter": "+1 reinforcement every turn.",
+ "iron_curtain": "+1 on every defense die in the commander's district, and +1 on the top defense die in your districts next to it."
+}

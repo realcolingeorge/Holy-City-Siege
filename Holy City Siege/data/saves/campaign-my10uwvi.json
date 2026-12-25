@@ -1,0 +1,8212 @@
+{
+ "state": {
+  "v": 1,
+  "gameId": "gmy10uwvggunp",
+  "mapId": "rome",
+  "rules": {
+   "startingTroops": {
+    "2": 40,
+    "3": 35,
+    "4": 30,
+    "5": 25,
+    "6": 22
+   },
+   "minReinforce": 3,
+   "worthDivisor": 3,
+   "townHallTroops": 2,
+   "costs": {
+    "bunker": 4,
+    "relay": 3,
+    "silo": 3,
+    "commander": 8
+   },
+   "starTroops": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    10,
+    13,
+    17,
+    21,
+    25,
+    30
+   ],
+   "starTroopsStep": 5,
+   "captureStarsPerTurn": 2,
+   "starsLostPerDistrict": 1,
+   "dieMax": 6,
+   "townHallsToWin": 4,
+   "outlawBonus": 3,
+   "outlawPerCapture": 1,
+   "mayorTax": 3,
+   "commanderBonus": 1,
+   "bunkerBonus": 1,
+   "townHallDefense": 1,
+   "maxDieMod": 2,
+   "siloRange": 2,
+   "startStars": 3,
+   "commanderKillStars": 2,
+   "maxPowerups": 3,
+   "startingTownHall": false
+  },
+  "round": 4,
+  "cur": 0,
+  "phase": "deploy",
+  "reinforcements": 8,
+  "rng": -2096021349,
+  "players": [
+   {
+    "id": 0,
+    "name": "Jorge",
+    "callsign": "COMMANDER JORGE",
+    "avatarId": "p9",
+    "color": "#3fe0ff",
+    "ai": null,
+    "human": true,
+    "alive": true,
+    "stars": 3,
+    "commander": {
+     "alive": true,
+     "d": "st_peters"
+    },
+    "powerups": [
+     "mortar",
+     "recruiter"
+    ],
+    "cooldowns": {
+     "mortar": 2
+    },
+    "stats": {
+     "captured": 7,
+     "lost": 12,
+     "kills": 17,
+     "battles": 10,
+     "won": 7,
+     "abilities": 1,
+     "missiles": 0,
+     "halls": 1,
+     "starsEarned": 4,
+     "starsLost": 4,
+     "cmdKills": 0,
+     "maxDistricts": 12,
+     "maxTroops": 29,
+     "turns": 3
+    }
+   },
+   {
+    "id": 1,
+    "name": "O'Brien",
+    "callsign": "DICTATOR O'BRIEN",
+    "avatarId": "p8",
+    "color": "#b0313f",
+    "ai": "normal",
+    "human": false,
+    "alive": true,
+    "stars": 3,
+    "commander": {
+     "alive": true,
+     "d": "tiburtino"
+    },
+    "powerups": [
+     "wildcard",
+     "war_chest"
+    ],
+    "cooldowns": {
+     "wildcard": 1
+    },
+    "stats": {
+     "captured": 6,
+     "lost": 26,
+     "kills": 20,
+     "battles": 14,
+     "won": 6,
+     "abilities": 1,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 6,
+     "starsLost": 6,
+     "cmdKills": 0,
+     "maxDistricts": 12,
+     "maxTroops": 28,
+     "turns": 2
+    }
+   },
+   {
+    "id": 2,
+    "name": "Abe",
+    "callsign": "GENERAL ABE",
+    "avatarId": "p3",
+    "color": "#36d6a0",
+    "ai": "normal",
+    "human": false,
+    "alive": true,
+    "stars": 0,
+    "commander": {
+     "alive": true,
+     "d": "appia"
+    },
+    "powerups": [
+     "paradrop",
+     "iron_curtain"
+    ],
+    "cooldowns": {},
+    "stats": {
+     "captured": 11,
+     "lost": 24,
+     "kills": 38,
+     "battles": 20,
+     "won": 11,
+     "abilities": 0,
+     "missiles": 2,
+     "halls": 0,
+     "starsEarned": 5,
+     "starsLost": 5,
+     "cmdKills": 0,
+     "maxDistricts": 17,
+     "maxTroops": 34,
+     "turns": 3
+    }
+   },
+   {
+    "id": 3,
+    "name": "Katie",
+    "callsign": "KATIE-BABY",
+    "avatarId": "p6",
+    "color": "#c86bff",
+    "ai": "normal",
+    "human": false,
+    "alive": true,
+    "stars": 2,
+    "commander": {
+     "alive": true,
+     "d": "celio"
+    },
+    "powerups": [
+     "sabotage",
+     "recruiter"
+    ],
+    "cooldowns": {
+     "sabotage": 2
+    },
+    "stats": {
+     "captured": 11,
+     "lost": 33,
+     "kills": 20,
+     "battles": 26,
+     "won": 11,
+     "abilities": 1,
+     "missiles": 0,
+     "halls": 0,
+     "starsEarned": 8,
+     "starsLost": 6,
+     "cmdKills": 0,
+     "maxDistricts": 14,
+     "maxTroops": 33,
+     "turns": 3
+    }
+   }
+  ],
+  "d": {
+   "trastevere": {
+    "owner": 2,
+    "troops": 1,
+    "st": "relay"
+   },
+   "st_peters": {
+    "owner": 0,
+    "troops": 3,
+    "st": "relay"
+   },
+   "monti": {
+    "owner": 0,
+    "troops": 4,
+    "st": null
+   },
+   "aventine": {
+    "owner": 2,
+    "troops": 3,
+    "st": null
+   },
+   "pigneto": {
+    "owner": 2,
+    "troops": 1,
+    "st": null
+   },
+   "celio": {
+    "owner": 3,
+    "troops": 2,
+    "st": null
+   },
+   "campo": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "foro_italico": {
+    "owner": 1,
+    "troops": 2,
+    "st": null
+   },
+   "parioli": {
+    "owner": 2,
+    "troops": 2,
+    "st": null
+   },
+   "trevi": {
+    "owner": 0,
+    "troops": 3,
+    "st": "relay"
+   },
+   "pantheon": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "tiburtino": {
+    "owner": 1,
+    "troops": 2,
+    "st": null
+   },
+   "circus": {
+    "owner": 2,
+    "troops": 1,
+    "st": null
+   },
+   "flaminio": {
+    "owner": 3,
+    "troops": 3,
+    "st": null
+   },
+   "monte_mario": {
+    "owner": 0,
+    "troops": 3,
+    "st": null
+   },
+   "appia": {
+    "owner": 2,
+    "troops": 2,
+    "st": null
+   },
+   "caracalla": {
+    "owner": 2,
+    "troops": 2,
+    "st": null
+   },
+   "forum": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "testaccio": {
+    "owner": 2,
+    "troops": 2,
+    "st": null
+   },
+   "campidoglio": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   },
+   "monteverde": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "gianicolo": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "ostiense": {
+    "owner": 0,
+    "troops": 2,
+    "st": null
+   },
+   "colosseum": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "san_giovanni": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "tuscolano": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "termini": {
+    "owner": 2,
+    "troops": 1,
+    "st": null
+   },
+   "borghese": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "spanish_steps": {
+    "owner": 3,
+    "troops": 1,
+    "st": null
+   },
+   "salario": {
+    "owner": 1,
+    "troops": 1,
+    "st": null
+   },
+   "prati": {
+    "owner": 0,
+    "troops": 4,
+    "st": null
+   },
+   "garbatella": {
+    "owner": 1,
+    "troops": 2,
+    "st": null
+   },
+   "san_lorenzo": {
+    "owner": 2,
+    "troops": 1,
+    "st": null
+   },
+   "magliana": {
+    "owner": 2,
+    "troops": 2,
+    "st": null
+   },
+   "navona": {
+    "owner": 0,
+    "troops": 3,
+    "st": "townhall"
+   },
+   "nomentano": {
+    "owner": 1,
+    "troops": 2,
+    "st": null
+   },
+   "eur": {
+    "owner": 1,
+    "troops": 3,
+    "st": "silo"
+   },
+   "castel": {
+    "owner": 0,
+    "troops": 1,
+    "st": null
+   }
+  },
+  "pending": {
+   "type": "decree"
+  },
+  "mayor": 0,
+  "outlaw": null,
+  "effects": [],
+  "turn": {
+   "capStars": 0,
+   "captured": 0,
+   "fortifyLeft": 1,
+   "commanderMoved": false,
+   "silos": [],
+   "loadedDice": false,
+   "paradrop": false,
+   "secondStrike": false,
+   "abilityUsed": []
+  },
+  "winner": null,
+  "log": [
+   {
+    "r": 1,
+    "p": 2,
+    "m": "Starting troops deployed"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "Round 1: GENERAL ABE takes command"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "GENERAL ABE builds a Comms Relay in Trastevere"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "Rocket strike on Garbatella: 2 destroyed"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "GENERAL ABE captures Pantheon · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "GENERAL ABE captures Aventine · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 2,
+    "m": "GENERAL ABE captures Celio · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "Round 1: KATIE-BABY takes command"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY builds a Comms Relay in Trevi"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "Saboteurs destroy the Bunker in Colosseum"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY captures Spanish Steps · GENERAL ABE loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY captures Piazza Navona · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY captures Colosseum · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY captures San Giovanni · GENERAL ABE loses 1★"
+   },
+   {
+    "r": 1,
+    "p": 3,
+    "m": "KATIE-BABY captures Monteverde"
+   },
+   {
+    "r": 2,
+    "p": 0,
+    "m": "Round 2: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "Round 2: DICTATOR O'BRIEN takes command"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "23 FLAVORS → +4 troops at the commander"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Trastevere"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Termini · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Gianicolo · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Tuscolano · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures Salario"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "Round 2: GENERAL ABE takes command"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "Rocket strike on Testaccio: 2 destroyed"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Trastevere · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Trevi"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Villa Borghese · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Termini · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Testaccio"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Tuscolano · DICTATOR O'BRIEN loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Appia Antica"
+   },
+   {
+    "r": 2,
+    "p": 2,
+    "m": "GENERAL ABE captures Magliana"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "Round 2: KATIE-BABY takes command"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Tuscolano · GENERAL ABE loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "GENERAL ABE's commander retreats from Tuscolano to Appia Antica"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Trevi · GENERAL ABE loses 1★"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Gianicolo"
+   },
+   {
+    "r": 2,
+    "p": 3,
+    "m": "KATIE-BABY captures Celio"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "Round 3: COMMANDER JORGE takes command"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE's barrage hits St. Peter's: 0 destroyed"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Campidoglio"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Trevi · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Spanish Steps · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Pantheon"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Piazza Navona · KATIE-BABY loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures Castel Sant'Angelo"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE captures St. Peter's"
+   },
+   {
+    "r": 3,
+    "p": 0,
+    "m": "COMMANDER JORGE builds a Town Hall in Piazza Navona"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "Round 3: DICTATOR O'BRIEN takes command"
+   },
+   {
+    "r": 3,
+    "p": 1,
+    "m": "DICTATOR O'BRIEN captures EUR"
+   },
+   {
+    "r": 3,
+    "p": 2,
+    "m": "Round 3: GENERAL ABE takes command"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "Round 3: KATIE-BABY takes command"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Spanish Steps · COMMANDER JORGE loses 1★"
+   },
+   {
+    "r": 3,
+    "p": 3,
+    "m": "KATIE-BABY captures Villa Borghese · GENERAL ABE loses 1★"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "COMMANDER JORGE is the new Mayor"
+   },
+   {
+    "r": 4,
+    "p": 0,
+    "m": "Round 4: COMMANDER JORGE takes command"
+   }
+  ],
+  "turnCount": 11,
+  "dealOrder": [
+   "trastevere",
+   "st_peters",
+   "monti",
+   "aventine",
+   "pigneto",
+   "celio",
+   "campo",
+   "foro_italico",
+   "parioli",
+   "trevi",
+   "pantheon",
+   "tiburtino",
+   "circus",
+   "flaminio",
+   "monte_mario",
+   "appia",
+   "caracalla",
+   "forum",
+   "testaccio",
+   "campidoglio",
+   "monteverde",
+   "gianicolo",
+   "ostiense",
+   "colosseum",
+   "san_giovanni",
+   "tuscolano",
+   "termini",
+   "borghese",
+   "spanish_steps",
+   "salario",
+   "prati",
+   "garbatella",
+   "san_lorenzo",
+   "magliana",
+   "navona",
+   "nomentano",
+   "eur",
+   "castel"
+  ]
+ },
+ "mapId": "rome",
+ "mapName": "Rome",
+ "map": {
+  "id": "rome",
+  "name": "Rome",
+  "subtitle": "The Eternal City",
+  "style": "roman",
+  "region": "Italy",
+  "blurb": "Seven hills, one river. March on the Colosseum, the Vatican and the bridges of the Tiber.",
+  "width": 1000,
+  "height": 1082,
+  "background": null,
+  "zones": [
+   {
+    "id": "centro",
+    "name": "Centro Storico",
+    "bonus": 5,
+    "color": "#e8c15a"
+   },
+   {
+    "id": "ancient",
+    "name": "Ancient Rome",
+    "bonus": 5,
+    "color": "#d86a4a"
+   },
+   {
+    "id": "vatican",
+    "name": "Vatican & Trastevere",
+    "bonus": 5,
+    "color": "#e8e0c8"
+   },
+   {
+    "id": "north",
+    "name": "Villa Borghese & the North",
+    "bonus": 3,
+    "color": "#7fc46a"
+   },
+   {
+    "id": "east",
+    "name": "Termini & the East",
+    "bonus": 3,
+    "color": "#5a8fe8"
+   },
+   {
+    "id": "south",
+    "name": "EUR & the South",
+    "bonus": 4,
+    "color": "#c46ad8"
+   }
+  ],
+  "districts": [
+   {
+    "id": "pantheon",
+    "name": "Pantheon",
+    "zone": "centro",
+    "worth": 2,
+    "urban": 1,
+    "landmark": "Pantheon",
+    "poly": [
+     [
+      [
+       290.5,
+       360.3
+      ],
+      [
+       316,
+       333
+      ],
+      [
+       317.5,
+       314.9
+      ],
+      [
+       344.9,
+       327.5
+      ],
+      [
+       349.9,
+       344.3
+      ],
+      [
+       366.7,
+       347.5
+      ],
+      [
+       376.4,
+       374
+      ],
+      [
+       368.7,
+       382.9
+      ],
+      [
+       392.4,
+       391.1
+      ],
+      [
+       395,
+       408.3
+      ],
+      [
+       376.7,
+       427
+      ],
+      [
+       380.4,
+       436.5
+      ],
+      [
+       364.2,
+       456.1
+      ],
+      [
+       333.5,
+       454.1
+      ],
+      [
+       326.7,
+       438.2
+      ],
+      [
+       309.2,
+       437.4
+      ],
+      [
+       300.7,
+       429.7
+      ],
+      [
+       297.1,
+       413.1
+      ],
+      [
+       305.8,
+       402.4
+      ],
+      [
+       305.3,
+       388.6
+      ],
+      [
+       293.6,
+       374.8
+      ]
+     ]
+    ],
+    "center": [
+     339.9,
+     385.8
+    ],
+    "area": 8990.3
+   },
+   {
+    "id": "navona",
+    "name": "Piazza Navona",
+    "zone": "centro",
+    "worth": 1,
+    "urban": 1,
+    "landmark": "Four Rivers Fountain",
+    "poly": [
+     [
+      [
+       226.7,
+       426.5
+      ],
+      [
+       290.5,
+       360.3
+      ],
+      [
+       294.3,
+       363.4
+      ],
+      [
+       293.6,
+       374.9
+      ],
+      [
+       305.4,
+       388.6
+      ],
+      [
+       305.9,
+       402.3
+      ],
+      [
+       297.3,
+       413
+      ],
+      [
+       300.7,
+       429.7
+      ],
+      [
+       292.5,
+       434.9
+      ],
+      [
+       279.5,
+       426
+      ],
+      [
+       264.7,
+       444.2
+      ],
+      [
+       250.2,
+       432.4
+      ]
+     ]
+    ],
+    "center": [
+     281.1,
+     395.5
+    ],
+    "area": 3184.9
+   },
+   {
+    "id": "campo",
+    "name": "Campo de' Fiori",
+    "zone": "centro",
+    "worth": 1,
+    "urban": 1,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       224.5,
+       428.7
+      ],
+      [
+       250.4,
+       432.4
+      ],
+      [
+       264.5,
+       444
+      ],
+      [
+       279.7,
+       425.6
+      ],
+      [
+       292.3,
+       434.9
+      ],
+      [
+       300.7,
+       429.7
+      ],
+      [
+       309.3,
+       437.4
+      ],
+      [
+       326.7,
+       438.1
+      ],
+      [
+       333.5,
+       454.1
+      ],
+      [
+       329.7,
+       472.5
+      ],
+      [
+       342.1,
+       509.5
+      ],
+      [
+       321.6,
+       526.1
+      ],
+      [
+       315,
+       546.8
+      ],
+      [
+       252.5,
+       477.4
+      ]
+     ]
+    ],
+    "center": [
+     301.9,
+     493.4
+    ],
+    "area": 7144.5
+   },
+   {
+    "id": "trevi",
+    "name": "Trevi",
+    "zone": "centro",
+    "worth": 1,
+    "urban": 1,
+    "landmark": "Trevi Fountain",
+    "poly": [
+     [
+      [
+       349.7,
+       344.3
+      ],
+      [
+       379.6,
+       312.2
+      ],
+      [
+       411.7,
+       305.7
+      ],
+      [
+       418.1,
+       286.2
+      ],
+      [
+       437.7,
+       275.8
+      ],
+      [
+       441,
+       266.2
+      ],
+      [
+       478.9,
+       285.2
+      ],
+      [
+       500.1,
+       272.3
+      ],
+      [
+       492.2,
+       298
+      ],
+      [
+       518.4,
+       298.6
+      ],
+      [
+       529.4,
+       329.7
+      ],
+      [
+       513,
+       333.8
+      ],
+      [
+       505.8,
+       363.6
+      ],
+      [
+       494.1,
+       382.8
+      ],
+      [
+       482.2,
+       387.8
+      ],
+      [
+       483.2,
+       402.4
+      ],
+      [
+       474.7,
+       396.4
+      ],
+      [
+       457.6,
+       401.6
+      ],
+      [
+       461.4,
+       410
+      ],
+      [
+       452.9,
+       428
+      ],
+      [
+       441.1,
+       442.1
+      ],
+      [
+       417.8,
+       450.5
+      ],
+      [
+       406.3,
+       435.3
+      ],
+      [
+       420.3,
+       414.2
+      ],
+      [
+       395,
+       408.3
+      ],
+      [
+       392.3,
+       391.3
+      ],
+      [
+       368.3,
+       382.9
+      ],
+      [
+       376.3,
+       373.9
+      ],
+      [
+       366.8,
+       347.7
+      ]
+     ]
+    ],
+    "center": [
+     438.7,
+     355.7
+    ],
+    "area": 17110
+   },
+   {
+    "id": "spanish_steps",
+    "name": "Spanish Steps",
+    "zone": "centro",
+    "worth": 2,
+    "urban": 1,
+    "landmark": "Trinità dei Monti",
+    "poly": [
+     [
+      [
+       315.3,
+       222.9
+      ],
+      [
+       331.4,
+       210.5
+      ],
+      [
+       337.7,
+       190
+      ],
+      [
+       345.1,
+       188.5
+      ],
+      [
+       363,
+       202.1
+      ],
+      [
+       394.2,
+       184
+      ],
+      [
+       406.3,
+       206.3
+      ],
+      [
+       437.7,
+       195.7
+      ],
+      [
+       445.2,
+       212
+      ],
+      [
+       428.2,
+       238.6
+      ],
+      [
+       439.7,
+       262.1
+      ],
+      [
+       460.4,
+       253.6
+      ],
+      [
+       465.1,
+       266.8
+      ],
+      [
+       461.2,
+       272.1
+      ],
+      [
+       441.1,
+       266.4
+      ],
+      [
+       437.8,
+       275.7
+      ],
+      [
+       418.2,
+       286.3
+      ],
+      [
+       411.7,
+       305.9
+      ],
+      [
+       379.7,
+       312.2
+      ],
+      [
+       349.8,
+       342
+      ],
+      [
+       344.8,
+       327.5
+      ],
+      [
+       317.5,
+       314.9
+      ]
+     ]
+    ],
+    "center": [
+     390.2,
+     264.3
+    ],
+    "area": 14016.1
+   },
+   {
+    "id": "campidoglio",
+    "name": "Campidoglio",
+    "zone": "centro",
+    "worth": 1,
+    "urban": 0.95,
+    "landmark": "Vittoriano",
+    "poly": [
+     [
+      [
+       314.3,
+       542.9
+      ],
+      [
+       321.6,
+       526.1
+      ],
+      [
+       342,
+       509.3
+      ],
+      [
+       329.7,
+       472.6
+      ],
+      [
+       333.5,
+       454.1
+      ],
+      [
+       364.3,
+       456
+      ],
+      [
+       380.4,
+       436.4
+      ],
+      [
+       376.4,
+       427.2
+      ],
+      [
+       395,
+       408.3
+      ],
+      [
+       415.2,
+       409.3
+      ],
+      [
+       420.5,
+       414.3
+      ],
+      [
+       406.5,
+       435.6
+      ],
+      [
+       417.9,
+       450.4
+      ],
+      [
+       441.1,
+       442.1
+      ],
+      [
+       457.8,
+       473.9
+      ],
+      [
+       455.7,
+       493.4
+      ],
+      [
+       437.7,
+       494.7
+      ],
+      [
+       426.8,
+       504.1
+      ],
+      [
+       419.2,
+       541.9
+      ],
+      [
+       401.2,
+       554.1
+      ],
+      [
+       390.3,
+       573.5
+      ],
+      [
+       378.5,
+       569.6
+      ],
+      [
+       370,
+       595.6
+      ]
+     ]
+    ],
+    "center": [
+     385.5,
+     499.4
+    ],
+    "area": 13768.2
+   },
+   {
+    "id": "colosseum",
+    "name": "Colosseum",
+    "zone": "ancient",
+    "worth": 2,
+    "urban": 0.8,
+    "landmark": "Colosseum",
+    "poly": [
+     [
+      [
+       471.4,
+       576.7
+      ],
+      [
+       477.6,
+       569.7
+      ],
+      [
+       476.7,
+       536.6
+      ],
+      [
+       489.1,
+       531.7
+      ],
+      [
+       495.4,
+       510.5
+      ],
+      [
+       517.1,
+       520.8
+      ],
+      [
+       540.3,
+       515.6
+      ],
+      [
+       544.6,
+       530.2
+      ],
+      [
+       567.9,
+       518.9
+      ],
+      [
+       581.5,
+       540
+      ],
+      [
+       589.6,
+       539.3
+      ],
+      [
+       599.4,
+       577.5
+      ],
+      [
+       566.9,
+       586.6
+      ],
+      [
+       557.4,
+       602.2
+      ],
+      [
+       541.5,
+       597.3
+      ],
+      [
+       528.8,
+       621.3
+      ],
+      [
+       500.5,
+       627.2
+      ],
+      [
+       488.9,
+       620.8
+      ],
+      [
+       490.2,
+       598
+      ]
+     ]
+    ],
+    "center": [
+     535.4,
+     554.9
+    ],
+    "area": 9301.9
+   },
+   {
+    "id": "forum",
+    "name": "Roman Forum",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 0.6,
+    "landmark": "Temple of Saturn",
+    "poly": [
+     [
+      [
+       390.3,
+       573.5
+      ],
+      [
+       401.1,
+       554.2
+      ],
+      [
+       419.2,
+       541.7
+      ],
+      [
+       429.4,
+       499.8
+      ],
+      [
+       455.7,
+       493.5
+      ],
+      [
+       457.8,
+       473.9
+      ],
+      [
+       467.4,
+       479.6
+      ],
+      [
+       462,
+       491
+      ],
+      [
+       477.5,
+       504.7
+      ],
+      [
+       494.1,
+       507.5
+      ],
+      [
+       489.1,
+       531.9
+      ],
+      [
+       476.8,
+       536.8
+      ],
+      [
+       477.6,
+       569.9
+      ],
+      [
+       471.5,
+       576.5
+      ],
+      [
+       490.3,
+       598.1
+      ],
+      [
+       488.9,
+       620.8
+      ],
+      [
+       475.3,
+       626.6
+      ],
+      [
+       454.7,
+       610.5
+      ],
+      [
+       444.6,
+       621.1
+      ],
+      [
+       421.2,
+       589
+      ]
+     ]
+    ],
+    "center": [
+     443.6,
+     547.9
+    ],
+    "area": 8131.9
+   },
+   {
+    "id": "circus",
+    "name": "Circus Maximus",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Palatine Hill",
+    "poly": [
+     [
+      [
+       367.6,
+       618.4
+      ],
+      [
+       378.6,
+       569.2
+      ],
+      [
+       421.6,
+       589.2
+      ],
+      [
+       444.3,
+       620.8
+      ],
+      [
+       454.6,
+       610.4
+      ],
+      [
+       469.6,
+       620
+      ],
+      [
+       481.6,
+       640.4
+      ],
+      [
+       478,
+       651.2
+      ],
+      [
+       464.2,
+       647.9
+      ],
+      [
+       460.5,
+       652.7
+      ],
+      [
+       463.3,
+       675.8
+      ],
+      [
+       440.1,
+       669.6
+      ],
+      [
+       430.4,
+       683.6
+      ],
+      [
+       447.9,
+       698
+      ],
+      [
+       429.1,
+       704.9
+      ],
+      [
+       426.1,
+       685.6
+      ],
+      [
+       404.2,
+       684.7
+      ],
+      [
+       418.4,
+       662.8
+      ],
+      [
+       410.6,
+       657
+      ],
+      [
+       399.1,
+       667.5
+      ],
+      [
+       394.7,
+       641.1
+      ],
+      [
+       379.6,
+       615.1
+      ]
+     ]
+    ],
+    "center": [
+     432.2,
+     630.6
+    ],
+    "area": 6851.2
+   },
+   {
+    "id": "aventine",
+    "name": "Aventine",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 0.6,
+    "landmark": "Keyhole of Malta",
+    "poly": [
+     [
+      [
+       344.7,
+       678.8
+      ],
+      [
+       367.6,
+       618.4
+      ],
+      [
+       379.5,
+       614.9
+      ],
+      [
+       394.9,
+       641.3
+      ],
+      [
+       399,
+       666.6
+      ],
+      [
+       410.8,
+       656.8
+      ],
+      [
+       418.7,
+       663
+      ],
+      [
+       404.6,
+       684.3
+      ],
+      [
+       426.2,
+       685.5
+      ],
+      [
+       427.9,
+       720.6
+      ],
+      [
+       417.9,
+       719.9
+      ],
+      [
+       404.4,
+       729.2
+      ],
+      [
+       392.3,
+       719.2
+      ],
+      [
+       395.4,
+       690.2
+      ],
+      [
+       384.4,
+       690.2
+      ],
+      [
+       368.8,
+       678.4
+      ]
+     ]
+    ],
+    "center": [
+     379.7,
+     672.5
+    ],
+    "area": 4124.6
+   },
+   {
+    "id": "monti",
+    "name": "Monti",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 1,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       441.1,
+       442.1
+      ],
+      [
+       461.3,
+       410.2
+      ],
+      [
+       457.1,
+       401.7
+      ],
+      [
+       474.7,
+       396.4
+      ],
+      [
+       483.3,
+       402.1
+      ],
+      [
+       482.2,
+       387.8
+      ],
+      [
+       494.1,
+       382.8
+      ],
+      [
+       501.7,
+       366.8
+      ],
+      [
+       521.7,
+       366.7
+      ],
+      [
+       532.7,
+       372.5
+      ],
+      [
+       525.3,
+       386.2
+      ],
+      [
+       558.2,
+       403.7
+      ],
+      [
+       558.9,
+       421.1
+      ],
+      [
+       590.4,
+       420.4
+      ],
+      [
+       573.1,
+       442.3
+      ],
+      [
+       601.6,
+       439.3
+      ],
+      [
+       606.1,
+       444.1
+      ],
+      [
+       594.4,
+       456.7
+      ],
+      [
+       605.2,
+       477
+      ],
+      [
+       628.1,
+       487.6
+      ],
+      [
+       645.9,
+       510.2
+      ],
+      [
+       597.7,
+       530.3
+      ],
+      [
+       589.6,
+       539.3
+      ],
+      [
+       581.6,
+       540.2
+      ],
+      [
+       567.8,
+       519
+      ],
+      [
+       544.3,
+       530.2
+      ],
+      [
+       540.1,
+       515.5
+      ],
+      [
+       517.1,
+       520.8
+      ],
+      [
+       477.5,
+       504.7
+      ],
+      [
+       461.6,
+       491
+      ],
+      [
+       467.3,
+       479.5
+      ],
+      [
+       452.1,
+       470.5
+      ],
+      [
+       454.4,
+       460.4
+      ]
+     ]
+    ],
+    "center": [
+     523.7,
+     450.4
+    ],
+    "area": 18809.7
+   },
+   {
+    "id": "celio",
+    "name": "Celio",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 0.7,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       499.5,
+       637.4
+      ],
+      [
+       500.5,
+       627.2
+      ],
+      [
+       528.9,
+       621
+      ],
+      [
+       541.5,
+       597.1
+      ],
+      [
+       557.5,
+       602.1
+      ],
+      [
+       566.7,
+       586.6
+      ],
+      [
+       598.7,
+       581.3
+      ],
+      [
+       588.3,
+       606.4
+      ],
+      [
+       591.6,
+       623.3
+      ],
+      [
+       611.7,
+       623.9
+      ],
+      [
+       616.1,
+       639.9
+      ],
+      [
+       611,
+       662.7
+      ],
+      [
+       631.3,
+       675.1
+      ],
+      [
+       632.7,
+       688.5
+      ],
+      [
+       623.2,
+       693.4
+      ],
+      [
+       643.2,
+       711.9
+      ],
+      [
+       634.8,
+       723.2
+      ],
+      [
+       606.4,
+       725
+      ],
+      [
+       600.2,
+       731.9
+      ],
+      [
+       575.5,
+       717.9
+      ],
+      [
+       576.6,
+       688.5
+      ],
+      [
+       561.2,
+       687.6
+      ],
+      [
+       557,
+       670.5
+      ],
+      [
+       536.8,
+       666.5
+      ],
+      [
+       526.3,
+       653
+      ],
+      [
+       518.8,
+       655.4
+      ],
+      [
+       518.2,
+       639
+      ],
+      [
+       509.3,
+       642.3
+      ]
+     ]
+    ],
+    "center": [
+     571.4,
+     659.1
+    ],
+    "area": 9741.7
+   },
+   {
+    "id": "caracalla",
+    "name": "Caracalla",
+    "zone": "ancient",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Baths of Caracalla",
+    "poly": [
+     [
+      [
+       427.9,
+       720.6
+      ],
+      [
+       429.1,
+       704.9
+      ],
+      [
+       447.4,
+       697.8
+      ],
+      [
+       430.2,
+       683.6
+      ],
+      [
+       440.3,
+       669.4
+      ],
+      [
+       463.4,
+       675.5
+      ],
+      [
+       460.4,
+       652.8
+      ],
+      [
+       464,
+       647.9
+      ],
+      [
+       477.9,
+       650.9
+      ],
+      [
+       477.3,
+       626.6
+      ],
+      [
+       488.9,
+       620.8
+      ],
+      [
+       500.5,
+       627.2
+      ],
+      [
+       501.7,
+       639.2
+      ],
+      [
+       518.9,
+       638.5
+      ],
+      [
+       518.7,
+       655.2
+      ],
+      [
+       526.3,
+       652.9
+      ],
+      [
+       537,
+       666.5
+      ],
+      [
+       557.1,
+       670.4
+      ],
+      [
+       561.3,
+       687.6
+      ],
+      [
+       576.8,
+       688.4
+      ],
+      [
+       575.6,
+       717.9
+      ],
+      [
+       600.3,
+       731.9
+      ],
+      [
+       579,
+       754.5
+      ],
+      [
+       579,
+       783.7
+      ],
+      [
+       566,
+       780.8
+      ],
+      [
+       551.7,
+       803.5
+      ],
+      [
+       535.1,
+       785.6
+      ],
+      [
+       496.9,
+       768.6
+      ],
+      [
+       482.7,
+       780.9
+      ],
+      [
+       460.1,
+       769.8
+      ],
+      [
+       450.9,
+       762.7
+      ],
+      [
+       447.1,
+       732.7
+      ]
+     ]
+    ],
+    "center": [
+     502.2,
+     711.4
+    ],
+    "area": 17263.1
+   },
+   {
+    "id": "st_peters",
+    "name": "St. Peter's",
+    "zone": "vatican",
+    "worth": 2,
+    "urban": 0.85,
+    "landmark": "St. Peter's Basilica",
+    "poly": [
+     [
+      [
+       53.6,
+       321.8
+      ],
+      [
+       85.7,
+       312.5
+      ],
+      [
+       98.1,
+       329.3
+      ],
+      [
+       116.7,
+       329
+      ],
+      [
+       135.5,
+       316
+      ],
+      [
+       123.9,
+       284.8
+      ],
+      [
+       130.8,
+       278.4
+      ],
+      [
+       159.7,
+       290.5
+      ],
+      [
+       163.1,
+       294
+      ],
+      [
+       151.9,
+       318.7
+      ],
+      [
+       160.6,
+       323.3
+      ],
+      [
+       181.5,
+       316.7
+      ],
+      [
+       225.4,
+       365.3
+      ],
+      [
+       216.4,
+       382.7
+      ],
+      [
+       229,
+       397.7
+      ],
+      [
+       227.4,
+       410.3
+      ],
+      [
+       215.4,
+       423.3
+      ],
+      [
+       215.5,
+       434.9
+      ],
+      [
+       202.7,
+       442.3
+      ],
+      [
+       184.6,
+       441.4
+      ],
+      [
+       166.7,
+       453.8
+      ],
+      [
+       143.7,
+       449.8
+      ],
+      [
+       132.6,
+       466.3
+      ],
+      [
+       144.7,
+       484.8
+      ],
+      [
+       131,
+       497.6
+      ],
+      [
+       119.3,
+       492.5
+      ],
+      [
+       91.2,
+       509.9
+      ],
+      [
+       69.2,
+       505.3
+      ],
+      [
+       80.6,
+       488.2
+      ],
+      [
+       84.6,
+       455.5
+      ],
+      [
+       68.3,
+       417.3
+      ],
+      [
+       75,
+       356.8
+      ],
+      [
+       68.8,
+       345.8
+      ],
+      [
+       57.9,
+       341.4
+      ]
+     ]
+    ],
+    "center": [
+     147,
+     390.2
+    ],
+    "area": 22455.3
+   },
+   {
+    "id": "castel",
+    "name": "Castel Sant'Angelo",
+    "zone": "vatican",
+    "worth": 1,
+    "urban": 0.85,
+    "landmark": "Castel Sant'Angelo",
+    "poly": [
+     [
+      [
+       189,
+       324.6
+      ],
+      [
+       204.5,
+       320.9
+      ],
+      [
+       206.1,
+       314.1
+      ],
+      [
+       223.5,
+       318.4
+      ],
+      [
+       223.7,
+       305.7
+      ],
+      [
+       239.8,
+       302.7
+      ],
+      [
+       251.6,
+       318.9
+      ],
+      [
+       274.9,
+       321.1
+      ],
+      [
+       285.7,
+       311.3
+      ],
+      [
+       306.3,
+       307.5
+      ],
+      [
+       306.4,
+       329.1
+      ],
+      [
+       227.4,
+       410.3
+      ],
+      [
+       228.9,
+       397.7
+      ],
+      [
+       216.3,
+       382.8
+      ],
+      [
+       225.2,
+       365.2
+      ],
+      [
+       192.1,
+       334.4
+      ]
+     ]
+    ],
+    "center": [
+     247.5,
+     349.8
+    ],
+    "area": 5871.8
+   },
+   {
+    "id": "prati",
+    "name": "Prati",
+    "zone": "vatican",
+    "worth": 1,
+    "urban": 0.9,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       144.4,
+       281.1
+      ],
+      [
+       173.2,
+       270.1
+      ],
+      [
+       164.8,
+       249.4
+      ],
+      [
+       174.2,
+       245
+      ],
+      [
+       174,
+       227.8
+      ],
+      [
+       195.4,
+       210.1
+      ],
+      [
+       194.4,
+       201
+      ],
+      [
+       204.3,
+       193.4
+      ],
+      [
+       217.7,
+       195.4
+      ],
+      [
+       225.1,
+       209.9
+      ],
+      [
+       270.3,
+       193.7
+      ],
+      [
+       295.7,
+       203.3
+      ],
+      [
+       299,
+       197
+      ],
+      [
+       305.5,
+       220.8
+      ],
+      [
+       306.3,
+       307.5
+      ],
+      [
+       285.7,
+       311.4
+      ],
+      [
+       275.1,
+       321.1
+      ],
+      [
+       251.5,
+       318.9
+      ],
+      [
+       239.6,
+       302.8
+      ],
+      [
+       223.9,
+       305.7
+      ],
+      [
+       223.8,
+       318.4
+      ],
+      [
+       206.4,
+       314.3
+      ],
+      [
+       204.6,
+       320.8
+      ],
+      [
+       189,
+       324.6
+      ],
+      [
+       181.4,
+       316.7
+      ],
+      [
+       157.7,
+       322.9
+      ],
+      [
+       151.6,
+       318.5
+      ],
+      [
+       162.9,
+       293.9
+      ]
+     ]
+    ],
+    "center": [
+     237.4,
+     259.7
+    ],
+    "area": 15771.3
+   },
+   {
+    "id": "trastevere",
+    "name": "Trastevere",
+    "zone": "vatican",
+    "worth": 2,
+    "urban": 0.95,
+    "landmark": "Santa Maria in Trastevere",
+    "poly": [
+     [
+      [
+       195.9,
+       606.6
+      ],
+      [
+       199.9,
+       594.2
+      ],
+      [
+       216.5,
+       579.1
+      ],
+      [
+       219.1,
+       561.6
+      ],
+      [
+       239.7,
+       558.8
+      ],
+      [
+       253.2,
+       541.8
+      ],
+      [
+       253.2,
+       527.9
+      ],
+      [
+       271,
+       517.1
+      ],
+      [
+       357.7,
+       601.2
+      ],
+      [
+       331.2,
+       679
+      ],
+      [
+       307,
+       681
+      ],
+      [
+       305.9,
+       642.4
+      ],
+      [
+       293.5,
+       659.7
+      ],
+      [
+       277.8,
+       648.2
+      ],
+      [
+       268.3,
+       650.4
+      ],
+      [
+       263.9,
+       634.1
+      ],
+      [
+       250.4,
+       623.1
+      ],
+      [
+       234.5,
+       636.4
+      ],
+      [
+       206.6,
+       626
+      ]
+     ]
+    ],
+    "center": [
+     276.5,
+     597.7
+    ],
+    "area": 13817.6
+   },
+   {
+    "id": "gianicolo",
+    "name": "Gianicolo",
+    "zone": "vatican",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Janiculum Lighthouse",
+    "poly": [
+     [
+      [
+       63.2,
+       534.3
+      ],
+      [
+       80.5,
+       532.3
+      ],
+      [
+       74.5,
+       508
+      ],
+      [
+       91.2,
+       509.9
+      ],
+      [
+       119.4,
+       492.4
+      ],
+      [
+       136,
+       495
+      ],
+      [
+       144.5,
+       484.7
+      ],
+      [
+       132.5,
+       466.4
+      ],
+      [
+       143.8,
+       449.8
+      ],
+      [
+       166.7,
+       453.7
+      ],
+      [
+       184.6,
+       441.4
+      ],
+      [
+       202.8,
+       442.3
+      ],
+      [
+       215.5,
+       434.9
+      ],
+      [
+       248,
+       491.1
+      ],
+      [
+       271,
+       517.1
+      ],
+      [
+       253.3,
+       528
+      ],
+      [
+       253.2,
+       542
+      ],
+      [
+       239.6,
+       559.1
+      ],
+      [
+       219.2,
+       561.7
+      ],
+      [
+       216.5,
+       579.2
+      ],
+      [
+       199.9,
+       594.3
+      ],
+      [
+       195.9,
+       606.6
+      ],
+      [
+       179.8,
+       606.5
+      ],
+      [
+       161.3,
+       620.9
+      ],
+      [
+       158.5,
+       615.3
+      ],
+      [
+       133.7,
+       611.1
+      ],
+      [
+       111.2,
+       614.5
+      ],
+      [
+       89.6,
+       630.3
+      ],
+      [
+       82.2,
+       624.8
+      ],
+      [
+       78.9,
+       598.8
+      ],
+      [
+       88.6,
+       569.4
+      ],
+      [
+       71.4,
+       557.5
+      ]
+     ]
+    ],
+    "center": [
+     162.5,
+     533.3
+    ],
+    "area": 23186
+   },
+   {
+    "id": "monteverde",
+    "name": "Monteverde",
+    "zone": "vatican",
+    "worth": 1,
+    "urban": 0.7,
+    "landmark": "Villa Pamphili",
+    "poly": [
+     [
+      [
+       64.4,
+       668.7
+      ],
+      [
+       87.6,
+       646.2
+      ],
+      [
+       89.6,
+       630.3
+      ],
+      [
+       111.1,
+       614.5
+      ],
+      [
+       130.4,
+       611.3
+      ],
+      [
+       158.7,
+       615.3
+      ],
+      [
+       161.5,
+       620.6
+      ],
+      [
+       179.8,
+       606.5
+      ],
+      [
+       195.9,
+       606.6
+      ],
+      [
+       206.8,
+       626.1
+      ],
+      [
+       234.6,
+       636.4
+      ],
+      [
+       250.4,
+       623
+      ],
+      [
+       263.9,
+       634.1
+      ],
+      [
+       268.4,
+       650.4
+      ],
+      [
+       277.7,
+       648.1
+      ],
+      [
+       293.3,
+       659.4
+      ],
+      [
+       306.1,
+       642.3
+      ],
+      [
+       306,
+       680.4
+      ],
+      [
+       331.2,
+       679
+      ],
+      [
+       315.8,
+       712.6
+      ],
+      [
+       337.8,
+       792.7
+      ],
+      [
+       306,
+       825.3
+      ],
+      [
+       287.7,
+       819.4
+      ],
+      [
+       277.5,
+       808.5
+      ],
+      [
+       269.9,
+       810
+      ],
+      [
+       265.9,
+       796.1
+      ],
+      [
+       236,
+       799.6
+      ],
+      [
+       214.5,
+       784.5
+      ],
+      [
+       191.8,
+       786.5
+      ],
+      [
+       184.7,
+       793.9
+      ],
+      [
+       171.9,
+       778.4
+      ],
+      [
+       143.3,
+       788
+      ],
+      [
+       134.1,
+       775
+      ],
+      [
+       121.7,
+       787.7
+      ],
+      [
+       112,
+       764.5
+      ],
+      [
+       89.1,
+       768.7
+      ],
+      [
+       72.5,
+       759.1
+      ],
+      [
+       67.4,
+       738.8
+      ],
+      [
+       80.5,
+       729.1
+      ],
+      [
+       68.8,
+       693.3
+      ],
+      [
+       72.3,
+       676.7
+      ]
+     ]
+    ],
+    "center": [
+     197.9,
+     720.9
+    ],
+    "area": 40430.1
+   },
+   {
+    "id": "borghese",
+    "name": "Villa Borghese",
+    "zone": "north",
+    "worth": 2,
+    "urban": 0.35,
+    "landmark": "Galleria Borghese",
+    "poly": [
+     [
+      [
+       396.2,
+       184.6
+      ],
+      [
+       422.1,
+       174.7
+      ],
+      [
+       420.9,
+       162.6
+      ],
+      [
+       427.9,
+       154.1
+      ],
+      [
+       423.5,
+       140.5
+      ],
+      [
+       436.3,
+       135.7
+      ],
+      [
+       444,
+       143.4
+      ],
+      [
+       459.2,
+       136.9
+      ],
+      [
+       467.6,
+       151.2
+      ],
+      [
+       485,
+       149.6
+      ],
+      [
+       487.5,
+       160.8
+      ],
+      [
+       518.2,
+       164.3
+      ],
+      [
+       520.3,
+       174.2
+      ],
+      [
+       532.8,
+       183.5
+      ],
+      [
+       551,
+       186.2
+      ],
+      [
+       544.2,
+       201.5
+      ],
+      [
+       559.3,
+       211.4
+      ],
+      [
+       561.3,
+       228
+      ],
+      [
+       590.9,
+       233.9
+      ],
+      [
+       573.8,
+       257.1
+      ],
+      [
+       574.2,
+       276.6
+      ],
+      [
+       557.8,
+       277.3
+      ],
+      [
+       547.9,
+       300.9
+      ],
+      [
+       491.9,
+       298.3
+      ],
+      [
+       499.5,
+       273
+      ],
+      [
+       479,
+       285.3
+      ],
+      [
+       467.2,
+       283
+      ],
+      [
+       460.4,
+       253.9
+      ],
+      [
+       439.8,
+       262.4
+      ],
+      [
+       435.7,
+       255.8
+      ],
+      [
+       428.1,
+       238.5
+      ],
+      [
+       445.1,
+       212.1
+      ],
+      [
+       437.9,
+       196.1
+      ],
+      [
+       406,
+       206.4
+      ]
+     ]
+    ],
+    "center": [
+     500.2,
+     220
+    ],
+    "area": 17119.9
+   },
+   {
+    "id": "flaminio",
+    "name": "Flaminio",
+    "zone": "north",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": "MAXXI",
+    "poly": [
+     [
+      [
+       299.3,
+       162.7
+      ],
+      [
+       321.3,
+       97.9
+      ],
+      [
+       352.5,
+       57.3
+      ],
+      [
+       362.1,
+       53.6
+      ],
+      [
+       378.9,
+       61.5
+      ],
+      [
+       388.7,
+       76.5
+      ],
+      [
+       399.4,
+       81.2
+      ],
+      [
+       414.6,
+       82.8
+      ],
+      [
+       430.1,
+       67.9
+      ],
+      [
+       438.5,
+       79.1
+      ],
+      [
+       454.2,
+       70.3
+      ],
+      [
+       467.3,
+       84.7
+      ],
+      [
+       457.9,
+       95.5
+      ],
+      [
+       466,
+       111.8
+      ],
+      [
+       437.8,
+       111.3
+      ],
+      [
+       436.3,
+       115.6
+      ],
+      [
+       456.1,
+       136.6
+      ],
+      [
+       444,
+       143.5
+      ],
+      [
+       436.2,
+       135.8
+      ],
+      [
+       423.7,
+       140.5
+      ],
+      [
+       428,
+       154.2
+      ],
+      [
+       420.9,
+       162.6
+      ],
+      [
+       422.3,
+       174.7
+      ],
+      [
+       362.9,
+       202.3
+      ],
+      [
+       345.2,
+       188.6
+      ],
+      [
+       337.8,
+       189.9
+      ],
+      [
+       331.8,
+       210.2
+      ],
+      [
+       315.3,
+       222.9
+      ]
+     ]
+    ],
+    "center": [
+     368.2,
+     138.5
+    ],
+    "area": 15985.8
+   },
+   {
+    "id": "parioli",
+    "name": "Parioli",
+    "zone": "north",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       467.6,
+       151.3
+      ],
+      [
+       437.5,
+       111.2
+      ],
+      [
+       465.7,
+       111.9
+      ],
+      [
+       457.8,
+       95.5
+      ],
+      [
+       484.1,
+       71.3
+      ],
+      [
+       494.8,
+       84.9
+      ],
+      [
+       545.6,
+       93.3
+      ],
+      [
+       562.2,
+       90.5
+      ],
+      [
+       568.9,
+       105.5
+      ],
+      [
+       579.1,
+       108.7
+      ],
+      [
+       588.5,
+       105.4
+      ],
+      [
+       590.7,
+       95.7
+      ],
+      [
+       605.8,
+       96.8
+      ],
+      [
+       597.7,
+       117.6
+      ],
+      [
+       603.6,
+       128
+      ],
+      [
+       623.8,
+       122.2
+      ],
+      [
+       631.1,
+       126.2
+      ],
+      [
+       613.1,
+       139
+      ],
+      [
+       618.1,
+       169.6
+      ],
+      [
+       612,
+       187.6
+      ],
+      [
+       600.8,
+       188.4
+      ],
+      [
+       587.2,
+       207.8
+      ],
+      [
+       559.3,
+       211.5
+      ],
+      [
+       544,
+       201.6
+      ],
+      [
+       550.5,
+       186.2
+      ],
+      [
+       533,
+       183.6
+      ],
+      [
+       520.3,
+       174.2
+      ],
+      [
+       517.9,
+       164.2
+      ],
+      [
+       487.4,
+       160.8
+      ],
+      [
+       484.8,
+       149.7
+      ]
+     ]
+    ],
+    "center": [
+     538.2,
+     144.3
+    ],
+    "area": 13937.2
+   },
+   {
+    "id": "foro_italico",
+    "name": "Foro Italico",
+    "zone": "north",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Stadio Olimpico",
+    "poly": [
+     [
+      [
+       139.8,
+       123.7
+      ],
+      [
+       157.8,
+       123.4
+      ],
+      [
+       164.1,
+       105.4
+      ],
+      [
+       185.7,
+       111.2
+      ],
+      [
+       176.5,
+       81.9
+      ],
+      [
+       196.2,
+       85.6
+      ],
+      [
+       206.6,
+       75.1
+      ],
+      [
+       227,
+       74
+      ],
+      [
+       237.8,
+       56.1
+      ],
+      [
+       274.1,
+       67.1
+      ],
+      [
+       286.7,
+       58.1
+      ],
+      [
+       307.3,
+       75.8
+      ],
+      [
+       316.4,
+       60.8
+      ],
+      [
+       336.4,
+       66
+      ],
+      [
+       314.1,
+       97.4
+      ],
+      [
+       290.8,
+       165
+      ],
+      [
+       299,
+       197
+      ],
+      [
+       295.8,
+       203.3
+      ],
+      [
+       270.3,
+       193.8
+      ],
+      [
+       224.8,
+       210.2
+      ],
+      [
+       217.6,
+       195.5
+      ],
+      [
+       204.2,
+       193.5
+      ],
+      [
+       194.4,
+       201
+      ],
+      [
+       186.2,
+       182.7
+      ],
+      [
+       158.6,
+       168.4
+      ],
+      [
+       161.7,
+       156.5
+      ],
+      [
+       142.5,
+       145.9
+      ]
+     ]
+    ],
+    "center": [
+     221.2,
+     134.8
+    ],
+    "area": 18077.1
+   },
+   {
+    "id": "monte_mario",
+    "name": "Monte Mario",
+    "zone": "north",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": "Observatory",
+    "poly": [
+     [
+      [
+       65.2,
+       257.2
+      ],
+      [
+       79.6,
+       243.5
+      ],
+      [
+       70.3,
+       225.1
+      ],
+      [
+       77.3,
+       220.6
+      ],
+      [
+       75.2,
+       199.9
+      ],
+      [
+       67.1,
+       190.6
+      ],
+      [
+       71.9,
+       175.8
+      ],
+      [
+       97.5,
+       165.6
+      ],
+      [
+       92.4,
+       141.6
+      ],
+      [
+       133.6,
+       119.6
+      ],
+      [
+       139.8,
+       123.7
+      ],
+      [
+       142.6,
+       145.9
+      ],
+      [
+       161.9,
+       156.6
+      ],
+      [
+       158.8,
+       168.5
+      ],
+      [
+       186.4,
+       182.7
+      ],
+      [
+       194.4,
+       201
+      ],
+      [
+       195.6,
+       210.1
+      ],
+      [
+       174.2,
+       227.6
+      ],
+      [
+       174.3,
+       245.1
+      ],
+      [
+       164.8,
+       249.6
+      ],
+      [
+       173.6,
+       270.4
+      ],
+      [
+       164.4,
+       269.4
+      ],
+      [
+       144.3,
+       281.1
+      ],
+      [
+       130.6,
+       278.6
+      ],
+      [
+       123.9,
+       285
+      ],
+      [
+       135.6,
+       316
+      ],
+      [
+       102.6,
+       331.4
+      ],
+      [
+       85.7,
+       312.5
+      ],
+      [
+       79.4,
+       272.2
+      ]
+     ]
+    ],
+    "center": [
+     123.3,
+     226.4
+    ],
+    "area": 15680.8
+   },
+   {
+    "id": "salario",
+    "name": "Salario",
+    "zone": "north",
+    "worth": 1,
+    "urban": 0.8,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       561.4,
+       228.1
+      ],
+      [
+       559.3,
+       211.5
+      ],
+      [
+       587.1,
+       207.8
+      ],
+      [
+       600.9,
+       188.3
+      ],
+      [
+       612.1,
+       187.4
+      ],
+      [
+       618,
+       169.6
+      ],
+      [
+       613,
+       139
+      ],
+      [
+       631.1,
+       126.2
+      ],
+      [
+       636.2,
+       139.2
+      ],
+      [
+       655.6,
+       130.7
+      ],
+      [
+       658.4,
+       138.1
+      ],
+      [
+       677.7,
+       144.4
+      ],
+      [
+       677.6,
+       156.4
+      ],
+      [
+       691.5,
+       167.8
+      ],
+      [
+       705.3,
+       162.7
+      ],
+      [
+       721.3,
+       172
+      ],
+      [
+       724.3,
+       182.7
+      ],
+      [
+       739.4,
+       183.7
+      ],
+      [
+       745.9,
+       202.2
+      ],
+      [
+       728.3,
+       210.2
+      ],
+      [
+       717.8,
+       242.5
+      ],
+      [
+       676.6,
+       243.4
+      ],
+      [
+       676.6,
+       255.3
+      ],
+      [
+       660.8,
+       258
+      ],
+      [
+       650.3,
+       274.3
+      ],
+      [
+       643.8,
+       273.5
+      ],
+      [
+       637.7,
+       291.6
+      ],
+      [
+       611,
+       287.2
+      ],
+      [
+       601.1,
+       292.3
+      ],
+      [
+       574.2,
+       276.6
+      ],
+      [
+       573.7,
+       256.9
+      ],
+      [
+       590.8,
+       233.9
+      ]
+     ]
+    ],
+    "center": [
+     654.5,
+     209
+    ],
+    "area": 16312.8
+   },
+   {
+    "id": "termini",
+    "name": "Termini",
+    "zone": "east",
+    "worth": 2,
+    "urban": 0.95,
+    "landmark": "Termini Station",
+    "poly": [
+     [
+      [
+       505.8,
+       363.6
+      ],
+      [
+       513,
+       333.7
+      ],
+      [
+       529.3,
+       329.4
+      ],
+      [
+       520.1,
+       303.1
+      ],
+      [
+       547.8,
+       300.9
+      ],
+      [
+       557.9,
+       277.2
+      ],
+      [
+       574.2,
+       276.6
+      ],
+      [
+       601,
+       292.2
+      ],
+      [
+       610.7,
+       287.2
+      ],
+      [
+       630.4,
+       291.4
+      ],
+      [
+       633.7,
+       309
+      ],
+      [
+       669.5,
+       314.1
+      ],
+      [
+       670.6,
+       320.1
+      ],
+      [
+       655.6,
+       336
+      ],
+      [
+       678.4,
+       353.5
+      ],
+      [
+       689.5,
+       344.7
+      ],
+      [
+       711.8,
+       367.7
+      ],
+      [
+       712.6,
+       380.3
+      ],
+      [
+       691.1,
+       387.6
+      ],
+      [
+       683.4,
+       398.6
+      ],
+      [
+       688.2,
+       413.2
+      ],
+      [
+       682.7,
+       426.2
+      ],
+      [
+       662.2,
+       414.6
+      ],
+      [
+       662.2,
+       438.3
+      ],
+      [
+       643,
+       441.5
+      ],
+      [
+       642,
+       460
+      ],
+      [
+       625.9,
+       488.2
+      ],
+      [
+       605,
+       476.9
+      ],
+      [
+       594.3,
+       456.5
+      ],
+      [
+       605.8,
+       444.4
+      ],
+      [
+       601.8,
+       439.4
+      ],
+      [
+       572.9,
+       442.6
+      ],
+      [
+       590.1,
+       420.1
+      ],
+      [
+       560.6,
+       422.4
+      ],
+      [
+       558.1,
+       403.6
+      ],
+      [
+       525,
+       386
+      ],
+      [
+       532.3,
+       372.3
+      ]
+     ]
+    ],
+    "center": [
+     615.4,
+     383.1
+    ],
+    "area": 22811.9
+   },
+   {
+    "id": "san_lorenzo",
+    "name": "San Lorenzo",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.85,
+    "landmark": "Verano",
+    "poly": [
+     [
+      [
+       628.1,
+       487.6
+      ],
+      [
+       642,
+       460
+      ],
+      [
+       643,
+       441.3
+      ],
+      [
+       662.1,
+       438.1
+      ],
+      [
+       662.1,
+       414.5
+      ],
+      [
+       682.7,
+       426.2
+      ],
+      [
+       688.2,
+       413.3
+      ],
+      [
+       683.2,
+       398.9
+      ],
+      [
+       691.2,
+       387.4
+      ],
+      [
+       733.1,
+       371.8
+      ],
+      [
+       744.6,
+       393.2
+      ],
+      [
+       758.3,
+       389.1
+      ],
+      [
+       776.5,
+       369.7
+      ],
+      [
+       791.6,
+       383.5
+      ],
+      [
+       785.3,
+       397.5
+      ],
+      [
+       797.5,
+       406.4
+      ],
+      [
+       790.3,
+       418.1
+      ],
+      [
+       812.6,
+       422.8
+      ],
+      [
+       814.3,
+       437
+      ],
+      [
+       833,
+       462.9
+      ],
+      [
+       826.7,
+       472.7
+      ],
+      [
+       801.4,
+       467.4
+      ],
+      [
+       792.1,
+       499
+      ],
+      [
+       778.7,
+       496.4
+      ],
+      [
+       773.6,
+       503.9
+      ],
+      [
+       758.9,
+       505.4
+      ],
+      [
+       762.4,
+       519.1
+      ],
+      [
+       757.9,
+       526.9
+      ],
+      [
+       739.4,
+       523.7
+      ],
+      [
+       710.4,
+       551.7
+      ],
+      [
+       693.4,
+       522
+      ],
+      [
+       681.2,
+       537
+      ],
+      [
+       666.6,
+       534.6
+      ],
+      [
+       659.7,
+       512.9
+      ],
+      [
+       645.9,
+       510.2
+      ]
+     ]
+    ],
+    "center": [
+     736.6,
+     461.4
+    ],
+    "area": 21034.4
+   },
+   {
+    "id": "san_giovanni",
+    "name": "San Giovanni",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.85,
+    "landmark": "Lateran Basilica",
+    "poly": [
+     [
+      [
+       588.3,
+       606.4
+      ],
+      [
+       599.4,
+       588.5
+      ],
+      [
+       589.6,
+       539.3
+      ],
+      [
+       597.6,
+       530.3
+      ],
+      [
+       645.9,
+       510.2
+      ],
+      [
+       659.9,
+       512.8
+      ],
+      [
+       666.8,
+       534.6
+      ],
+      [
+       681.2,
+       536.9
+      ],
+      [
+       693.2,
+       521.6
+      ],
+      [
+       708.5,
+       551.2
+      ],
+      [
+       722.7,
+       563.1
+      ],
+      [
+       716.7,
+       577.3
+      ],
+      [
+       721.2,
+       597
+      ],
+      [
+       736.1,
+       594.1
+      ],
+      [
+       736.2,
+       615.3
+      ],
+      [
+       755.6,
+       630.9
+      ],
+      [
+       745,
+       640.2
+      ],
+      [
+       750.9,
+       667.4
+      ],
+      [
+       724.6,
+       686.8
+      ],
+      [
+       734.5,
+       703
+      ],
+      [
+       719.9,
+       728.8
+      ],
+      [
+       703.1,
+       732.5
+      ],
+      [
+       699.9,
+       721.5
+      ],
+      [
+       686.8,
+       724.6
+      ],
+      [
+       682.2,
+       720.1
+      ],
+      [
+       660.3,
+       739.4
+      ],
+      [
+       634.8,
+       723.2
+      ],
+      [
+       643,
+       711.8
+      ],
+      [
+       622.9,
+       693
+      ],
+      [
+       632.6,
+       688.4
+      ],
+      [
+       631.2,
+       675.1
+      ],
+      [
+       610.9,
+       662.7
+      ],
+      [
+       616.1,
+       639.8
+      ],
+      [
+       611.8,
+       624.3
+      ],
+      [
+       591.7,
+       623.7
+      ]
+     ]
+    ],
+    "center": [
+     682.1,
+     627.6
+    ],
+    "area": 24605.3
+   },
+   {
+    "id": "pigneto",
+    "name": "Pigneto",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.8,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       710.4,
+       551.7
+      ],
+      [
+       739.5,
+       523.5
+      ],
+      [
+       757.9,
+       526.7
+      ],
+      [
+       762.3,
+       519.1
+      ],
+      [
+       758.6,
+       505.6
+      ],
+      [
+       773.5,
+       503.8
+      ],
+      [
+       778.5,
+       496.4
+      ],
+      [
+       792.1,
+       498.7
+      ],
+      [
+       801.3,
+       467.2
+      ],
+      [
+       830.3,
+       472.1
+      ],
+      [
+       833,
+       462.9
+      ],
+      [
+       853.4,
+       452
+      ],
+      [
+       859.8,
+       469.1
+      ],
+      [
+       884.7,
+       461.8
+      ],
+      [
+       900.3,
+       479
+      ],
+      [
+       912.2,
+       475.3
+      ],
+      [
+       921.7,
+       479.9
+      ],
+      [
+       940.5,
+       501.9
+      ],
+      [
+       917.1,
+       519.8
+      ],
+      [
+       922.2,
+       531
+      ],
+      [
+       921.6,
+       572.1
+      ],
+      [
+       943.9,
+       572.1
+      ],
+      [
+       925.6,
+       600.4
+      ],
+      [
+       931.2,
+       608.4
+      ],
+      [
+       917,
+       618.9
+      ],
+      [
+       881.3,
+       606.4
+      ],
+      [
+       868.6,
+       615
+      ],
+      [
+       864.5,
+       630.2
+      ],
+      [
+       857,
+       633.2
+      ],
+      [
+       839.9,
+       626.1
+      ],
+      [
+       827.8,
+       629.6
+      ],
+      [
+       821.1,
+       640.7
+      ],
+      [
+       801.4,
+       638.3
+      ],
+      [
+       779.6,
+       651.1
+      ],
+      [
+       775.1,
+       648.5
+      ],
+      [
+       756,
+       666.4
+      ],
+      [
+       750.9,
+       667.4
+      ],
+      [
+       745,
+       640.1
+      ],
+      [
+       755.3,
+       630.7
+      ],
+      [
+       736.3,
+       615.5
+      ],
+      [
+       736,
+       594.4
+      ],
+      [
+       721.2,
+       597.4
+      ],
+      [
+       716.7,
+       577.3
+      ],
+      [
+       722.6,
+       563.1
+      ]
+     ]
+    ],
+    "center": [
+     819.2,
+     557.4
+    ],
+    "area": 29737.2
+   },
+   {
+    "id": "nomentano",
+    "name": "Nomentano",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.8,
+    "landmark": "Villa Torlonia",
+    "poly": [
+     [
+      [
+       630.4,
+       291.4
+      ],
+      [
+       637.8,
+       291.4
+      ],
+      [
+       643.8,
+       273.3
+      ],
+      [
+       650.4,
+       274.1
+      ],
+      [
+       660.8,
+       258
+      ],
+      [
+       676.4,
+       255.3
+      ],
+      [
+       676.5,
+       243.3
+      ],
+      [
+       717.6,
+       242.4
+      ],
+      [
+       728.3,
+       210.1
+      ],
+      [
+       759.2,
+       200.3
+      ],
+      [
+       774.3,
+       201.1
+      ],
+      [
+       766.3,
+       223.5
+      ],
+      [
+       787.4,
+       225.1
+      ],
+      [
+       792.1,
+       245.8
+      ],
+      [
+       808.6,
+       245.1
+      ],
+      [
+       813,
+       239.2
+      ],
+      [
+       850,
+       289.3
+      ],
+      [
+       813.7,
+       319.1
+      ],
+      [
+       800.9,
+       321.2
+      ],
+      [
+       797.3,
+       329.9
+      ],
+      [
+       812.3,
+       344.9
+      ],
+      [
+       812.2,
+       357.5
+      ],
+      [
+       781.5,
+       353.7
+      ],
+      [
+       776.5,
+       369.7
+      ],
+      [
+       758.3,
+       389.1
+      ],
+      [
+       744.4,
+       393.3
+      ],
+      [
+       733.1,
+       372.1
+      ],
+      [
+       712.6,
+       380.3
+      ],
+      [
+       711.8,
+       367.8
+      ],
+      [
+       689.7,
+       345
+      ],
+      [
+       678.5,
+       353.7
+      ],
+      [
+       655.3,
+       335.8
+      ],
+      [
+       670.4,
+       320.2
+      ],
+      [
+       669.5,
+       314.3
+      ],
+      [
+       633.5,
+       309.2
+      ]
+     ]
+    ],
+    "center": [
+     734.3,
+     300.3
+    ],
+    "area": 22706.5
+   },
+   {
+    "id": "tiburtino",
+    "name": "Tiburtino",
+    "zone": "east",
+    "worth": 1,
+    "urban": 0.65,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       776.5,
+       369.7
+      ],
+      [
+       781.5,
+       353.6
+      ],
+      [
+       812.1,
+       357.2
+      ],
+      [
+       812.2,
+       344.9
+      ],
+      [
+       797.2,
+       329.9
+      ],
+      [
+       800.9,
+       321.1
+      ],
+      [
+       813.9,
+       319
+      ],
+      [
+       843.2,
+       299.4
+      ],
+      [
+       849.9,
+       289.3
+      ],
+      [
+       839.6,
+       271.3
+      ],
+      [
+       843.1,
+       265.9
+      ],
+      [
+       865,
+       253.1
+      ],
+      [
+       881.5,
+       259.1
+      ],
+      [
+       864,
+       284.4
+      ],
+      [
+       885.6,
+       288
+      ],
+      [
+       884.4,
+       308.5
+      ],
+      [
+       898.9,
+       303.4
+      ],
+      [
+       913.6,
+       311.5
+      ],
+      [
+       920.3,
+       355.9
+      ],
+      [
+       946.4,
+       374.9
+      ],
+      [
+       929.8,
+       398.8
+      ],
+      [
+       917.7,
+       399
+      ],
+      [
+       915,
+       412.9
+      ],
+      [
+       921.7,
+       427.1
+      ],
+      [
+       946.4,
+       442
+      ],
+      [
+       937.1,
+       450.3
+      ],
+      [
+       931.2,
+       472.9
+      ],
+      [
+       921.7,
+       479.9
+      ],
+      [
+       912.2,
+       475.3
+      ],
+      [
+       900.4,
+       479.1
+      ],
+      [
+       881.7,
+       461.4
+      ],
+      [
+       859.6,
+       469.4
+      ],
+      [
+       853.3,
+       452.1
+      ],
+      [
+       833,
+       462.9
+      ],
+      [
+       814.3,
+       437.1
+      ],
+      [
+       812.6,
+       423
+      ],
+      [
+       790.2,
+       418.4
+      ],
+      [
+       797.3,
+       406.5
+      ],
+      [
+       785.1,
+       397.6
+      ],
+      [
+       791.5,
+       383.5
+      ]
+     ]
+    ],
+    "center": [
+     854.6,
+     363.5
+    ],
+    "area": 21519.3
+   },
+   {
+    "id": "testaccio",
+    "name": "Testaccio",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.9,
+    "landmark": "Pyramid of Cestius",
+    "poly": [
+     [
+      [
+       325.8,
+       716.5
+      ],
+      [
+       344.7,
+       678.8
+      ],
+      [
+       368.9,
+       678.3
+      ],
+      [
+       384.4,
+       690.1
+      ],
+      [
+       395.6,
+       690.1
+      ],
+      [
+       392.3,
+       719.2
+      ],
+      [
+       404.4,
+       729.2
+      ],
+      [
+       395.6,
+       741
+      ],
+      [
+       383.2,
+       732
+      ],
+      [
+       368.6,
+       746.8
+      ],
+      [
+       370.3,
+       755.4
+      ],
+      [
+       341.2,
+       755.8
+      ],
+      [
+       337.7,
+       761
+      ]
+     ]
+    ],
+    "center": [
+     363.1,
+     724.2
+    ],
+    "area": 4174.9
+   },
+   {
+    "id": "ostiense",
+    "name": "Ostiense",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": "Gazometro",
+    "poly": [
+     [
+      [
+       307.3,
+       844.6
+      ],
+      [
+       346.6,
+       796.5
+      ],
+      [
+       341,
+       755.8
+      ],
+      [
+       369.9,
+       755.4
+      ],
+      [
+       368.5,
+       746.9
+      ],
+      [
+       383.5,
+       731.7
+      ],
+      [
+       395.8,
+       740.8
+      ],
+      [
+       417.9,
+       719.8
+      ],
+      [
+       447.2,
+       732.7
+      ],
+      [
+       450.9,
+       762.6
+      ],
+      [
+       460.1,
+       769.8
+      ],
+      [
+       456.5,
+       799.8
+      ],
+      [
+       466,
+       820.7
+      ],
+      [
+       456.4,
+       831.4
+      ],
+      [
+       435.5,
+       823.9
+      ],
+      [
+       409.5,
+       841.7
+      ],
+      [
+       406.7,
+       857.1
+      ],
+      [
+       365.7,
+       849.7
+      ],
+      [
+       347.5,
+       857.8
+      ],
+      [
+       343,
+       850.9
+      ],
+      [
+       347.2,
+       845
+      ],
+      [
+       338.1,
+       835.6
+      ],
+      [
+       325.4,
+       846.7
+      ]
+     ]
+    ],
+    "center": [
+     401.6,
+     783.2
+    ],
+    "area": 12766
+   },
+   {
+    "id": "eur",
+    "name": "EUR",
+    "zone": "south",
+    "worth": 2,
+    "urban": 0.6,
+    "landmark": "Square Colosseum",
+    "poly": [
+     [
+      [
+       131.5,
+       961.7
+      ],
+      [
+       149.9,
+       941
+      ],
+      [
+       284.2,
+       872.6
+      ],
+      [
+       307.3,
+       844.6
+      ],
+      [
+       325.3,
+       846.6
+      ],
+      [
+       338.1,
+       835.4
+      ],
+      [
+       347.4,
+       845.2
+      ],
+      [
+       343.2,
+       850.9
+      ],
+      [
+       347.5,
+       857.6
+      ],
+      [
+       365.6,
+       849.6
+      ],
+      [
+       406.7,
+       857.1
+      ],
+      [
+       432.7,
+       891
+      ],
+      [
+       433.8,
+       919.5
+      ],
+      [
+       464.4,
+       919.7
+      ],
+      [
+       473.9,
+       932
+      ],
+      [
+       464.5,
+       960.9
+      ],
+      [
+       480,
+       986.4
+      ],
+      [
+       462.6,
+       994.3
+      ],
+      [
+       450.7,
+       979.8
+      ],
+      [
+       424.5,
+       987
+      ],
+      [
+       403.5,
+       1014.4
+      ],
+      [
+       384.5,
+       1002.8
+      ],
+      [
+       385,
+       1027.9
+      ],
+      [
+       339.7,
+       1014.8
+      ],
+      [
+       307.5,
+       1027.9
+      ],
+      [
+       286.8,
+       998.6
+      ],
+      [
+       263.3,
+       990.3
+      ],
+      [
+       253.2,
+       998.7
+      ],
+      [
+       246.5,
+       985.6
+      ],
+      [
+       240.1,
+       990.7
+      ],
+      [
+       213.7,
+       972.2
+      ],
+      [
+       200.4,
+       978.2
+      ],
+      [
+       196.7,
+       961
+      ],
+      [
+       181.4,
+       953.2
+      ],
+      [
+       170.3,
+       958.9
+      ],
+      [
+       160.2,
+       954.6
+      ],
+      [
+       154,
+       965.2
+      ],
+      [
+       135.8,
+       967.8
+      ]
+     ]
+    ],
+    "center": [
+     324.4,
+     925.8
+    ],
+    "area": 35598.3
+   },
+   {
+    "id": "appia",
+    "name": "Appia Antica",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.15,
+    "landmark": "Via Appia",
+    "poly": [
+     [
+      [
+       551.7,
+       803.5
+      ],
+      [
+       566.1,
+       780.6
+      ],
+      [
+       579,
+       783.4
+      ],
+      [
+       578.9,
+       754.6
+      ],
+      [
+       606.2,
+       725
+      ],
+      [
+       634.8,
+       723.2
+      ],
+      [
+       660.3,
+       739.3
+      ],
+      [
+       682.3,
+       719.8
+      ],
+      [
+       686.9,
+       724.5
+      ],
+      [
+       700,
+       721.3
+      ],
+      [
+       703.1,
+       732.3
+      ],
+      [
+       719.9,
+       728.8
+      ],
+      [
+       725.9,
+       739.6
+      ],
+      [
+       709.4,
+       761.1
+      ],
+      [
+       733.6,
+       760.4
+      ],
+      [
+       740.9,
+       778.2
+      ],
+      [
+       736.3,
+       791.1
+      ],
+      [
+       746.9,
+       802.6
+      ],
+      [
+       746.4,
+       824.2
+      ],
+      [
+       755.8,
+       838.3
+      ],
+      [
+       740.5,
+       853.5
+      ],
+      [
+       743.1,
+       873.1
+      ],
+      [
+       728.6,
+       878.6
+      ],
+      [
+       724.2,
+       871.9
+      ],
+      [
+       709.3,
+       871.9
+      ],
+      [
+       684.1,
+       900.4
+      ],
+      [
+       659.9,
+       892.2
+      ],
+      [
+       654.6,
+       915
+      ],
+      [
+       636.7,
+       924.2
+      ],
+      [
+       620.1,
+       910.3
+      ],
+      [
+       603.7,
+       912.6
+      ],
+      [
+       590.7,
+       924.9
+      ],
+      [
+       585.6,
+       942.5
+      ],
+      [
+       561.9,
+       904.2
+      ],
+      [
+       560.3,
+       892.5
+      ],
+      [
+       568.9,
+       874
+      ],
+      [
+       561.5,
+       866
+      ],
+      [
+       566.5,
+       843.8
+      ],
+      [
+       558,
+       833.6
+      ],
+      [
+       562,
+       810.9
+      ]
+     ]
+    ],
+    "center": [
+     654.2,
+     828.9
+    ],
+    "area": 29798.7
+   },
+   {
+    "id": "garbatella",
+    "name": "Garbatella",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.75,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       406.7,
+       857.1
+      ],
+      [
+       409.5,
+       841.7
+      ],
+      [
+       435.5,
+       823.9
+      ],
+      [
+       456.3,
+       831.3
+      ],
+      [
+       465.9,
+       820.9
+      ],
+      [
+       456.4,
+       799.8
+      ],
+      [
+       460.1,
+       769.8
+      ],
+      [
+       482.5,
+       780.8
+      ],
+      [
+       496.6,
+       768.4
+      ],
+      [
+       522.3,
+       779.7
+      ],
+      [
+       562,
+       810.7
+      ],
+      [
+       558.1,
+       833.5
+      ],
+      [
+       566.6,
+       843.8
+      ],
+      [
+       561.6,
+       865.8
+      ],
+      [
+       569,
+       873.9
+      ],
+      [
+       560.3,
+       892.6
+      ],
+      [
+       562.1,
+       904.4
+      ],
+      [
+       576.8,
+       921.3
+      ],
+      [
+       576.5,
+       935.3
+      ],
+      [
+       568.5,
+       933.2
+      ],
+      [
+       554.4,
+       944.2
+      ],
+      [
+       532.6,
+       933.8
+      ],
+      [
+       507.8,
+       971.1
+      ],
+      [
+       465.3,
+       961.8
+      ],
+      [
+       473.7,
+       932
+      ],
+      [
+       464.2,
+       919.7
+      ],
+      [
+       433.7,
+       919.6
+      ],
+      [
+       432.7,
+       891
+      ]
+     ]
+    ],
+    "center": [
+     490.9,
+     869.9
+    ],
+    "area": 21103.8
+   },
+   {
+    "id": "tuscolano",
+    "name": "Tuscolano",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.65,
+    "landmark": "Cinecittà",
+    "poly": [
+     [
+      [
+       709.2,
+       761.5
+      ],
+      [
+       725.8,
+       739.7
+      ],
+      [
+       719.5,
+       725.8
+      ],
+      [
+       734.2,
+       702.9
+      ],
+      [
+       724.4,
+       686.9
+      ],
+      [
+       775.3,
+       648.3
+      ],
+      [
+       779.7,
+       651
+      ],
+      [
+       801.8,
+       638.1
+      ],
+      [
+       821,
+       640.7
+      ],
+      [
+       827.9,
+       629.4
+      ],
+      [
+       840,
+       626
+      ],
+      [
+       857.2,
+       633.2
+      ],
+      [
+       881.4,
+       606.3
+      ],
+      [
+       916.9,
+       618.9
+      ],
+      [
+       934.6,
+       609.7
+      ],
+      [
+       926.6,
+       634.6
+      ],
+      [
+       931.8,
+       639.9
+      ],
+      [
+       916.6,
+       659.2
+      ],
+      [
+       930.4,
+       695.4
+      ],
+      [
+       917.2,
+       718.9
+      ],
+      [
+       930.1,
+       751
+      ],
+      [
+       927.5,
+       767.4
+      ],
+      [
+       913.3,
+       776.7
+      ],
+      [
+       901,
+       774.3
+      ],
+      [
+       876.1,
+       798.8
+      ],
+      [
+       870.7,
+       793.4
+      ],
+      [
+       851.5,
+       797.7
+      ],
+      [
+       836.6,
+       810
+      ],
+      [
+       801.4,
+       810.9
+      ],
+      [
+       786.7,
+       851.3
+      ],
+      [
+       766.6,
+       851.5
+      ],
+      [
+       746.4,
+       824.2
+      ],
+      [
+       746.9,
+       802.7
+      ],
+      [
+       736.2,
+       791.1
+      ],
+      [
+       740.8,
+       778.2
+      ],
+      [
+       733.7,
+       760.7
+      ]
+     ]
+    ],
+    "center": [
+     822.7,
+     732.7
+    ],
+    "area": 33740.2
+   },
+   {
+    "id": "magliana",
+    "name": "Magliana",
+    "zone": "south",
+    "worth": 1,
+    "urban": 0.5,
+    "landmark": null,
+    "poly": [
+     [
+      [
+       62.9,
+       841.7
+      ],
+      [
+       89,
+       815.6
+      ],
+      [
+       75.6,
+       812.1
+      ],
+      [
+       74.5,
+       784.4
+      ],
+      [
+       89.1,
+       768.7
+      ],
+      [
+       105.2,
+       763.7
+      ],
+      [
+       112.1,
+       764.4
+      ],
+      [
+       121.8,
+       787.7
+      ],
+      [
+       134.2,
+       774.6
+      ],
+      [
+       143.5,
+       788
+      ],
+      [
+       171.9,
+       778.3
+      ],
+      [
+       184.7,
+       793.7
+      ],
+      [
+       191.7,
+       786.5
+      ],
+      [
+       214.7,
+       784.4
+      ],
+      [
+       236.1,
+       799.6
+      ],
+      [
+       266.1,
+       796.1
+      ],
+      [
+       269.9,
+       809.8
+      ],
+      [
+       277.4,
+       808.4
+      ],
+      [
+       287.8,
+       819.4
+      ],
+      [
+       305.9,
+       825.3
+      ],
+      [
+       317.2,
+       818.5
+      ],
+      [
+       278.5,
+       867.2
+      ],
+      [
+       150.3,
+       934.7
+      ],
+      [
+       114.4,
+       942.4
+      ],
+      [
+       115.3,
+       921.3
+      ],
+      [
+       105.1,
+       917
+      ],
+      [
+       88.1,
+       927.3
+      ],
+      [
+       71.7,
+       904.3
+      ],
+      [
+       81.1,
+       885
+      ],
+      [
+       72.3,
+       865
+      ],
+      [
+       90.5,
+       853.3
+      ],
+      [
+       82.4,
+       840.1
+      ]
+     ]
+    ],
+    "center": [
+     190.6,
+     847.5
+    ],
+    "area": 26149.6
+   }
+  ],
+  "links": [
+   [
+    "appia",
+    "caracalla"
+   ],
+   [
+    "appia",
+    "celio"
+   ],
+   [
+    "appia",
+    "garbatella"
+   ],
+   [
+    "appia",
+    "san_giovanni"
+   ],
+   [
+    "appia",
+    "tuscolano"
+   ],
+   [
+    "aventine",
+    "caracalla"
+   ],
+   [
+    "aventine",
+    "circus"
+   ],
+   [
+    "aventine",
+    "ostiense"
+   ],
+   [
+    "aventine",
+    "testaccio"
+   ],
+   [
+    "aventine",
+    "trastevere"
+   ],
+   [
+    "borghese",
+    "flaminio"
+   ],
+   [
+    "borghese",
+    "parioli"
+   ],
+   [
+    "borghese",
+    "salario"
+   ],
+   [
+    "borghese",
+    "spanish_steps"
+   ],
+   [
+    "borghese",
+    "termini"
+   ],
+   [
+    "borghese",
+    "trevi"
+   ],
+   [
+    "campidoglio",
+    "campo"
+   ],
+   [
+    "campidoglio",
+    "circus"
+   ],
+   [
+    "campidoglio",
+    "forum"
+   ],
+   [
+    "campidoglio",
+    "monti"
+   ],
+   [
+    "campidoglio",
+    "pantheon"
+   ],
+   [
+    "campidoglio",
+    "trastevere"
+   ],
+   [
+    "campidoglio",
+    "trevi"
+   ],
+   [
+    "campo",
+    "gianicolo"
+   ],
+   [
+    "campo",
+    "navona"
+   ],
+   [
+    "campo",
+    "pantheon"
+   ],
+   [
+    "campo",
+    "st_peters"
+   ],
+   [
+    "campo",
+    "trastevere"
+   ],
+   [
+    "caracalla",
+    "celio"
+   ],
+   [
+    "caracalla",
+    "circus"
+   ],
+   [
+    "caracalla",
+    "colosseum"
+   ],
+   [
+    "caracalla",
+    "forum"
+   ],
+   [
+    "caracalla",
+    "garbatella"
+   ],
+   [
+    "caracalla",
+    "ostiense"
+   ],
+   [
+    "castel",
+    "navona"
+   ],
+   [
+    "castel",
+    "pantheon"
+   ],
+   [
+    "castel",
+    "prati"
+   ],
+   [
+    "castel",
+    "spanish_steps"
+   ],
+   [
+    "castel",
+    "st_peters"
+   ],
+   [
+    "celio",
+    "colosseum"
+   ],
+   [
+    "celio",
+    "san_giovanni"
+   ],
+   [
+    "circus",
+    "forum"
+   ],
+   [
+    "circus",
+    "trastevere"
+   ],
+   [
+    "colosseum",
+    "forum"
+   ],
+   [
+    "colosseum",
+    "monti"
+   ],
+   [
+    "colosseum",
+    "san_giovanni"
+   ],
+   [
+    "eur",
+    "garbatella"
+   ],
+   [
+    "eur",
+    "magliana"
+   ],
+   [
+    "eur",
+    "ostiense"
+   ],
+   [
+    "flaminio",
+    "foro_italico"
+   ],
+   [
+    "flaminio",
+    "parioli"
+   ],
+   [
+    "flaminio",
+    "prati"
+   ],
+   [
+    "flaminio",
+    "spanish_steps"
+   ],
+   [
+    "foro_italico",
+    "monte_mario"
+   ],
+   [
+    "foro_italico",
+    "prati"
+   ],
+   [
+    "forum",
+    "monti"
+   ],
+   [
+    "garbatella",
+    "ostiense"
+   ],
+   [
+    "gianicolo",
+    "monteverde"
+   ],
+   [
+    "gianicolo",
+    "st_peters"
+   ],
+   [
+    "gianicolo",
+    "trastevere"
+   ],
+   [
+    "magliana",
+    "monteverde"
+   ],
+   [
+    "magliana",
+    "ostiense"
+   ],
+   [
+    "monte_mario",
+    "prati"
+   ],
+   [
+    "monte_mario",
+    "st_peters"
+   ],
+   [
+    "monteverde",
+    "ostiense"
+   ],
+   [
+    "monteverde",
+    "testaccio"
+   ],
+   [
+    "monteverde",
+    "trastevere"
+   ],
+   [
+    "monti",
+    "san_giovanni"
+   ],
+   [
+    "monti",
+    "san_lorenzo"
+   ],
+   [
+    "monti",
+    "termini"
+   ],
+   [
+    "monti",
+    "trevi"
+   ],
+   [
+    "navona",
+    "pantheon"
+   ],
+   [
+    "navona",
+    "st_peters"
+   ],
+   [
+    "nomentano",
+    "salario"
+   ],
+   [
+    "nomentano",
+    "san_lorenzo"
+   ],
+   [
+    "nomentano",
+    "termini"
+   ],
+   [
+    "nomentano",
+    "tiburtino"
+   ],
+   [
+    "ostiense",
+    "testaccio"
+   ],
+   [
+    "pantheon",
+    "spanish_steps"
+   ],
+   [
+    "pantheon",
+    "trevi"
+   ],
+   [
+    "parioli",
+    "salario"
+   ],
+   [
+    "pigneto",
+    "san_giovanni"
+   ],
+   [
+    "pigneto",
+    "san_lorenzo"
+   ],
+   [
+    "pigneto",
+    "tiburtino"
+   ],
+   [
+    "pigneto",
+    "tuscolano"
+   ],
+   [
+    "prati",
+    "spanish_steps"
+   ],
+   [
+    "prati",
+    "st_peters"
+   ],
+   [
+    "salario",
+    "termini"
+   ],
+   [
+    "san_giovanni",
+    "san_lorenzo"
+   ],
+   [
+    "san_giovanni",
+    "tuscolano"
+   ],
+   [
+    "san_lorenzo",
+    "termini"
+   ],
+   [
+    "san_lorenzo",
+    "tiburtino"
+   ],
+   [
+    "spanish_steps",
+    "trevi"
+   ],
+   [
+    "termini",
+    "trevi"
+   ],
+   [
+    "testaccio",
+    "trastevere"
+   ]
+  ],
+  "bridges": [
+   [
+    "pantheon",
+    "castel",
+    "Ponte Cavour"
+   ],
+   [
+    "navona",
+    "st_peters",
+    "Ponte Vittorio Emanuele II"
+   ],
+   [
+    "navona",
+    "castel",
+    "Ponte Sant'Angelo"
+   ],
+   [
+    "campo",
+    "st_peters",
+    "Ponte Vittorio Emanuele II"
+   ],
+   [
+    "campo",
+    "trastevere",
+    "Ponte Sisto"
+   ],
+   [
+    "campo",
+    "gianicolo",
+    "Tiber crossing"
+   ],
+   [
+    "spanish_steps",
+    "castel",
+    "Ponte Cavour"
+   ],
+   [
+    "spanish_steps",
+    "prati",
+    "Ponte Margherita"
+   ],
+   [
+    "campidoglio",
+    "trastevere",
+    "Ponte Fabricio"
+   ],
+   [
+    "circus",
+    "trastevere",
+    "Ponte Palatino"
+   ],
+   [
+    "aventine",
+    "trastevere",
+    "Ponte Sublicio"
+   ],
+   [
+    "prati",
+    "flaminio",
+    "Tiber crossing"
+   ],
+   [
+    "trastevere",
+    "testaccio",
+    "Ponte Sublicio"
+   ],
+   [
+    "monteverde",
+    "testaccio",
+    "Tiber crossing"
+   ],
+   [
+    "monteverde",
+    "ostiense",
+    "Ponte della Scienza"
+   ],
+   [
+    "flaminio",
+    "foro_italico",
+    "Ponte Milvio"
+   ],
+   [
+    "ostiense",
+    "magliana",
+    "Tiber crossing"
+   ],
+   [
+    "eur",
+    "magliana",
+    "Tiber crossing"
+   ]
+  ],
+  "labels": [
+   {
+    "text": "TEVERE",
+    "x": 296.4,
+    "y": 213.3,
+    "size": 0.5,
+    "angle": -80
+   }
+  ],
+  "roads": [
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.2,
+      828.9
+     ],
+     [
+      576.2,
+      768.5
+     ],
+     [
+      502.2,
+      711.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.2,
+      828.9
+     ],
+     [
+      616.3,
+      725.6
+     ],
+     [
+      571.4,
+      659.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.2,
+      828.9
+     ],
+     [
+      564.4,
+      868.2
+     ],
+     [
+      490.9,
+      869.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.2,
+      828.9
+     ],
+     [
+      677.7,
+      728.5
+     ],
+     [
+      682.1,
+      627.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.2,
+      828.9
+     ],
+     [
+      733.7,
+      779.3
+     ],
+     [
+      822.7,
+      732.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      379.7,
+      672.5
+     ],
+     [
+      428,
+      711
+     ],
+     [
+      502.2,
+      711.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      379.7,
+      672.5
+     ],
+     [
+      403,
+      659
+     ],
+     [
+      432.2,
+      630.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      379.7,
+      672.5
+     ],
+     [
+      415.5,
+      723.7
+     ],
+     [
+      401.6,
+      783.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      379.7,
+      672.5
+     ],
+     [
+      381.4,
+      696.2
+     ],
+     [
+      363.1,
+      724.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      379.7,
+      672.5
+     ],
+     [
+      344.7,
+      678.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      276.5,
+      597.7
+     ],
+     [
+      332.7,
+      674.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      424.5,
+      158.7
+     ],
+     [
+      368.2,
+      138.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      521,
+      173.6
+     ],
+     [
+      538.2,
+      144.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      582.2,
+      245.6
+     ],
+     [
+      654.5,
+      209
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      434,
+      227.2
+     ],
+     [
+      390.2,
+      264.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      550.8,
+      289.6
+     ],
+     [
+      615.4,
+      383.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      500.2,
+      220
+     ],
+     [
+      491.4,
+      286.9
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      335.8,
+      490.9
+     ],
+     [
+      301.9,
+      493.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      378.7,
+      578.8
+     ],
+     [
+      432.2,
+      630.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      424.9,
+      523.1
+     ],
+     [
+      443.6,
+      547.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      450.4,
+      460.5
+     ],
+     [
+      523.7,
+      450.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      378.5,
+      431.9
+     ],
+     [
+      339.9,
+      385.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      314.3,
+      542.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      276.5,
+      597.7
+     ],
+     [
+      306.2,
+      551.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      385.5,
+      499.4
+     ],
+     [
+      415.6,
+      428.6
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      301.9,
+      493.4
+     ],
+     [
+      252.5,
+      477.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      162.5,
+      533.3
+     ],
+     [
+      243.2,
+      482.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      301.9,
+      493.4
+     ],
+     [
+      267,
+      433.2
+     ],
+     [
+      281.1,
+      395.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      301.9,
+      493.4
+     ],
+     [
+      319,
+      440.1
+     ],
+     [
+      339.9,
+      385.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      301.9,
+      493.4
+     ],
+     [
+      224.5,
+      428.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      147,
+      390.2
+     ],
+     [
+      215.5,
+      428.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      301.9,
+      493.4
+     ],
+     [
+      315,
+      546.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      276.5,
+      597.7
+     ],
+     [
+      308.5,
+      553.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      559.1,
+      678.8
+     ],
+     [
+      571.4,
+      659.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      454.7,
+      669.4
+     ],
+     [
+      432.2,
+      630.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      494.8,
+      624.1
+     ],
+     [
+      535.4,
+      554.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      483.1,
+      623.6
+     ],
+     [
+      443.6,
+      547.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      505.4,
+      780.1
+     ],
+     [
+      490.9,
+      869.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      502.2,
+      711.4
+     ],
+     [
+      447.4,
+      746.3
+     ],
+     [
+      401.6,
+      783.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      247.5,
+      349.8
+     ],
+     [
+      283.1,
+      353.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      281.1,
+      395.5
+     ],
+     [
+      290.5,
+      360.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      247.5,
+      349.8
+     ],
+     [
+      306.4,
+      329.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      339.9,
+      385.8
+     ],
+     [
+      313.4,
+      335.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      247.5,
+      349.8
+     ],
+     [
+      245,
+      314.3
+     ],
+     [
+      237.4,
+      259.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      247.5,
+      349.8
+     ],
+     [
+      306.3,
+      307.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      390.2,
+      264.3
+     ],
+     [
+      317.3,
+      307.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      247.5,
+      349.8
+     ],
+     [
+      212.8,
+      363.1
+     ],
+     [
+      147,
+      390.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      571.4,
+      659.1
+     ],
+     [
+      545.4,
+      604.1
+     ],
+     [
+      535.4,
+      554.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      571.4,
+      659.1
+     ],
+     [
+      615.6,
+      655.3
+     ],
+     [
+      682.1,
+      627.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      432.2,
+      630.6
+     ],
+     [
+      435.2,
+      602.9
+     ],
+     [
+      443.6,
+      547.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      432.2,
+      630.6
+     ],
+     [
+      370.8,
+      604.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      276.5,
+      597.7
+     ],
+     [
+      357.7,
+      601.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      535.4,
+      554.9
+     ],
+     [
+      483.2,
+      566
+     ],
+     [
+      443.6,
+      547.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      535.4,
+      554.9
+     ],
+     [
+      543.8,
+      523.3
+     ],
+     [
+      523.7,
+      450.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      535.4,
+      554.9
+     ],
+     [
+      594.3,
+      559.9
+     ],
+     [
+      682.1,
+      627.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.4,
+      925.8
+     ],
+     [
+      433.2,
+      904.1
+     ],
+     [
+      490.9,
+      869.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.4,
+      925.8
+     ],
+     [
+      152.8,
+      939.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      190.6,
+      847.5
+     ],
+     [
+      150.3,
+      934.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      324.4,
+      925.8
+     ],
+     [
+      354.5,
+      849.1
+     ],
+     [
+      401.6,
+      783.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      368.2,
+      138.5
+     ],
+     [
+      321.3,
+      97.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      221.2,
+      134.8
+     ],
+     [
+      316.3,
+      94.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      368.2,
+      138.5
+     ],
+     [
+      454.6,
+      110.6
+     ],
+     [
+      538.2,
+      144.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      368.2,
+      138.5
+     ],
+     [
+      314.1,
+      218.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      237.4,
+      259.7
+     ],
+     [
+      305.5,
+      220.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      368.2,
+      138.5
+     ],
+     [
+      355,
+      198.9
+     ],
+     [
+      390.2,
+      264.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      221.2,
+      134.8
+     ],
+     [
+      164,
+      163.7
+     ],
+     [
+      123.3,
+      226.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      221.2,
+      134.8
+     ],
+     [
+      245.8,
+      199.9
+     ],
+     [
+      237.4,
+      259.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      443.6,
+      547.9
+     ],
+     [
+      473.8,
+      495.2
+     ],
+     [
+      523.7,
+      450.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      490.9,
+      869.9
+     ],
+     [
+      461.2,
+      810.2
+     ],
+     [
+      401.6,
+      783.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      162.5,
+      533.3
+     ],
+     [
+      142.3,
+      614.8
+     ],
+     [
+      197.9,
+      720.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      162.5,
+      533.3
+     ],
+     [
+      144.2,
+      471.7
+     ],
+     [
+      147,
+      390.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      162.5,
+      533.3
+     ],
+     [
+      231.8,
+      559.8
+     ],
+     [
+      276.5,
+      597.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      190.6,
+      847.5
+     ],
+     [
+      196.8,
+      790.8
+     ],
+     [
+      197.9,
+      720.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      190.6,
+      847.5
+     ],
+     [
+      300.7,
+      839.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      401.6,
+      783.2
+     ],
+     [
+      307.3,
+      844.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      123.3,
+      226.4
+     ],
+     [
+      173.6,
+      243
+     ],
+     [
+      237.4,
+      259.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      123.3,
+      226.4
+     ],
+     [
+      128.6,
+      297.5
+     ],
+     [
+      147,
+      390.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      197.9,
+      720.9
+     ],
+     [
+      337.8,
+      792.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      401.6,
+      783.2
+     ],
+     [
+      345.9,
+      791.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      197.9,
+      720.9
+     ],
+     [
+      329.7,
+      763.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      363.1,
+      724.2
+     ],
+     [
+      337.7,
+      761
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      197.9,
+      720.9
+     ],
+     [
+      267.8,
+      645.4
+     ],
+     [
+      276.5,
+      597.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.7,
+      450.4
+     ],
+     [
+      616.4,
+      523.2
+     ],
+     [
+      682.1,
+      627.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.7,
+      450.4
+     ],
+     [
+      636.9,
+      498.7
+     ],
+     [
+      736.6,
+      461.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.7,
+      450.4
+     ],
+     [
+      571.6,
+      425
+     ],
+     [
+      615.4,
+      383.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      523.7,
+      450.4
+     ],
+     [
+      471.4,
+      402.8
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      281.1,
+      395.5
+     ],
+     [
+      299,
+      393.5
+     ],
+     [
+      339.9,
+      385.8
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      281.1,
+      395.5
+     ],
+     [
+      226.7,
+      426.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      147,
+      390.2
+     ],
+     [
+      219,
+      419.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      734.3,
+      300.3
+     ],
+     [
+      686.5,
+      248.1
+     ],
+     [
+      654.5,
+      209
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      734.3,
+      300.3
+     ],
+     [
+      745,
+      380.9
+     ],
+     [
+      736.6,
+      461.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      734.3,
+      300.3
+     ],
+     [
+      656.4,
+      335.7
+     ],
+     [
+      615.4,
+      383.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      734.3,
+      300.3
+     ],
+     [
+      807.3,
+      320.8
+     ],
+     [
+      854.6,
+      363.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      401.6,
+      783.2
+     ],
+     [
+      373,
+      745.4
+     ],
+     [
+      363.1,
+      724.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      339.9,
+      385.8
+     ],
+     [
+      336.2,
+      326.1
+     ],
+     [
+      390.2,
+      264.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      339.9,
+      385.8
+     ],
+     [
+      375,
+      373.4
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      538.2,
+      144.3
+     ],
+     [
+      615.6,
+      154.9
+     ],
+     [
+      654.5,
+      209
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      819.2,
+      557.4
+     ],
+     [
+      734.3,
+      607.9
+     ],
+     [
+      682.1,
+      627.6
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      819.2,
+      557.4
+     ],
+     [
+      772.7,
+      503.6
+     ],
+     [
+      736.6,
+      461.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      819.2,
+      557.4
+     ],
+     [
+      876.3,
+      466.9
+     ],
+     [
+      854.6,
+      363.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      819.2,
+      557.4
+     ],
+     [
+      836.1,
+      633
+     ],
+     [
+      822.7,
+      732.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      237.4,
+      259.7
+     ],
+     [
+      305.6,
+      223
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      390.2,
+      264.3
+     ],
+     [
+      315.3,
+      222.9
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      237.4,
+      259.7
+     ],
+     [
+      163.8,
+      308.8
+     ],
+     [
+      147,
+      390.2
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      654.5,
+      209
+     ],
+     [
+      601,
+      286.5
+     ],
+     [
+      615.4,
+      383.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      682.1,
+      627.6
+     ],
+     [
+      679.1,
+      528.7
+     ],
+     [
+      736.6,
+      461.4
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      682.1,
+      627.6
+     ],
+     [
+      732.1,
+      695.7
+     ],
+     [
+      822.7,
+      732.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      736.6,
+      461.4
+     ],
+     [
+      667.8,
+      426
+     ],
+     [
+      615.4,
+      383.1
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      736.6,
+      461.4
+     ],
+     [
+      802.1,
+      415.5
+     ],
+     [
+      854.6,
+      363.5
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      390.2,
+      264.3
+     ],
+     [
+      404.2,
+      300.8
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      615.4,
+      383.1
+     ],
+     [
+      517.3,
+      333
+     ],
+     [
+      438.7,
+      355.7
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      363.1,
+      724.2
+     ],
+     [
+      341.9,
+      684.3
+     ]
+    ]
+   },
+   {
+    "k": "arterial",
+    "p": [
+     [
+      276.5,
+      597.7
+     ],
+     [
+      331.2,
+      679
+     ]
+    ]
+   }
+  ],
+  "decor": {
+   "land": [
+    [
+     [
+      0,
+      1081.5
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1000,
+      0
+     ],
+     [
+      1000,
+      1081.5
+     ]
+    ]
+   ]
+  },
+  "start": {
+   "colosseum": "bunker",
+   "st_peters": "relay",
+   "eur": "silo"
+  },
+  "order": 7
+ },
+ "catalog": {
+  "loaded_dice": {
+   "id": "loaded_dice",
+   "name": "Loaded Dice",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "🎲",
+   "desc": "Your next assault (including a blitz) gets +1 on every attack die."
+  },
+  "mortar": {
+   "id": "mortar",
+   "name": "Mortar Barrage",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "attack"
+   ],
+   "icon": "💥",
+   "desc": "Shell an enemy district up to 2 hops from your commander. Roll 3 dice: each 4+ destroys a troop."
+  },
+  "sandbags": {
+   "id": "sandbags",
+   "name": "Dig In",
+   "type": "active",
+   "cooldown": 2,
+   "phases": [
+    "deploy",
+    "attack",
+    "fortify"
+   ],
+   "icon": "🛡️",
+   "desc": "Pick one of your districts: +1 on every defense die there until your next turn."
+  },
+  "paradrop": {
+   "id": "paradrop",
+   "name": "Airborne Assault",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🪂",
+   "desc": "This turn your commander's army can attack a district 2 hops away, leaping rivers and lines."
+  },
+  "sabotage": {
+   "id": "sabotage",
+   "name": "Sabotage",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🧨",
+   "desc": "Destroy an enemy structure (even a Town Hall) within 2 hops of your commander."
+  },
+  "rally": {
+   "id": "rally",
+   "name": "Rally the Troops",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "📣",
+   "desc": "+4 troops appear in your commander's district."
+  },
+  "defection": {
+   "id": "defection",
+   "name": "Hearts & Minds",
+   "type": "active",
+   "cooldown": 4,
+   "phases": [
+    "attack"
+   ],
+   "icon": "🤝",
+   "desc": "2 troops from an adjacent enemy district (3+ troops) defect to your commander."
+  },
+  "airlift": {
+   "id": "airlift",
+   "name": "Airlift",
+   "type": "active",
+   "cooldown": 3,
+   "phases": [
+    "attack",
+    "fortify"
+   ],
+   "icon": "🚁",
+   "desc": "Fly troops between any two of your districts, connected or not.",
+   "needsCommander": false
+  },
+  "wildcard": {
+   "id": "wildcard",
+   "name": "23 Flavors",
+   "type": "active",
+   "cooldown": 2,
+   "phases": [
+    "deploy",
+    "attack"
+   ],
+   "icon": "🥤",
+   "desc": "Spin the fountain: a random bonus (troops, stars, loaded dice or digging in)."
+  },
+  "war_chest": {
+   "id": "war_chest",
+   "name": "War Chest",
+   "type": "passive",
+   "icon": "💰",
+   "desc": "+1 star at the start of every turn."
+  },
+  "recruiter": {
+   "id": "recruiter",
+   "name": "Recruiter",
+   "type": "passive",
+   "icon": "🪖",
+   "desc": "+2 reinforcements every turn."
+  },
+  "deflector": {
+   "id": "deflector",
+   "name": "Riot Shields",
+   "type": "passive",
+   "icon": "🔰",
+   "desc": "Defending in the commander's district, each loss has a 1-in-3 chance to be blocked."
+  },
+  "second_strike": {
+   "id": "second_strike",
+   "name": "Double Tap",
+   "type": "passive",
+   "icon": "🔁",
+   "desc": "Once per turn, an attack roll that hits nothing is re-rolled."
+  },
+  "iron_curtain": {
+   "id": "iron_curtain",
+   "name": "High Ground",
+   "type": "passive",
+   "icon": "⛰️",
+   "desc": "The commander's district gets +1 on every defense die."
+  },
+  "logistics": {
+   "id": "logistics",
+   "name": "Supply Lines",
+   "type": "passive",
+   "icon": "🚚",
+   "desc": "Unlimited fortify moves each turn."
+  },
+  "artillery_expert": {
+   "id": "artillery_expert",
+   "name": "Artillery Expert",
+   "type": "passive",
+   "icon": "🚀",
+   "desc": "Your Rocket Silos fire two shots per turn."
+  },
+  "bounty_hunter": {
+   "id": "bounty_hunter",
+   "name": "Bounty Hunter",
+   "type": "passive",
+   "icon": "🎯",
+   "desc": "Double stars for Outlaw districts and +2 extra for downing a commander."
+  }
+ },
+ "saved": 1798084745319
+}

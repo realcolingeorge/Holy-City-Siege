@@ -1,0 +1,110 @@
+[
+  {
+    "id": "p9",
+    "name": "Jorge",
+    "callsign": "COMMANDER JORGE",
+    "photo": "/uploads/p9.png?v=2",
+    "color": "#3fe0ff",
+    "quote": "Mirror, mirror: I win.",
+    "powerups": [
+      "mortar",
+      "recruiter"
+    ]
+  },
+  {
+    "id": "p8",
+    "name": "O'Brien",
+    "callsign": "DICTATOR O'BRIEN",
+    "photo": "/uploads/p8.png",
+    "color": "#b0313f",
+    "quote": "By decree: you're finished.",
+    "powerups": [
+      "wildcard",
+      "war_chest"
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "Abe",
+    "callsign": "GENERAL ABE",
+    "photo": "/uploads/p3.png",
+    "color": "#36d6a0",
+    "quote": "Never look down.",
+    "powerups": [
+      "paradrop",
+      "iron_curtain"
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "Katie",
+    "callsign": "KATIE-BABY",
+    "photo": "/uploads/p6.png",
+    "color": "#c86bff",
+    "quote": "Game, set, match.",
+    "powerups": [
+      "sabotage",
+      "recruiter"
+    ]
+  },
+  {
+    "id": "p1",
+    "name": "Mateo",
+    "callsign": "MATEO QUARTERMASTER",
+    "photo": "/uploads/p1.png",
+    "color": "#3aa0ff",
+    "quote": "Supplies are in. Move out.",
+    "powerups": [
+      "airlift",
+      "logistics"
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Molly",
+    "callsign": "MOLLY, MOLLY, MOLLY",
+    "photo": "/uploads/p2.png",
+    "color": "#ff9a2e",
+    "quote": "Moo-ve aside.",
+    "powerups": [
+      "rally",
+      "deflector"
+    ]
+  },
+  {
+    "id": "p7",
+    "name": "Robbie",
+    "callsign": "ROBBIE G",
+    "photo": "/uploads/p7.png",
+    "color": "#ffd23a",
+    "quote": "Sit. Stay. Surrender.",
+    "powerups": [
+      "defection",
+      "bounty_hunter"
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Michael",
+    "callsign": "THE MICHAEL MCCLAMMEY",
+    "photo": "/uploads/p5.png",
+    "color": "#ff3b4e",
+    "quote": "Special delivery. Incoming!",
+    "powerups": [
+      "mortar",
+      "artillery_expert"
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "Rachel",
+    "callsign": "TYRANT RACHEL",
+    "photo": "/uploads/p10.png",
+    "color": "#ff47c1",
+    "quote": "Shh. The dice belong to me now.",
+    "powerups": [
+      "loaded_dice",
+      "second_strike"
+    ]
+  }
+]

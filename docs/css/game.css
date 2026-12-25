@@ -1,0 +1,467 @@
+@font-face { font-family: 'Black Ops One'; src: url(../fonts/black-ops-one-latin-400-normal.woff2) format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Rajdhani'; src: url(../fonts/rajdhani-latin-500-normal.woff2) format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Rajdhani'; src: url(../fonts/rajdhani-latin-600-normal.woff2) format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Rajdhani'; src: url(../fonts/rajdhani-latin-700-normal.woff2) format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Share Tech Mono'; src: url(../fonts/share-tech-mono-latin-400-normal.woff2) format('woff2'); }
+
+:root { --cyan: #3fc4ff; --cyan2: #9fe6ff; --amber: #ffb43a; --red: #ff3a4a; --green: #3dffa0; --panel: rgba(4, 14, 26, 0.78); --line: rgba(63, 196, 255, 0.35); --c: #3fc4ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #010409; color: #d8f1ff; font-family: 'Rajdhani', system-ui, sans-serif; font-weight: 600; user-select: none; }
+canvas#gl { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+#vignette { position: fixed; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.65) 100%), repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px); z-index: 1; }
+#overlay { position: fixed; inset: 0; pointer-events: none; z-index: 2; overflow: hidden; }
+button { font-family: inherit; }
+.mono { font-family: 'Share Tech Mono', monospace; }
+.hidden { display: none !important; }
+
+/* ---------- troop chips over districts */
+.chip { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; transform-origin: 0 0; will-change: transform; }
+.chip-n { margin-left: -50%; transform: translate(-50%, -50%); min-width: 30px; height: 26px; padding: 0 7px; display: grid; place-items: center; font: 400 17px 'Share Tech Mono', monospace; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 55%, #000) 0%, color-mix(in srgb, var(--c) 25%, #000) 100%); border: 1.5px solid var(--c); clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); text-shadow: 0 0 6px var(--c); box-shadow: 0 0 12px var(--c); position: relative; left: 50%; }
+.chip-name { opacity: 0; transform: translate(-50%, -6px); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; color: #e8f7ff; text-shadow: 0 0 4px #000, 0 0 8px #000; transition: opacity 0.2s; position: relative; left: 0; }
+.chip.named .chip-name { opacity: 0.95; }
+.chip.target .chip-n { animation: tgt 0.8s infinite; }
+.chip.outlaw .chip-n::after { content: '☠'; position: absolute; right: -14px; top: -10px; font-size: 14px; color: var(--amber); text-shadow: 0 0 6px var(--amber); }
+.chip.bump .chip-n { animation: bump 0.45s; }
+@keyframes bump { 0% { transform: translate(-50%, -50%) scale(1); } 40% { transform: translate(-50%, -50%) scale(1.5); } 100% { transform: translate(-50%, -50%) scale(1); } }
+@keyframes tgt { 50% { filter: brightness(1.8); } }
+.float-text { position: absolute; transform: translate(-50%, -50%); font: 400 26px 'Black Ops One'; text-shadow: 0 0 10px currentColor, 0 2px 0 #000; animation: floatUp 1.6s ease-out forwards; white-space: nowrap; }
+@keyframes floatUp { 0% { opacity: 0; margin-top: 10px; } 15% { opacity: 1; } 100% { opacity: 0; margin-top: -70px; } }
+
+#reticle { position: fixed; left: -22px; top: -22px; width: 44px; height: 44px; z-index: 30; pointer-events: none; opacity: 0; transition: opacity 0.2s; border: 2px solid var(--cyan); border-radius: 50%; box-shadow: 0 0 12px var(--cyan), inset 0 0 8px var(--cyan); }
+#reticle::before, #reticle::after { content: ''; position: absolute; background: var(--cyan); left: 50%; top: 50%; }
+#reticle::before { width: 60px; height: 1.5px; transform: translate(-50%, -50%); }
+#reticle::after { width: 1.5px; height: 60px; transform: translate(-50%, -50%); }
+#reticle.on { opacity: 1; }
+
+/* ---------- panels */
+.panel { background: var(--panel); border: 1px solid var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); position: relative; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
+.panel::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(63, 196, 255, 0.10), transparent 40%); }
+.ptitle { font: 400 13px 'Share Tech Mono'; letter-spacing: 0.2em; color: var(--cyan); text-transform: uppercase; padding: 8px 12px 4px; display: flex; justify-content: space-between; }
+#hud { position: fixed; inset: 0; z-index: 5; pointer-events: none; }
+#hud > * { pointer-events: auto; }
+
+.topbar { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); display: flex; align-items: stretch; gap: 0; }
+.topbar .seg { padding: 8px 18px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--line); }
+.topbar .seg:last-child { border-right: 0; }
+.lbl { font: 400 10px 'Share Tech Mono'; letter-spacing: 0.25em; color: #7fb8d8; text-transform: uppercase; }
+.big { font: 400 24px 'Black Ops One'; letter-spacing: 0.04em; line-height: 1; }
+.phases { display: flex; gap: 4px; align-items: center; }
+.phase { font: 700 15px 'Rajdhani'; letter-spacing: 0.18em; padding: 4px 12px; color: #6c8aa3; border: 1px solid transparent; }
+.phase.on { color: #001018; background: var(--c); box-shadow: 0 0 18px var(--c); }
+.phase.done { color: #9fd9f5; }
+.phase-sep { color: #3a6a8a; }
+.stars { color: var(--amber); text-shadow: 0 0 10px rgba(255, 180, 58, 0.7); }
+
+.roster { position: absolute; top: 12px; left: 12px; width: 250px; }
+.pcard { display: grid; grid-template-columns: 54px 1fr; gap: 8px; padding: 7px 10px 7px 8px; border-left: 3px solid var(--c); margin: 4px 6px; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%); position: relative; transition: transform 0.2s, background 0.2s; }
+.pcard.active { transform: translateX(8px); background: linear-gradient(90deg, color-mix(in srgb, var(--c) 40%, transparent), transparent 85%); box-shadow: -4px 0 18px -6px var(--c); }
+.pcard.dead { opacity: 0.35; filter: grayscale(1); }
+.pcard img { width: 54px; height: 64px; object-fit: cover; border: 1px solid var(--c); }
+.pcard .nm { font: 400 16px 'Black Ops One'; letter-spacing: 0.04em; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard .sub { font: 500 12px 'Rajdhani'; color: #9cc4dc; }
+.pcard .stats { display: flex; gap: 10px; font: 400 13px 'Share Tech Mono'; margin-top: 3px; }
+.pcard .tags { position: absolute; right: 8px; top: 6px; display: flex; gap: 4px; }
+.tag { font: 700 10px 'Rajdhani'; letter-spacing: 0.15em; padding: 1px 6px; border: 1px solid; }
+.tag.mayor { color: #ffd27a; border-color: #ffd27a; box-shadow: 0 0 8px rgba(255, 210, 122, 0.5); }
+.tag.outlaw { color: var(--red); border-color: var(--red); box-shadow: 0 0 8px rgba(255, 58, 74, 0.5); }
+.tag.ai { color: #7fb8d8; border-color: #35617f; }
+.halls { color: #ffd27a; letter-spacing: 2px; }
+
+.intel { position: absolute; top: 12px; right: 12px; width: 300px; min-height: 120px; }
+.intel .body { padding: 4px 14px 14px; }
+.intel h2 { margin: 2px 0 0; font: 400 26px 'Black Ops One'; letter-spacing: 0.03em; color: #fff; line-height: 1.05; }
+.intel .zone { font: 600 13px 'Rajdhani'; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; font: 500 15px 'Rajdhani'; }
+.kv b { font: 400 15px 'Share Tech Mono'; color: #fff; text-align: right; }
+.mods { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 4px; }
+.mod { font: 600 12px 'Rajdhani'; padding: 2px 7px; border: 1px solid #2c5f80; color: #9fe6ff; }
+.actions { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+
+.btn { pointer-events: auto; cursor: pointer; font: 700 15px 'Rajdhani'; letter-spacing: 0.16em; text-transform: uppercase; color: #dff6ff; background: linear-gradient(180deg, rgba(63, 196, 255, 0.22), rgba(63, 196, 255, 0.06)); border: 1px solid rgba(63, 196, 255, 0.6); padding: 9px 16px; clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); transition: all 0.12s; position: relative; display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+.btn:hover, .btn.focus { background: linear-gradient(180deg, rgba(63, 196, 255, 0.55), rgba(63, 196, 255, 0.2)); color: #fff; box-shadow: 0 0 20px rgba(63, 196, 255, 0.4); }
+.btn.focus { outline: 2px solid #fff; outline-offset: 2px; }
+.btn.primary { background: linear-gradient(180deg, color-mix(in srgb, var(--c) 75%, transparent), color-mix(in srgb, var(--c) 30%, transparent)); border-color: var(--c); color: #001018; text-shadow: none; }
+.btn.primary:hover, .btn.primary.focus { filter: brightness(1.2); box-shadow: 0 0 24px var(--c); }
+.btn.danger { border-color: var(--red); background: linear-gradient(180deg, rgba(255, 58, 74, 0.45), rgba(255, 58, 74, 0.12)); }
+.btn:disabled, .btn.disabled { opacity: 0.35; pointer-events: none; }
+.btn .k { font: 400 11px 'Share Tech Mono'; padding: 1px 5px; border: 1px solid currentColor; opacity: 0.8; letter-spacing: 0; }
+.btn.sm { padding: 5px 10px; font-size: 13px; }
+
+.cmdbar { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; align-items: stretch; gap: 0; max-width: calc(100vw - 600px); min-width: 640px; }
+.cmd-portrait { width: 118px; position: relative; border-right: 1px solid var(--line); }
+.cmd-portrait canvas { width: 118px; height: 148px; display: block; }
+.cmd-portrait .cs { position: absolute; bottom: 4px; left: 0; right: 0; text-align: center; font: 400 15px 'Black Ops One'; color: #fff; text-shadow: 0 0 8px var(--c); }
+.cmd-main { padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.hint { font: 600 16px 'Rajdhani'; color: #bfe9ff; letter-spacing: 0.04em; min-height: 22px; }
+.hint em { color: var(--amber); font-style: normal; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.power { width: 64px; height: 64px; display: grid; place-items: center; position: relative; cursor: pointer; border: 1px solid var(--c); background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--c) 45%, transparent), rgba(0, 0, 0, 0.4)); clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); font-size: 26px; transition: transform 0.12s; }
+.power:hover, .power.focus { transform: scale(1.1); filter: brightness(1.3); }
+.power.passive { opacity: 0.75; cursor: default; filter: saturate(0.6); }
+.power.cool { filter: grayscale(1) brightness(0.6); }
+.power .cd { position: absolute; font: 400 20px 'Share Tech Mono'; color: #fff; text-shadow: 0 0 6px #000; }
+.power.armed { animation: armed 0.7s infinite; }
+@keyframes armed { 50% { box-shadow: inset 0 0 20px #fff; filter: brightness(1.6); } }
+.tip { position: fixed; z-index: 50; max-width: 280px; padding: 10px 12px; background: rgba(2, 10, 20, 0.95); border: 1px solid var(--cyan); font: 500 14px 'Rajdhani'; pointer-events: none; }
+.tip b { font: 400 15px 'Black Ops One'; color: #fff; display: block; margin-bottom: 3px; letter-spacing: 0.03em; }
+.tip small { color: var(--amber); font: 400 12px 'Share Tech Mono'; }
+
+.ticker { position: absolute; left: 12px; bottom: 12px; width: 290px; max-height: 210px; overflow: hidden; }
+.ticker .lines { padding: 2px 12px 10px; font: 400 12.5px 'Share Tech Mono'; color: #9ccbe6; display: flex; flex-direction: column; gap: 3px; }
+.ticker .lines div { border-left: 2px solid var(--c); padding-left: 6px; animation: fadeIn 0.4s; }
+@keyframes fadeIn { from { opacity: 0; transform: translateX(-8px); } }
+
+.sysbtns { position: absolute; top: 12px; right: 324px; display: flex; gap: 6px; }
+
+/* ---------- banner */
+#banner { position: fixed; left: 0; right: 0; top: 34%; z-index: 20; text-align: center; pointer-events: none; opacity: 0; }
+#banner.show { animation: banner 2.1s ease-out forwards; }
+#banner .b1 { font: 400 clamp(40px, 6vw, 84px) 'Black Ops One'; letter-spacing: 0.06em; color: #fff; text-shadow: 0 0 24px var(--c), 0 0 60px var(--c); }
+#banner .b2 { font: 700 22px 'Rajdhani'; letter-spacing: 0.4em; color: var(--c); text-transform: uppercase; margin-top: 4px; }
+#banner::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 140px; transform: translateY(-50%); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--c) 25%, transparent), transparent); z-index: -1; }
+@keyframes banner { 0% { opacity: 0; transform: scaleX(1.6); letter-spacing: 1em; } 12% { opacity: 1; transform: scaleX(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(-20px); } }
+#toasts { position: fixed; top: 92px; left: 50%; transform: translateX(-50%); z-index: 21; display: flex; flex-direction: column; gap: 6px; align-items: center; pointer-events: none; }
+.toast { padding: 8px 18px; font: 700 16px 'Rajdhani'; letter-spacing: 0.08em; background: rgba(2, 12, 24, 0.9); border: 1px solid var(--c); color: #fff; box-shadow: 0 0 16px -4px var(--c); animation: toast 3.2s forwards; }
+@keyframes toast { 0% { opacity: 0; transform: translateY(-10px); } 8% { opacity: 1; transform: none; } 85% { opacity: 1; } 100% { opacity: 0; } }
+
+/* ---------- dice */
+#dice { position: fixed; top: 74px; left: 50%; transform: translateX(-50%); z-index: 15; width: min(560px, 92vw); pointer-events: none; }
+#dice .duel { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; padding: 12px 16px; }
+.side { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.side .who { font: 400 16px 'Black Ops One'; letter-spacing: 0.04em; }
+.side .where { font: 500 12px 'Share Tech Mono'; color: #8fb8d0; text-transform: uppercase; }
+.dicerow { display: flex; gap: 8px; }
+.die { width: 44px; height: 44px; border-radius: 8px; display: grid; place-items: center; font: 400 26px 'Black Ops One'; position: relative; transition: transform 0.25s; }
+.die.a { background: linear-gradient(145deg, #ff6a6a, #9a1020); color: #fff; box-shadow: 0 0 14px rgba(255, 60, 60, 0.6); }
+.die.d { background: linear-gradient(145deg, #f2f7ff, #8aa2bd); color: #0b1a2a; box-shadow: 0 0 14px rgba(160, 210, 255, 0.6); }
+.die.roll { animation: roll 0.12s linear infinite; }
+.die.lost { opacity: 0.35; transform: scale(0.85); }
+.die.won { transform: scale(1.12); }
+.die .m { position: absolute; top: -8px; right: -8px; font: 400 12px 'Share Tech Mono'; background: var(--amber); color: #000; padding: 0 4px; border-radius: 3px; }
+@keyframes roll { 0% { transform: rotate(0) translateY(0); } 50% { transform: rotate(14deg) translateY(-3px); } 100% { transform: rotate(-10deg); } }
+.vs { font: 400 30px 'Black Ops One'; color: var(--amber); text-shadow: 0 0 14px var(--amber); }
+.dres { text-align: center; padding: 0 0 10px; font: 700 17px 'Rajdhani'; letter-spacing: 0.12em; }
+.dres .l { color: var(--red); } .dres .w { color: var(--green); }
+
+/* ---------- modal */
+#modal { position: fixed; inset: 0; z-index: 25; display: grid; place-items: center; background: rgba(0, 4, 10, 0.55); }
+#modal .panel { min-width: 380px; max-width: 760px; padding: 6px 22px 20px; }
+#modal h3 { font: 400 26px 'Black Ops One'; margin: 6px 0 4px; letter-spacing: 0.03em; }
+#modal p { font: 500 16px 'Rajdhani'; color: #b6dcf2; margin: 4px 0 12px; }
+.slider { width: 100%; accent-color: var(--c); }
+.count { font: 400 44px 'Black Ops One'; text-align: center; color: #fff; text-shadow: 0 0 16px var(--c); }
+.shop { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0; }
+.item { padding: 12px; border: 1px solid var(--line); background: rgba(63, 196, 255, 0.06); cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-height: 120px; }
+.item:hover, .item.focus { border-color: var(--c); background: rgba(63, 196, 255, 0.18); }
+.item.disabled { opacity: 0.35; pointer-events: none; }
+.item .ic { font-size: 28px; } .item b { font: 400 16px 'Black Ops One'; letter-spacing: 0.03em; } .item span { font: 500 13px 'Rajdhani'; color: #9fc6dd; } .item .cost { color: var(--amber); font: 400 14px 'Share Tech Mono'; margin-top: auto; }
+.choices { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 12px; }
+
+/* ---------- screens */
+.screen { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.logo { text-align: center; }
+.logo .t1 { font: 400 clamp(54px, 9vw, 132px) 'Black Ops One'; letter-spacing: 0.05em; line-height: 0.9; color: #e9f8ff; text-shadow: 0 0 30px rgba(63, 196, 255, 0.7), 0 0 80px rgba(63, 196, 255, 0.35); }
+.logo .t1 span { color: var(--amber); text-shadow: 0 0 30px rgba(255, 180, 58, 0.7); }
+.logo .t2 { font: 700 clamp(14px, 1.6vw, 22px) 'Rajdhani'; letter-spacing: 0.55em; color: var(--cyan); margin-top: 14px; text-transform: uppercase; }
+.logo .t3 { font: 400 13px 'Share Tech Mono'; letter-spacing: 0.3em; color: #6f9ab5; margin-top: 10px; }
+.menu { display: flex; flex-direction: column; gap: 10px; margin-top: 46px; width: 320px; }
+.menu .btn { padding: 13px; font-size: 18px; }
+.press { margin-top: 30px; font: 400 14px 'Share Tech Mono'; letter-spacing: 0.4em; color: #8fd4ff; animation: blink 1.4s infinite; }
+@keyframes blink { 50% { opacity: 0.3; } }
+.scrim { background: radial-gradient(ellipse at center, rgba(1, 6, 14, 0.25), rgba(1, 4, 10, 0.85)); }
+
+.setup { width: min(1200px, 96vw); max-height: 92vh; display: flex; flex-direction: column; }
+.setup .head { display: flex; justify-content: space-between; align-items: flex-end; padding: 10px 18px; }
+.setup .head h1 { margin: 0; font: 400 38px 'Black Ops One'; letter-spacing: 0.04em; }
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; padding: 8px 18px; overflow: auto; }
+.slot { border: 1px solid var(--c); background: linear-gradient(180deg, color-mix(in srgb, var(--c) 22%, transparent), rgba(0, 0, 0, 0.3)); padding: 8px; display: flex; flex-direction: column; gap: 6px; align-items: stretch; position: relative; }
+.slot.off { --c: #34506a !important; opacity: 0.55; }
+.slot canvas { width: 100%; aspect-ratio: 4/5; display: block; }
+.slot .cs { font: 400 19px 'Black Ops One'; text-align: center; letter-spacing: 0.03em; color: #fff; }
+.slot .pw { display: flex; gap: 4px; justify-content: center; font-size: 18px; min-height: 24px; }
+.slot .nav { display: flex; justify-content: space-between; gap: 4px; }
+.slot .nav .btn { flex: 1; padding: 5px 6px; }
+.swatches { display: flex; gap: 4px; justify-content: center; flex-wrap: wrap; }
+.sw { width: 18px; height: 18px; cursor: pointer; border: 2px solid transparent; }
+.sw.on { border-color: #fff; box-shadow: 0 0 8px #fff; }
+.opts { display: flex; gap: 22px; padding: 10px 18px; flex-wrap: wrap; align-items: center; border-top: 1px solid var(--line); }
+.opt { display: flex; flex-direction: column; gap: 4px; }
+.seg-ctl { display: flex; gap: 2px; }
+.seg-ctl .btn { padding: 6px 12px; font-size: 13px; }
+.seg-ctl .btn.on { background: var(--c); color: #001018; }
+
+.victory .card { display: grid; grid-template-columns: 300px 1fr; gap: 24px; padding: 22px; min-width: 760px; }
+.victory .card canvas { width: 300px; height: 375px; }
+.victory h1 { margin: 0; font: 400 72px 'Black Ops One'; color: #fff; text-shadow: 0 0 30px var(--c); line-height: 1; }
+.victory h2 { margin: 6px 0 14px; font: 400 30px 'Black Ops One'; color: var(--c); }
+table.st { border-collapse: collapse; width: 100%; font: 400 14px 'Share Tech Mono'; }
+table.st td, table.st th { padding: 4px 8px; text-align: right; border-bottom: 1px solid rgba(63, 196, 255, 0.15); }
+table.st th { font: 700 12px 'Rajdhani'; letter-spacing: 0.15em; color: #7fb8d8; }
+table.st td:first-child, table.st th:first-child { text-align: left; }
+.loading { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #010409; font: 400 16px 'Share Tech Mono'; letter-spacing: 0.4em; color: var(--cyan); }
+@media (max-width: 1250px) { .ticker { display: none; } .cmdbar { max-width: calc(100vw - 340px); min-width: 0; left: 268px; transform: none; } }
+.xb { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 50%; font: 700 12px 'Rajdhani'; letter-spacing: 0; color: #fff; background: #3a4452; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.45), 0 0 6px rgba(0, 0, 0, 0.4); vertical-align: middle; margin: 0 1px; text-shadow: none; }
+.xb.A { background: #2f9e44; } .xb.B { background: #d6333f; } .xb.X { background: #2b6fd6; } .xb.Y { background: #e2b411; color: #1a1400; }
+.xb.sh { border-radius: 5px; padding: 0 6px; background: #273140; font-size: 11px; }
+.pcard .nm { font-size: 14px; white-space: normal; line-height: 1.05; }
+.cmd-portrait .cs { font-size: 12px; line-height: 1.05; padding: 0 3px; }
+.slot .cs { font-size: 16px; min-height: 2.1em; display: grid; place-items: center; line-height: 1.05; }
+.pcard .tags { position: static; grid-column: 2; flex-wrap: wrap; margin-top: 2px; }
+.pcard .tags:empty { display: none; }
+
+/* ===== round 3: map labels ===== */
+.chip-n b { font-weight: 400; }
+.chip-n .cmd-star { display: none; margin-right: 3px; font-size: 14px; color: var(--cc, #ffd27a); text-shadow: 0 0 6px var(--cc, #ffd27a); }
+.chip.cmd .chip-n { box-shadow: 0 0 0 2px var(--cc), 0 0 18px var(--cc); }
+.chip.cmd .chip-n .cmd-star { display: inline; }
+.chip-name { display: flex; gap: 5px; align-items: center; font: 700 11.5px 'Rajdhani'; }
+.chip-name .worth { font: 400 11px 'Share Tech Mono'; color: #ffd27a; border: 1px solid rgba(255, 210, 122, .55); padding: 0 3px; line-height: 13px; background: rgba(0, 0, 0, .55); }
+.chip.far .chip-name { font-size: 9.5px; opacity: .78; letter-spacing: .08em; }
+.chip.far .chip-name .worth { font-size: 9.5px; line-height: 11px; }
+.zone-label { position: absolute; left: 0; top: 0; pointer-events: none; text-align: center; opacity: 0; transition: opacity .35s; z-index: -1; }
+.zone-label.show { opacity: 1; }
+.zone-label .zn { transform: translate(-50%, -150%); font: 400 19px 'Black Ops One'; letter-spacing: .12em; color: var(--zc); text-transform: uppercase; white-space: nowrap; text-shadow: 0 0 14px var(--zc), 0 2px 0 #000, 0 0 3px #000; opacity: .85; }
+.zone-label .zb { transform: translate(-50%, -165%); display: inline-block; margin-left: 0; font: 700 12px 'Rajdhani'; letter-spacing: .22em; color: #001018; background: var(--zc); padding: 1px 8px; box-shadow: 0 0 12px var(--zc); white-space: nowrap; position: relative; left: 0; }
+
+/* ===== hologram portraits ===== */
+.holo-frame { position: relative; width: 54px; height: 64px; overflow: hidden; background: radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--c) 45%, transparent), transparent 70%), repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 4px); border-bottom: 2px solid var(--c); cursor: pointer; }
+.holo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; display: block; animation: holoFlick 4s infinite; filter: drop-shadow(0 0 4px var(--c)); }
+.holo-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--c) 35%, transparent) 50%, transparent 56%); background-size: 100% 220%; animation: holoScan 2.6s linear infinite; mix-blend-mode: screen; pointer-events: none; }
+.holo-frame.big { width: 118px; height: 148px; border-bottom-width: 3px; }
+@keyframes holoScan { from { background-position: 0 120%; } to { background-position: 0 -120%; } }
+@keyframes holoFlick { 0%, 100% { opacity: 1; } 47% { opacity: 1; } 48% { opacity: .55; transform: translateX(1px); } 49% { opacity: 1; transform: none; } 80% { opacity: .9; } }
+.pcard img { width: 100%; height: 100%; object-fit: cover; border: 0; }
+
+/* ===== power buttons (same badge as in the dice duel) ===== */
+.power { width: 70px; height: auto; display: flex; flex-direction: column; align-items: center; gap: 2px; position: relative; cursor: pointer; border: 0; background: none; clip-path: none; font-size: 0; transition: transform .12s; }
+.power .ico { filter: drop-shadow(0 0 6px var(--pc)); }
+.power .pn { font: 700 10.5px 'Rajdhani'; letter-spacing: .06em; color: #cfeaf8; text-transform: uppercase; text-align: center; line-height: 1.05; max-width: 74px; }
+.power .pk { position: absolute; top: 0; right: 4px; font: 400 10px 'Share Tech Mono'; color: #9fd0ea; border: 1px solid #2c5f80; padding: 0 3px; background: rgba(0, 0, 0, .6); }
+.power .cd { position: absolute; top: 15px; left: 50%; transform: translateX(-50%); font: 400 22px 'Black Ops One'; color: #fff; text-shadow: 0 0 6px #000, 0 0 2px #000; }
+.power.passive .ico { opacity: .85; }
+.power.cool .ico { filter: grayscale(1) brightness(.55); }
+.power.ready .ico { animation: readyPulse 1.6s infinite; }
+.power.armed .ico { animation: armed .6s infinite; }
+.power:hover, .power.focus { transform: translateY(-3px) scale(1.06); filter: none; }
+@keyframes readyPulse { 50% { filter: drop-shadow(0 0 14px var(--pc)) brightness(1.25); } }
+@keyframes armed { 50% { filter: drop-shadow(0 0 18px #fff) brightness(1.7); } }
+.tiprow { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.tiprow b { margin: 0; }
+
+/* ===== hologram projector ===== */
+.holo-box { position: relative; height: 180px; margin: 0 12px; border: 1px solid rgba(63, 196, 255, .25); background: radial-gradient(ellipse at 50% 90%, rgba(63, 196, 255, .25), transparent 65%), repeating-linear-gradient(0deg, rgba(63,196,255,.05) 0 1px, transparent 1px 3px); overflow: hidden; }
+.holo-box::after { content: 'HOLO-PROJECTION'; position: absolute; left: 8px; bottom: 5px; font: 400 9px 'Share Tech Mono'; letter-spacing: .3em; color: #5fb8e8; }
+.holo-canvas { display: block; }
+.holo-shot { width: 100%; height: 92px; object-fit: contain; }
+
+/* ===== dice theater ===== */
+#dice { width: min(760px, 96vw); top: 70px; }
+.theater { display: grid; grid-template-columns: 170px 1fr 170px; gap: 8px; padding: 12px 14px 14px; align-items: start; }
+.th-side { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 230px; }
+.th-holo { width: 120px; height: 140px; position: relative; background: radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--pc) 50%, transparent), transparent 70%); border-bottom: 2px solid var(--pc); overflow: hidden; }
+.th-holo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 10%; animation: holoFlick 3s infinite; filter: drop-shadow(0 0 6px var(--pc)); }
+.th-holo.surge { animation: surge .7s; }
+@keyframes surge { 0% { box-shadow: 0 0 0 0 var(--pc); filter: brightness(1); } 40% { box-shadow: 0 0 40px 10px var(--pc); filter: brightness(1.9); } 100% { box-shadow: none; filter: none; } }
+.th-name { font: 400 15px 'Black Ops One'; color: var(--pc); text-align: center; line-height: 1.05; margin-top: 4px; text-shadow: 0 0 10px var(--pc); }
+.th-where { font: 400 11px 'Share Tech Mono'; color: #8fb8d0; text-transform: uppercase; text-align: center; }
+.th-mods { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; width: 100%; }
+.thm { display: flex; align-items: center; gap: 6px; font: 700 12px 'Rajdhani'; color: #e6f6ff; letter-spacing: .05em; text-transform: uppercase; }
+.thm span { display: flex; flex-direction: column; line-height: 1.05; }
+.thm b { color: #ffd27a; font-size: 11px; }
+.thm.big { font-size: 14px; }
+.th-loss { font: 400 30px 'Black Ops One'; color: #ff5a6a; text-shadow: 0 0 14px #ff3a4a; min-height: 34px; margin-top: 4px; }
+.th-center { display: flex; flex-direction: column; align-items: center; }
+.th-sub { font: 700 13px 'Rajdhani'; letter-spacing: .3em; color: var(--amber); margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+.th-grid { display: grid; grid-template-columns: auto 120px auto; gap: 0; position: relative; perspective: 700px; }
+.th-col { display: flex; flex-direction: column; gap: 14px; }
+.th-links { position: relative; }
+.lnk { position: absolute; left: 6px; right: 6px; height: 4px; border-radius: 2px; transform-origin: left; display: grid; place-items: center; }
+.lnk.a { background: linear-gradient(90deg, #ff4a5a, #ffd27a); box-shadow: 0 0 12px #ff4a5a; }
+.lnk.d { background: linear-gradient(270deg, #9fe6ff, #ffffff); box-shadow: 0 0 12px #9fe6ff; transform-origin: right; }
+.lnk span { font-size: 16px; color: #fff; text-shadow: 0 0 8px #000; }
+.die3d { --s: 48px; --hz: 24px; width: var(--s); height: var(--s); position: relative; transform-style: preserve-3d; transition: transform .2s, filter .2s, opacity .2s; }
+.die3d .cube { position: absolute; inset: 0; transform-style: preserve-3d; }
+.die3d .f { position: absolute; inset: 0; border-radius: 9px; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); padding: 6px; backface-visibility: hidden; }
+.die3d.a .f { background: linear-gradient(145deg, #ff6a74, #a6101f); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .25), inset 0 -4px 8px rgba(0, 0, 0, .35); }
+.die3d.d .f { background: linear-gradient(145deg, #ffffff, #9bb4cc); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .6), inset 0 -4px 8px rgba(0, 0, 0, .25); }
+.die3d .f i { display: block; margin: auto; width: 8px; height: 8px; border-radius: 50%; }
+.die3d.a .f i.p { background: #fff; box-shadow: 0 0 3px rgba(255,255,255,.8); }
+.die3d.d .f i.p { background: #0b1a2a; }
+.die3d .dv { position: absolute; right: -16px; bottom: -10px; font: 400 20px 'Black Ops One'; color: #ffd27a; text-shadow: 0 0 10px #ffb43a, 0 2px 0 #000; transform: translateZ(40px); }
+.die3d.boost .cube { filter: drop-shadow(0 0 10px #ffd27a); }
+.die3d .dmods { position: absolute; left: -12px; top: -12px; display: flex; gap: 1px; transform: translateZ(40px); }
+.die3d .crack { position: absolute; inset: 0; display: none; place-items: center; font: 400 40px 'Black Ops One'; color: #ff2a3a; text-shadow: 0 0 10px #000; transform: translateZ(40px); }
+.die3d.won { transform: scale(1.14); filter: drop-shadow(0 0 14px #3dffa0); }
+.die3d.lost { opacity: .5; filter: grayscale(.6); animation: shake .3s; }
+.die3d.lost .crack { display: grid; }
+.die3d.idle { opacity: .4; }
+@keyframes shake { 25% { transform: translateX(-4px) rotate(-4deg); } 75% { transform: translateX(4px) rotate(4deg); } }
+.flychip { position: fixed; left: 0; top: 0; z-index: 60; display: flex; align-items: center; gap: 2px; pointer-events: none; font: 400 16px 'Black Ops One'; color: #ffd27a; text-shadow: 0 0 8px #ffb43a; }
+.th-banner { margin-top: 12px; font: 700 18px 'Rajdhani'; letter-spacing: .18em; color: #e6f6ff; text-align: center; min-height: 24px; }
+.th-banner .cap { color: #3dffa0; text-shadow: 0 0 16px #3dffa0; font: 400 22px 'Black Ops One'; letter-spacing: .12em; }
+.th-banner .bad { color: #ff5a6a; text-shadow: 0 0 16px #ff3a4a; font: 400 20px 'Black Ops One'; }
+.theater.strike { grid-template-columns: 150px 1fr; }
+.strike .th-row { display: flex; gap: 22px; margin: 18px 0 8px; perspective: 700px; }
+.th-rule { font: 500 13px 'Rajdhani'; color: #9fc6dd; }
+
+/* ===== title lineup ===== */
+.lineup { position: static; margin-top: 28px; display: flex; justify-content: center; gap: 10px; pointer-events: none; }
+.lineup .lu { display: flex; flex-direction: column; align-items: center; gap: 2px; animation: rise .8s backwards; }
+.lineup .holo-frame { width: 80px; height: 94px; border-bottom-width: 2px; cursor: default; }
+.lineup .lu span { font: 700 10.5px 'Rajdhani'; letter-spacing: .1em; color: var(--c); text-shadow: 0 0 8px var(--c); max-width: 100px; text-align: center; line-height: 1.05; }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } }
+@media (max-height: 860px) { .menu { margin-top: 26px; } .menu .btn { padding: 10px; } .logo .t1 { font-size: clamp(48px, 7.5vw, 110px); } }
+@media (max-height: 720px) { .lineup { display: none; } }
+#toasts { top: auto; bottom: 200px; }
+
+/* ===== round 4 ===== */
+.chip.free .chip-n { --c: #5f7896; background: rgba(10, 20, 32, .8); color: #8fb0c8; box-shadow: none; border-style: dashed; }
+.rollmode { display: flex; align-items: center; gap: 3px; padding: 3px 6px; border: 1px solid rgba(255, 90, 106, .45); background: rgba(255, 58, 74, .08); }
+.rollmode .lbl { margin-right: 4px; color: #ff9aa4; }
+.rollmode .btn.sm { padding: 4px 9px; font-size: 12px; }
+.rollmode .btn.on { background: linear-gradient(180deg, #ff5a6a, #a6101f); border-color: #ff8a94; color: #fff; box-shadow: 0 0 12px rgba(255, 58, 74, .55); }
+.rollmode .k2 { margin-left: 4px; }
+#dice { width: min(980px, 97vw); top: 64px; }
+.theater.stagemode { display: block; position: relative; height: 340px; padding: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 120%, rgba(63, 196, 255, .18), rgba(2, 8, 16, .9) 70%); }
+.th-canvas { position: absolute; inset: 0; }
+.th-canvas canvas { display: block; }
+.stagemode .th-top { position: absolute; top: 8px; left: 12px; right: 12px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; pointer-events: none; }
+.th-tag { display: flex; flex-direction: column; } .th-tag.R { text-align: right; }
+.th-tag b { font: 400 18px 'Black Ops One'; color: var(--pc); text-shadow: 0 0 12px var(--pc), 0 2px 0 #000; line-height: 1; }
+.th-tag span { font: 400 11px 'Share Tech Mono'; color: #a9cfe4; text-transform: uppercase; letter-spacing: .1em; }
+.stagemode .th-sub { margin: 0; padding: 3px 12px; background: rgba(0, 0, 0, .55); border: 1px solid rgba(255, 180, 58, .35); }
+.stagemode .th-grid { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); }
+.th-count { position: absolute; top: 44px; font: 400 34px 'Black Ops One'; color: #fff; text-shadow: 0 0 16px var(--pc), 0 0 4px #000; pointer-events: none; }
+.th-count.L { left: 24%; } .th-count.R { right: 24%; }
+.th-count::after { content: 'TROOPS'; display: block; font: 700 10px 'Rajdhani'; letter-spacing: .3em; color: #a9cfe4; text-align: center; }
+.stagemode .th-loss { position: absolute; top: 96px; margin: 0; font-size: 26px; } .th-loss.L { left: 31%; } .th-loss.R { right: 31%; }
+.stagemode .th-mods { position: absolute; bottom: 10px; width: 210px; display: flex; flex-direction: column; gap: 4px; margin: 0; }
+.th-mods.L { left: 12px; } .th-mods.R { right: 12px; align-items: flex-end; }
+.th-mods.R .thm { flex-direction: row-reverse; text-align: right; }
+.thm { background: rgba(0, 6, 14, .65); padding: 2px 8px 2px 2px; }
+.stagemode .th-banner { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; }
+.th-stop { position: absolute; right: 50%; transform: translateX(50%); bottom: 48px; font: 700 13px 'Rajdhani'; letter-spacing: .2em; color: #fff; background: rgba(166, 16, 31, .85); border: 1px solid #ff8a94; padding: 6px 14px; cursor: pointer; pointer-events: auto; }
+.th-stop:hover { background: #d6333f; }
+.th-stop .k { font: 400 10px 'Share Tech Mono'; border: 1px solid currentColor; padding: 0 4px; margin-left: 6px; }
+.zone-label.focus .zn { opacity: 1; }
+
+/* ===== round 5 ===== */
+.screen-dice { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 30; pointer-events: none; opacity: 0; transition: opacity .15s; }
+.screen-dice.on { opacity: 1; }
+.die3d .dv i { display: block; font: 700 9px 'Rajdhani'; letter-spacing: .15em; color: #ffd27a; text-align: center; margin-top: -3px; }
+.die3d.maxed .dv { color: #fff; text-shadow: 0 0 10px #ff8a3a, 0 2px 0 #000; }
+.btn.missile { border-color: #ff9a4a; color: #ffd0a8; background: linear-gradient(180deg, rgba(255, 138, 48, .28), rgba(120, 40, 0, .35)); box-shadow: 0 0 14px rgba(255, 138, 48, .45); animation: missilePulse 1.6s ease-in-out infinite; }
+.btn.missile.on { background: linear-gradient(180deg, #ff8a30, #a64200); color: #fff; animation: none; }
+@keyframes missilePulse { 50% { box-shadow: 0 0 24px rgba(255, 138, 48, .85); } }
+.btn.hallbtn { border-color: #ffd27a; color: #ffe8b8; background: linear-gradient(180deg, rgba(255, 210, 122, .25), rgba(110, 76, 10, .35)); box-shadow: 0 0 14px rgba(255, 210, 122, .45); animation: hallPulse 1.8s ease-in-out infinite; }
+@keyframes hallPulse { 50% { box-shadow: 0 0 26px rgba(255, 210, 122, .9); } }
+.cashin { border: 1px solid rgba(255, 180, 58, .45); background: rgba(255, 180, 58, .07); padding: 10px 12px; margin: 6px 0 12px; }
+.cashin.disabled { opacity: .5; }
+.ci-top { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+.ci-top b { display: block; font: 400 17px 'Black Ops One'; color: #ffd27a; letter-spacing: .05em; }
+.ci-top span { font: 500 13px Rajdhani; color: #a9cfe4; }
+.ci-pick { display: flex; align-items: center; gap: 6px; }
+.ci-n { min-width: 120px; text-align: center; }
+.ci-n b { font-size: 24px; color: #ffb43a; } .ci-n i { display: block; font: 700 14px Rajdhani; color: #3dffa0; font-style: normal; letter-spacing: .08em; }
+.ci-scale { display: flex; gap: 3px; margin-top: 10px; overflow-x: auto; }
+.ci-scale .sc { flex: 1; min-width: 44px; text-align: center; padding: 4px 2px; border: 1px solid rgba(127, 184, 216, .25); cursor: pointer; background: rgba(5, 16, 28, .6); }
+.ci-scale .sc b { display: block; font: 700 12px Rajdhani; color: #ffb43a; } .ci-scale .sc span { font: 400 15px 'Black Ops One'; color: #e8f6ff; }
+.ci-scale .sc.on, .ci-scale .sc.focus { border-color: #ffb43a; background: rgba(255, 180, 58, .2); box-shadow: 0 0 10px rgba(255, 180, 58, .4); }
+.ci-scale .sc.off { opacity: .35; }
+.shop .item.free { border-color: #ffd27a; box-shadow: 0 0 16px rgba(255, 210, 122, .35); }
+.shop .item.free .cost { color: #3dffa0; }
+/* fireworks over the victory screen (the card stays readable on top) */
+.fireworks { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+.victory { background: radial-gradient(ellipse at center, rgba(1, 6, 14, 0.15), rgba(1, 4, 10, 0.6)); }
+.victory .card { position: relative; z-index: 1; background: rgba(4, 12, 22, .88); }
+
+/* all-time stats */
+.statscreen { justify-content: flex-start; padding: 26px 0; overflow-y: auto; }
+.statscreen .sp { width: min(1500px, 96vw); padding: 18px 22px; }
+.statscreen h1 { margin: 2px 0 0; font: 400 44px 'Black Ops One'; color: #fff; text-shadow: 0 0 22px #3fc4ff; }
+.statscreen .lbl { font: 700 12px Rajdhani; letter-spacing: .25em; color: #7fb8d8; text-transform: uppercase; }
+.totals { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 14px 0; }
+.totals div { border: 1px solid rgba(63, 196, 255, .25); background: rgba(5, 18, 32, .7); padding: 8px 12px; }
+.totals b { display: block; font: 400 30px 'Black Ops One'; color: #ffd27a; text-shadow: 0 0 12px rgba(255, 180, 58, .5); }
+.totals span { font: 700 12px Rajdhani; letter-spacing: .18em; color: #8fb8d0; text-transform: uppercase; }
+.fames { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 14px; }
+.fame { display: flex; gap: 8px; align-items: center; border: 1px solid var(--c); background: linear-gradient(135deg, color-mix(in srgb, var(--c) 22%, transparent), rgba(4, 12, 22, .8)); padding: 6px 8px; }
+.fame .fp { width: 52px; height: 60px; flex: none; } .fame .fp img { width: 100%; height: 100%; object-fit: contain; }
+.fame span { display: block; font: 700 11px Rajdhani; letter-spacing: .18em; color: #a9cfe4; text-transform: uppercase; }
+.fame b { display: block; font: 400 15px 'Black Ops One'; color: var(--c); text-shadow: 0 0 8px var(--c); }
+.fame i { font: 500 12px Rajdhani; color: #e8f6ff; font-style: normal; }
+.sgrid { display: grid; grid-template-columns: 1fr 250px; gap: 16px; align-items: start; }
+.tblwrap { overflow-x: auto; }
+table.st.stats td, table.st.stats th { padding: 5px 6px; white-space: nowrap; font-size: 13px; }
+table.st.stats tr.none { opacity: .38; }
+table.st.stats td.rk { color: #ffd27a; font-family: 'Black Ops One'; }
+table.st.stats td.who { text-align: left; display: flex; align-items: center; gap: 8px; }
+table.st.stats td.who b { color: var(--c); font: 400 14px 'Black Ops One'; text-shadow: 0 0 8px var(--c); }
+table.st.stats td.w { color: #3dffa0; font-weight: bold; }
+table.st.stats .mini { width: 30px; height: 34px; display: inline-block; } table.st.stats .mini img { width: 100%; height: 100%; object-fit: contain; }
+table.st.stats th:nth-child(2) { text-align: left; }
+.recent .rg { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; padding: 6px 0; border-bottom: 1px solid rgba(63, 196, 255, .15); font: 500 13px Rajdhani; color: #a9cfe4; }
+.recent .rg b { font: 400 14px 'Black Ops One'; } .recent .rg b small { font: 700 10px Rajdhani; color: #7fb8d8; }
+.recent .rg .dt { color: #7fb8d8; } .recent .rg .dots { display: flex; gap: 3px; justify-content: flex-end; }
+.recent .rg .dots i { width: 10px; height: 10px; border-radius: 50%; opacity: .55; } .recent .rg .dots i.w { opacity: 1; box-shadow: 0 0 6px currentColor; outline: 2px solid #ffd27a; }
+@media (max-width: 1200px) { .fames { grid-template-columns: repeat(3, 1fr); } .sgrid { grid-template-columns: 1fr; } }
+
+/* ===== map selection ===== */
+.mapopt { grid-column: 1 / -1; }
+.mapcard { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 8px 12px 8px 8px; border: 1px solid rgba(63, 196, 255, .35); background: rgba(4, 16, 30, .75); cursor: pointer; }
+.mapcard.ro { cursor: default; grid-template-columns: auto 1fr; }
+.mapcard:hover, .mapcard.focus { border-color: #3fc4ff; box-shadow: 0 0 18px rgba(63, 196, 255, .35); }
+.mapcard canvas { display: block; width: 168px; height: 112px; border: 1px solid rgba(63, 196, 255, .3); }
+.mc-t b { font: 400 20px 'Black Ops One'; color: #fff; letter-spacing: .03em; text-shadow: 0 0 10px rgba(63, 196, 255, .6); }
+.mc-t span { display: block; font: 600 14px Rajdhani; color: #a9cfe4; }
+.mc-t i { display: block; font: 500 12px 'Share Tech Mono'; color: #7fb8d8; font-style: normal; margin-top: 2px; }
+.mc-t p { margin: 5px 0 0; font: 500 13px Rajdhani; color: #c8dcea; line-height: 1.25; }
+.flag { margin-left: 8px; padding: 1px 7px; font: 700 10px Rajdhani; letter-spacing: .2em; color: #1a0f00; background: linear-gradient(180deg, #ffd27a, #e8a23a); font-style: normal; vertical-align: middle; }
+#modal .panel.mapsel { max-width: min(1500px, 96vw); width: min(1500px, 96vw); max-height: 92vh; overflow-y: auto; }
+.ms-head { display: flex; justify-content: space-between; align-items: flex-end; position: sticky; top: -6px; background: rgba(3, 12, 22, .96); padding: 8px 0; z-index: 2; }
+.ms-head .lbl { font: 700 12px Rajdhani; letter-spacing: .25em; color: #7fb8d8; text-transform: uppercase; }
+.ms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; padding: 6px 2px 4px; }
+.mcard { border: 1px solid rgba(63, 196, 255, .28); background: rgba(4, 16, 30, .8); cursor: pointer; transition: transform .12s, box-shadow .12s; }
+.mcard canvas { display: block; width: 100%; height: auto; aspect-ratio: 300 / 190; }
+.mcard .mc-t { padding: 8px 10px 10px; }
+.mcard .mc-t b { font-size: 17px; }
+.mcard:hover, .mcard.focus { transform: translateY(-2px); border-color: #3fc4ff; box-shadow: 0 0 20px rgba(63, 196, 255, .4); }
+.mcard.on { border-color: #3dffa0; box-shadow: 0 0 18px rgba(61, 255, 160, .35); }
+.mcard.flagship { border-color: #ffd27a; }
+
+/* ---- round 7: phase tint, phase-coloured controls, END TURN, commander move, conditions */
+@property --tint { syntax: '<color>'; inherits: true; initial-value: rgba(0, 0, 0, 0); }
+#phaseTint { position: fixed; inset: 0; pointer-events: none; z-index: 1; --tint: rgba(0, 0, 0, 0); transition: --tint .9s ease;
+  background: radial-gradient(ellipse at center, transparent 40%, var(--tint) 100%), linear-gradient(var(--tint), var(--tint)); background-size: 100% 100%, 100% 100%; opacity: 1; }
+body[data-phase="deploy"] #phaseTint { --tint: rgba(40, 170, 255, .10); }
+body[data-phase="attack"] #phaseTint { --tint: rgba(255, 40, 50, .12); }
+body[data-phase="fortify"] #phaseTint { --tint: rgba(60, 230, 140, .09); }
+body[data-phase="claim"] #phaseTint { --tint: rgba(255, 210, 122, .08); }
+body:not([data-phase]) #phaseTint, body[data-phase="over"] #phaseTint { --tint: rgba(0, 0, 0, 0); }
+body { --ph: #3fc4ff; }
+body[data-phase="attack"] { --ph: #ff4a55; }
+body[data-phase="fortify"] { --ph: #3de68c; }
+body[data-phase="deploy"] .phase.on { color: #001018; background: #3fc4ff; box-shadow: 0 0 14px #3fc4ff; }
+body[data-phase="attack"] .phase.on { color: #1a0004; background: #ff4a55; box-shadow: 0 0 14px #ff4a55; }
+body[data-phase="fortify"] .phase.on { color: #00170a; background: #3de68c; box-shadow: 0 0 14px #3de68c; }
+.phase.on { padding: 1px 8px; border-radius: 3px; }
+body[data-phase] .cmdbar { border-top: 2px solid var(--ph); box-shadow: 0 -6px 26px -10px var(--ph); transition: border-color .6s, box-shadow .6s; }
+.btn.nextph { --c: #3fc4ff; }
+.btn.nextph[data-ph="attack"] { --c: #ff5a64; color: #1a0004; }
+.btn.nextph[data-ph="fortify"] { --c: #3de68c; color: #00170a; }
+.btn.endturn { border: 1px solid rgba(220, 235, 245, .45); color: #e8f0f6; font-weight: 700; letter-spacing: .14em; background: rgba(6, 14, 22, .88); margin-left: 16px; position: relative; padding-left: 12px; box-shadow: inset 4px 0 0 #ff3a4a; }
+.btn.endturn::before { content: ''; position: absolute; left: -10px; top: 12%; bottom: 12%; border-left: 1px solid rgba(255, 255, 255, .22); }
+.btn.endturn:hover, .btn.endturn.focus { background: #c4202f; border-color: #ff6a74; color: #fff; box-shadow: 0 0 22px rgba(255, 58, 74, .7); }
+body[data-phase="fortify"] .btn.endturn { border-color: #ff6a74; animation: endPulse 1.8s ease-in-out infinite; }
+#modal .btn.endturn { margin-left: 0; }
+@keyframes endPulse { 50% { box-shadow: 0 0 20px rgba(255, 58, 74, .8); } }
+.btn.cmdbtn { border-color: #ffd27a; color: #ffe8b8; background: linear-gradient(180deg, rgba(255, 210, 122, .25), rgba(110, 76, 10, .35)); box-shadow: 0 0 14px rgba(255, 210, 122, .45); animation: hallPulse 1.8s ease-in-out infinite; }
+.btn.cmdbtn.on { background: linear-gradient(180deg, #ffd27a, #a87a16); color: #1a1000; animation: none; }
+.fxrow { display: flex; gap: 4px; flex-wrap: wrap; }
+.fx { font: 600 12px Rajdhani, sans-serif; padding: 2px 7px; border-radius: 3px; border: 1px solid rgba(255, 210, 122, .6); color: #ffe8b8; background: rgba(110, 76, 10, .35); white-space: nowrap; animation: hallPulse 2.4s ease-in-out infinite; }
+.topbar .seg { white-space: nowrap; }
+.topbar .seg .lbl { white-space: nowrap; }
+.fxbar { position: absolute; top: 88px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; align-items: center; padding: 4px 10px; background: rgba(4, 12, 20, .82); border: 1px solid rgba(255, 210, 122, .35); border-radius: 3px; }
+.fxbar .lbl { font: 600 10px Rajdhani, sans-serif; letter-spacing: .25em; text-transform: uppercase; color: #9fc0d8; }
+.fxbar.hidden { display: none; }
+#banner .b2 { display: inline-block; background: rgba(2, 10, 18, .78); padding: 4px 20px; border-top: 1px solid color-mix(in srgb, var(--c) 50%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--c) 50%, transparent); text-shadow: 0 0 8px rgba(0, 0, 0, .9); }

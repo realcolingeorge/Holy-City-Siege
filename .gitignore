@@ -1,0 +1,9 @@
+# Downloaded automatically by Start Game.command on first run (too big for GitHub)
+Holy City Siege/runtime/
+# Built by tools/build-static.mjs
+Holy City Siege/_site/
+_site/
+# Cloudflare tool cache
+.wrangler/
+node_modules/
+.DS_Store

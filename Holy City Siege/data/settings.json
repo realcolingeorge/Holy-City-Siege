@@ -1,0 +1,8 @@
+{
+ "narrator": true,
+ "music": 0.5,
+ "sfx": 0.8,
+ "quality": "high",
+ "speed": 4,
+ "attackMode": "once"
+}

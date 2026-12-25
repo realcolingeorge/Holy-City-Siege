@@ -1,0 +1,22 @@
+// Cloudflare Worker for the website version: online war rooms + shared all-time stats.
+// Deploy with "Deploy Online.command" (one folder up). SITE_URL is where the game's website lives.
+{
+  "name": "holy-city-siege",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "vars": {
+    "SITE_URL": "https://realcolingeorge.github.io/Holy-City-Siege"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "ROOMS", "class_name": "Room" },
+      { "name": "STATS", "class_name": "Stats" }
+    ]
+  },
+  // SQLite-backed Durable Objects run on Cloudflare's free plan
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Room", "Stats"] }
+  ],
+  "observability": { "enabled": true }
+}
